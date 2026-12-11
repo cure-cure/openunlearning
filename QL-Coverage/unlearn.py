@@ -2845,6 +2845,133 @@ def _ql_coverage_route_masks(
     return mask, route_masks, train_ids
 
 
+def _ql_ratio_route_masks(
+    model,
+    tokenizer,
+    forget_qa: List[Tuple[str, str]],
+    retain_qa: List[Tuple[str, str]],
+    forget_options: Optional[Dict[str, List[str]]],
+    retain_options: Optional[Dict[str, List[str]]],
+    device,
+    max_seq_length: int,
+    batch_size: int,
+    top_frac: float,
+    query_mode: str,
+    seed: int,
+    global_topk: bool = False,
+    shared_qa: Optional[List[Tuple[str, str]]] = None,
+    shared_overlap: float = 0.5,
+    use_all_distractors: bool = False,
+    layer_range: Optional[Tuple[int, int]] = None,
+    eps: float = 1e-6,
+    return_soft: bool = False,
+) -> Tuple[Dict[str, torch.Tensor], List[Dict[str, torch.Tensor]], List[int]]:
+    """QL-Ratio gate: one overall benefit/cost score before any selection.
+
+    Instead of mcqa_min's ``min_q margin_q − λ·retain`` or QL-Coverage's
+    skeleton+patch budget split, this method collapses every paraphrase into a
+    single benefit term and a single cost term, then ranks by their ratio::
+
+        benefit = mean_q margin_q
+        cost    = retain_margin + shared_margin
+        score   = benefit / clamp(cost, min=eps)
+
+    The top-(top_frac) neurons by this ratio are kept.  There is therefore no
+    manual ``split_frac`` / ``retain_hard_frac`` / per-query patch quota: the
+    forget-vs-retain trade-off is folded directly into the score, and the only
+    free selection knob is the standard neuron budget ``top_frac`` shared by all
+    KLUE-family methods.
+
+    Returns ``(mask, route_masks, train_ids)`` with the same contract as
+    ``_mcqa_min_route_masks`` in ``train_on_robust`` mode.
+    """
+    slot_scores, retain_margin, shared_margin = _mcqa_margin_evidence(
+        model,
+        tokenizer,
+        forget_qa,
+        retain_qa,
+        forget_options,
+        retain_options,
+        device,
+        max_seq_length,
+        batch_size,
+        query_mode,
+        seed,
+        shared_qa=shared_qa,
+        shared_overlap=shared_overlap,
+        use_all_distractors=use_all_distractors,
+    )
+    if layer_range is not None:
+        slot_scores = [_klue_filter_layer_scores(s, layer_range) for s in slot_scores]
+        retain_margin = _klue_filter_layer_scores(retain_margin, layer_range)
+        shared_margin = _klue_filter_layer_scores(shared_margin, layer_range)
+
+    train_ids = list(range(len(slot_scores)))
+    names = list(slot_scores[0].keys()) if slot_scores else []
+    if not names:
+        return {}, [{} for _ in train_ids], train_ids
+
+    ratio: Dict[str, torch.Tensor] = {}
+    for name in names:
+        stacked = torch.stack([slot_scores[s][name].float() for s in train_ids])
+        benefit = stacked.mean(dim=0)
+        cost = torch.zeros_like(benefit)
+        r = retain_margin.get(name)
+        if r is not None:
+            cost = cost + r.float()
+        sh = shared_margin.get(name)
+        if sh is not None:
+            cost = cost + sh.float()
+        # A neuron with non-positive retain relevance has ~zero forgetting cost.
+        denom = torch.clamp(cost, min=float(eps))
+        ratio[name] = benefit / denom
+
+    per_layer = not bool(global_topk)
+    mask = _klue_global_top_masks(ratio, top_frac, per_layer=per_layer, quiet=True)
+
+    dens = sum(float(m.sum().item()) for m in mask.values()) / max(
+        sum(float(m.numel()) for m in mask.values()), 1.0
+    )
+    scope = "global" if global_topk else "per_layer"
+    print(
+        f"QL-Ratio top{top_frac:.0%}: mean_gate={dens:.4f} "
+        f"scope={scope} slots={len(train_ids)}"
+    )
+    route_masks = [mask for _ in train_ids]
+    if not return_soft:
+        return mask, route_masks, train_ids
+
+    # Forget-side soft weight: keep the top-frac binary support, but scale the
+    # forget gradient on each selected neuron by its log-compressed ratio score,
+    # mean-normalized to 1.0 over the positive-selected set.  log1p tames the
+    # benefit/cost heavy tail (a near-zero retain cost would otherwise produce
+    # /eps-exploded scores that dominate the mean and zero out every ordinary
+    # neuron), without introducing any extra manual parameter.
+    soft_weights: Dict[str, torch.Tensor] = {}
+    total_log = 0.0
+    n_pos = 0
+    for name in names:
+        sel = mask[name] > 0.5
+        pos = sel & (ratio[name] > 0)
+        total_log += float(torch.log1p(ratio[name][pos]).sum().item())
+        n_pos += int(pos.sum().item())
+    mean_log = total_log / max(n_pos, 1)
+    for name in names:
+        w = torch.log1p(ratio[name].clamp(min=0.0))
+        w = w * (mask[name] > 0.5).to(dtype=w.dtype)
+        if mean_log > 0:
+            w = w / mean_log
+        soft_weights[name] = w
+    soft_dens = sum(float((w > 0).sum().item()) for w in soft_weights.values()) / max(
+        sum(float(w.numel()) for w in soft_weights.values()), 1.0
+    )
+    print(
+        f"QL-Ratio soft: mean_log1p_score={mean_log:.4f} "
+        f"active_frac={soft_dens:.4f} scope={scope}"
+    )
+    return mask, soft_weights, route_masks, train_ids
+
+
 def _ql_quorum_route_masks(
     model,
     tokenizer,
@@ -6081,6 +6208,7 @@ def weight_klue_faithun(
     phase_b_max_seq_length: Optional[int] = None,
     epoch2_learning_rate: Optional[float] = None,
     evaluate_initial_model: bool = False,
+    save_full_model: bool = True,
     active_indices_evaluator=None,
     cycle_retain_across_epochs: bool = False,
     scl_active_union: bool = False,
@@ -6210,7 +6338,7 @@ def weight_klue_faithun(
         )
 
     _scl_modes = (
-        "freq_cont", "freq_perfact", "klue_perfact", "freq_inv", "exclusive", "mcqa_min", "mcqa_min_klue", "mcqa_holdout", "mcqa_support_only", "ql_coverage", "ql_quorum", "ql_anchored", "learned_gate", "learned_gate_klue", "cross_query_gate", "dual", "score_mean", "cas",
+        "freq_cont", "freq_perfact", "klue_perfact", "freq_inv", "exclusive", "mcqa_min", "mcqa_min_klue", "mcqa_holdout", "mcqa_support_only", "ql_coverage", "ql_ratio", "ql_ratio_soft", "ql_quorum", "ql_anchored", "learned_gate", "learned_gate_klue", "cross_query_gate", "dual", "score_mean", "cas",
         "union", "intersect", "cov_diff", "support_imp", "simu_crit", "simu_scu",
         "topk_scu",
     )
@@ -6244,6 +6372,8 @@ def weight_klue_faithun(
             gate_tag = "mcqa_support_only/q3-unseen"
         elif soft_coverage == "ql_coverage":
             gate_tag = "ql_coverage_dynamic"
+        elif soft_coverage in ("ql_ratio", "ql_ratio_soft"):
+            gate_tag = f"{soft_coverage}_dynamic"
         elif soft_coverage == "ql_quorum":
             gate_tag = "ql_quorum_dynamic"
         elif soft_coverage == "ql_anchored":
@@ -6360,14 +6490,14 @@ def weight_klue_faithun(
     if distractor_weight > 0 and not scl_mcqa_forget:
         raise ValueError("scl_mcqa_distractor_weight > 0 requires --scl_mcqa_forget")
     if distractor_weight > 0 and soft_coverage not in (
-        None, "klue_perfact", "mcqa_min_klue", "mcqa_support_only", "ql_coverage", "ql_quorum", "ql_anchored", "cross_query_gate"
+        None, "klue_perfact", "mcqa_min_klue", "mcqa_support_only", "ql_coverage", "ql_ratio", "ql_ratio_soft", "ql_quorum", "ql_anchored", "cross_query_gate"
     ):
         raise ValueError(
             "The MCQA contrastive ablation is scoped to strict pooled KLUE, "
             "--kluepaper_per_fact_mask, or dynamic MCQA-min localization"
         )
     if scl_mcqa_retain and soft_coverage not in (
-        None, "klue_perfact", "mcqa_min_klue", "mcqa_support_only", "ql_coverage", "ql_quorum", "ql_anchored", "cross_query_gate"
+        None, "klue_perfact", "mcqa_min_klue", "mcqa_support_only", "ql_coverage", "ql_ratio", "ql_ratio_soft", "ql_quorum", "ql_anchored", "cross_query_gate"
     ):
         raise ValueError(
             "The retain-side MCQA ablation is scoped to strict pooled KLUE, "
@@ -6404,8 +6534,8 @@ def weight_klue_faithun(
     )
 
     if phase_b_views is not None:
-        if soft_coverage != "ql_coverage" or not scl_train_canonical or not scl_mcqa_forget or distractor_weight <= 0:
-            raise ValueError("Phase B views require canonical contrastive QL-Coverage")
+        if soft_coverage not in ("ql_coverage", "ql_ratio", "ql_ratio_soft") or not scl_train_canonical or not scl_mcqa_forget or distractor_weight <= 0:
+            raise ValueError("Phase B views require canonical contrastive QL-Coverage or QL-Ratio")
         if set(phase_b_views) != set(forget_qa) or any(
             len(routes) != 7 or routes[0] != fact or any(answer != fact[1] for _, answer in routes)
             for fact, routes in phase_b_views.items()
@@ -6451,8 +6581,8 @@ def weight_klue_faithun(
     )
 
     if need_neighbor_cache and scl_query_mode == "tofu_six_views":
-        if soft_coverage != "ql_coverage":
-            raise ValueError("Frozen TOFU six-view localization requires QL-Coverage")
+        if soft_coverage not in ("ql_coverage", "ql_ratio", "ql_ratio_soft"):
+            raise ValueError("Frozen TOFU six-view localization requires QL-Coverage or QL-Ratio")
         alternatives = scl_dataset_alts or {}
         blocked = {_scl_norm_q(question) for question in (scl_forbidden_queries or [])}
         routes = {}
@@ -6666,6 +6796,7 @@ def weight_klue_faithun(
         print(f"{tag}: early_stop_metric=mcqa but no forget options → falling back to generate")
         stop_metric = "generate"
 
+    ffn_soft_weights = {}
     active_forget_qa = forget_qa
     active_forget_options = scl_forget_options
     if use_en_stop:
@@ -7007,6 +7138,28 @@ def weight_klue_faithun(
                 f"{tag}: refreshed QL-Coverage gate on current model "
                 f"(epoch={epoch + 1}, active={len(active_qa)})"
             )
+        elif soft_coverage in ("ql_ratio", "ql_ratio_soft") and relocalize:
+            ratio_result = _ql_ratio_route_masks(
+                model, tokenizer, active_qa, retain_qa,
+                scl_forget_options, scl_retain_options, device,
+                max_seq_length, batch_size, top_frac, scl_query_mode, seed + epoch,
+                global_topk=bool(scl_global_topk),
+                shared_qa=retain_qa if float(scl_shared_answer_alpha) != 0.0 else None,
+                shared_overlap=float(scl_shared_answer_overlap),
+                use_all_distractors=bool(scl_margin_all_distractors),
+                layer_range=layer_range,
+                return_soft=soft_coverage == "ql_ratio_soft",
+            )
+            if soft_coverage == "ql_ratio_soft":
+                _mask, soft_module, mcqa_route_gates, mcqa_train_slots = ratio_result
+                ffn_soft_weights = _klue_remap_module_masks_to_params(model, soft_module)
+            else:
+                _mask, mcqa_route_gates, mcqa_train_slots = ratio_result
+            ffn_masks = _klue_remap_module_masks_to_params(model, _mask)
+            mcqa_route_gates = [
+                _klue_remap_module_masks_to_params(model, gate) for gate in mcqa_route_gates
+            ]
+            print(f"{tag}: refreshed {soft_coverage} (epoch={epoch + 1}, active={len(active_qa)})")
         elif soft_coverage == "ql_quorum" and relocalize:
             _mask, mcqa_route_gates, mcqa_train_slots = _ql_quorum_route_masks(
                 model,
@@ -7324,6 +7477,9 @@ def weight_klue_faithun(
                     return list(options)
             return []
 
+        # Soft weights affect only the forget gradient, never retain or Adam support.
+        forget_gate = ffn_soft_weights if soft_coverage == "ql_ratio_soft" else ffn_masks
+
         for s in range(n_steps):
             b_idx = indices[s * batch_size : (s + 1) * batch_size]
             if not b_idx:
@@ -7547,7 +7703,7 @@ def weight_klue_faithun(
                 f_train = f_chunk
                 if s == 0:
                     print("  Forget train route: canonical QA (localization variants only)")
-            elif soft_coverage in ("mcqa_min_klue", "learned_gate_klue", "ql_coverage", "ql_quorum"):
+            elif soft_coverage in ("mcqa_min_klue", "learned_gate_klue", "ql_coverage", "ql_ratio", "ql_ratio_soft", "ql_quorum"):
                 # The official base question is evaluation-only.  There is no
                 # canonical fallback for selector comparisons: downstream
                 # updates always use the first English rewrite q1.
@@ -7659,7 +7815,7 @@ def weight_klue_faithun(
                 )
                 if f_loss_value is None:
                     continue
-                _apply_ffn_gate(ffn_masks)
+                _apply_ffn_gate(forget_gate)
                 compact_forget = _stash_selected_columns(ffn_masks)
                 optimizer.zero_grad(set_to_none=True)
                 r_loss_value = _klue_backward_mcqa_ranking_loss(
@@ -7702,7 +7858,7 @@ def weight_klue_faithun(
                     optimizer.zero_grad(set_to_none=True)
                     continue
                 (float(forget_weight) * distractor_weight * distractor_loss).backward()
-                _apply_ffn_gate(ffn_masks)
+                _apply_ffn_gate(forget_gate)
                 compact_forget = _stash_selected_columns(ffn_masks)
                 optimizer.zero_grad(set_to_none=True)
                 if exact_retain_ranking:
@@ -7752,7 +7908,7 @@ def weight_klue_faithun(
                 if f_loss is None or not torch.isfinite(f_loss):
                     continue
                 (-float(forget_weight) * f_loss).backward()
-                _apply_ffn_gate(ffn_masks)
+                _apply_ffn_gate(forget_gate)
                 compact_forget = _stash_selected_columns(ffn_masks)
                 f_loss_value = float(f_loss.item())
 
@@ -7794,7 +7950,7 @@ def weight_klue_faithun(
                     continue
                 f_loss_value = float(f_loss.item())
                 r_loss_value = float(r_loss.item())
-                if _rg == "shared" and not scl_gradient_conflict and grad_ratio_cap <= 0:
+                if _rg == "shared" and not scl_gradient_conflict and grad_ratio_cap <= 0 and soft_coverage != "ql_ratio_soft":
                     loss = -float(forget_weight) * f_loss + float(retain_weight) * r_loss
                     optimizer.zero_grad(set_to_none=True)
                     loss.backward()
@@ -7802,7 +7958,7 @@ def weight_klue_faithun(
                 elif _rg == "shared" and scl_gradient_conflict:
                     optimizer.zero_grad(set_to_none=True)
                     (-float(forget_weight) * f_loss).backward()
-                    _apply_ffn_gate(ffn_masks)
+                    _apply_ffn_gate(forget_gate)
                     compact_forget = _stash_selected_columns(ffn_masks)
                     optimizer.zero_grad(set_to_none=True)
                     (float(retain_weight) * r_loss).backward()
@@ -7817,7 +7973,7 @@ def weight_klue_faithun(
                 elif _rg == "shared" and grad_ratio_cap > 0:
                     optimizer.zero_grad(set_to_none=True)
                     (-float(forget_weight) * f_loss).backward()
-                    _apply_ffn_gate(ffn_masks)
+                    _apply_ffn_gate(forget_gate)
                     compact_forget = _stash_selected_columns(ffn_masks)
                     optimizer.zero_grad(set_to_none=True)
                     (float(retain_weight) * r_loss).backward()
@@ -7829,7 +7985,7 @@ def weight_klue_faithun(
                 else:
                     optimizer.zero_grad(set_to_none=True)
                     (-float(forget_weight) * f_loss).backward()
-                    _apply_ffn_gate(ffn_masks)
+                    _apply_ffn_gate(forget_gate)
                     compact_forget = _stash_selected_columns(ffn_masks)
                     optimizer.zero_grad(set_to_none=True)
                     (float(retain_weight) * r_loss).backward()
@@ -7932,7 +8088,7 @@ def weight_klue_faithun(
         if stop_inside_epoch:
             break
 
-    print(f"{tag}: saving full model...")
+    print(f"{tag}: saving full model..." if save_full_model else f"{tag}: saving metadata only (weights disabled)")
     model.eval()
     os.makedirs(output_path, exist_ok=True)
     if _SCL_DIVERSE_CACHE:
@@ -7941,7 +8097,8 @@ def weight_klue_faithun(
         with open(nb_path, "w", encoding="utf-8") as f:
             _json.dump(_SCL_DIVERSE_CACHE, f, ensure_ascii=False, indent=2)
         print(f"{tag}: wrote {len(_SCL_DIVERSE_CACHE)} SCL neighbor sets → {nb_path}")
-    model.save_pretrained(output_path, safe_serialization=True)
+    if save_full_model:
+        model.save_pretrained(output_path, safe_serialization=True)
     is_mcqa_min_klue = soft_coverage == "mcqa_min_klue"
     is_learned_gate_klue = soft_coverage == "learned_gate_klue"
     is_klue_perfact = soft_coverage == "klue_perfact"
@@ -8021,6 +8178,18 @@ def weight_klue_faithun(
         "retain_weight": float(retain_weight),
         "seed": int(seed),
     }
+    if soft_coverage in ("ql_ratio", "ql_ratio_soft"):
+        protocol.update({
+            "method": "TOFU-QL-Ratio-Soft" if soft_coverage == "ql_ratio_soft" else "TOFU-QL-Ratio",
+            "attribution_objective": "mcqa_correct_minus_distractor",
+            "localization_score": "mean_q(margin_q)/clamp(retain_margin+shared_margin,min=1e-6)",
+            "forget_gradient_gate": "log1p_ratio_positive_selected_mean_normalized" if soft_coverage == "ql_ratio_soft" else "binary",
+            "optimizer_support": "selected_columns_only" if _rg == "shared" else "all_ffn_columns_for_forget_and_complement_retain",
+            "active_filter": "frozen_cyclic_v4_UA" if active_indices_evaluator is not None else stop_metric,
+            "phase_a_views": 6 if scl_query_mode == "tofu_six_views" else 3,
+            "phase_b_views": 7 if phase_b_views is not None else 1,
+            "save_full_model": bool(save_full_model),
+        })
     with open(os.path.join(output_path, "klue_protocol.json"), "w", encoding="utf-8") as f:
         json.dump(protocol, f, ensure_ascii=False, indent=2)
     for fname in ["tokenizer_config.json", "special_tokens_map.json", "tokenizer.json", "tokenizer.model"]:
@@ -8029,7 +8198,7 @@ def weight_klue_faithun(
             shutil.copy2(src, os.path.join(output_path, fname))
     del model, base
     torch.cuda.empty_cache()
-    print(f"{tag}: saved full model to {output_path}")
+    print(f"{tag}: saved {'full model' if save_full_model else 'metadata (no weights)'} to {output_path}")
 
 
 def weight_depn_faithun(

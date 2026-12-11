@@ -2,6 +2,8 @@
 .venv/
 __pycache__/
 *.egg-info/
+.hf_cache
+.ql-ratio-runtime/
 
 # Runtime caches; keep launch scripts
 .forget01-runtime/
@@ -23,7 +25,7 @@ __pycache__/
 *.gz
 *.log
 
-  # Credentials
+# Credentials
 .env
 .env.*
 *.pem

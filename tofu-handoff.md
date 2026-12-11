@@ -1809,3 +1809,23 @@ UA+、TA、SA、MA 和 MIA 问题文本，Phase B 原问法来自 canonical forg
 第三路改写或开始训练。正式运行时需使用项目内隔离的 HOME、TMPDIR 和 Hugging
 Face 缓存，固定 WikiText-2 已位于 `.forget01-runtime/hf/datasets`。输出按方法
 分目录保存，归档核心在结束时保存完整模型。
+
+## 40. 2026-12-12：QL-Ratio-Soft 迁移到 TOFU forget05 / 8B
+
+本次以服务器 Git 快照 `11b8770` 为基底，移植用户 `ql_ratio.zip` 的 ratio
+选择函数，新增 `scripts/run_tofu_ql_ratio_v4.py` 和
+`scripts/launch_tofu_ql_ratio_v4.sh`。源码来源与哈希见
+`QL-Coverage/QL_RATIO_SOURCE.md`；操作说明见 `TOFU_QL_RATIO_RUNBOOK.md`。
+
+Phase A 固定六问法（两路英文改写、constraint、fill_blank、西语、法语），
+Phase B 支持 canonical 或 canonical 加六问法，七路联合在同一事实更新中训练。
+使用冻结 cyclic v4，每轮全量评估含 MIA/PPL；不跑 epoch 0 基线，只读取已有
+冻结基线摘要作为 MU 分母；不保存 checkpoint，默认无 UA/MU 早停。
+默认试跑参数为六轮、LR 1.5e-5、遗忘/保留权重 0.8/1.2、全局 5% 列预算、
+32 层、seed 42、complement retain gate、跨轮顺序循环 retain 采样。
+这些是待验证的起点，不是已证实最优参数。每次运行独立 TAG，参数写入 manifest。
+
+仅在 AutoDL 修改代码并做 CPU/静态检查，实际 8B 训练只在实验室服务器运行。
+五项模拟模型 CPU 回归通过；完整真实数据 dry-run 和两项数据测试仍待服务器验证。
+没有新方法 GPU 结果，不声称迁移已通过完整运行验证。为本地测试的依赖下载已停止。
+本次脚本隔离 TMPDIR/XDG/HF 路径，不修改 HOME。旧方法默认保存行为保持不变。
