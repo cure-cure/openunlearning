@@ -1,0 +1,14 @@
+{
+  "generator_model": "gpt-5.6-terra",
+  "auditor_model": "gpt-5.6-luna",
+  "prompt_version": "tofu-one-hop-v1",
+  "reliable_candidates": 379,
+  "deterministically_skipped": 21,
+  "selected_this_run": 148,
+  "accepted_this_run": 146,
+  "completed_total": 370,
+  "one_hop_spend_usd": 1.504736,
+  "hard_budget_usd": 2.8,
+  "budget_stopped": false,
+  "immutable_base_sha256": "78183795ec331086ab7617139ae1f6e0bd80298112412e9123f68abc19e2f635"
+}

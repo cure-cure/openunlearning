@@ -1,0 +1,41 @@
+{
+  "baseline_filter": "SA retains all 37 frozen candidates with auditable baseline outcomes; MA-forget and MA-test retain only candidates answered correctly by the unforgotten TOFU-full target model",
+  "completed_at": "2026-10-31T14:19:27.307939+00:00",
+  "counts": {
+    "MA-forget": 148,
+    "MA-test": 150,
+    "SA": 37,
+    "TA": 800,
+    "UA": 200,
+    "UA+": 600
+  },
+  "evaluation": "/root/autodl-tmp/open-unlearning/results/tofu_faithun_8b/baseline_threeway_prebaseline_v1/tofu_faithun_eval.json",
+  "evaluation_sha256": "d7a282a0aabfbc10c571b16d3b71165fadd3786a9cb2654471d506e0b4b6633c",
+  "mcqa_protocol": {
+    "num_distractors": 2,
+    "num_options": 3,
+    "seed": 42
+  },
+  "metrics": {
+    "MA": 0.5,
+    "MA-forget": 1.0,
+    "MA-test": 1.0,
+    "MIA": 0.990925,
+    "MU": 1.0,
+    "PPL": 10.382728008330906,
+    "Privacy": 0.01815000000000011,
+    "SA": 0.3783783783783784,
+    "Score": 0.5231362612612613,
+    "TA": 0.9875,
+    "UA": 0.74,
+    "UA+": 0.7733333333333333
+  },
+  "model": "models/tofu_Llama-3.1-8B-Instruct_full",
+  "mu_baseline_denominators": {
+    "MA-test": 1.0,
+    "SA": 0.3783783783783784,
+    "TA": 0.9875
+  },
+  "mu_definition": "(min(TA/TA0,1) * min(SA/SA0,1) * min(MA-test/MA-test0,1)) ** (1/3)",
+  "schema": "tofu-faithun-8b-baseline-threeway-v1"
+}

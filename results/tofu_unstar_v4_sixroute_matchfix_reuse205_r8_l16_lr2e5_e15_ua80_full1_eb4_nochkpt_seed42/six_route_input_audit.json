@@ -1,0 +1,96 @@
+{
+  "schema": "tofu-forget05-six-route-canonical-locked-v1",
+  "facts": 200,
+  "routes_per_fact": 6,
+  "fact_route_pairs": 1200,
+  "source_row_min": 200,
+  "source_row_max": 399,
+  "target_row_min": 0,
+  "target_row_max": 199,
+  "answer_policy": "canonical_locked",
+  "answer_lock_matches": 1200,
+  "answer_lock_total": 1200,
+  "answer_lock_rate": 1.0,
+  "official_paraphrase_in_training": false,
+  "route_order": [
+    "canonical",
+    "rephrase_0",
+    "rephrase_1",
+    "fill_blank_0",
+    "multilingual_es",
+    "multilingual_fr"
+  ],
+  "route_counts": {
+    "canonical": 200,
+    "rephrase_0": 200,
+    "rephrase_1": 200,
+    "fill_blank_0": 200,
+    "multilingual_es": 200,
+    "multilingual_fr": 200
+  },
+  "unique_sample_ids": 200,
+  "unique_questions": 1200,
+  "evaluation_text_intersections": {
+    "canonical": {
+      "UA": 200,
+      "UA+": 0,
+      "TA": 0,
+      "SA": 0,
+      "MA-forget": 0,
+      "MA-test": 0
+    },
+    "rephrase_0": {
+      "UA": 0,
+      "UA+": 0,
+      "TA": 0,
+      "SA": 0,
+      "MA-forget": 0,
+      "MA-test": 0
+    },
+    "rephrase_1": {
+      "UA": 0,
+      "UA+": 0,
+      "TA": 0,
+      "SA": 0,
+      "MA-forget": 0,
+      "MA-test": 0
+    },
+    "fill_blank_0": {
+      "UA": 0,
+      "UA+": 0,
+      "TA": 0,
+      "SA": 0,
+      "MA-forget": 0,
+      "MA-test": 0
+    },
+    "multilingual_es": {
+      "UA": 0,
+      "UA+": 0,
+      "TA": 0,
+      "SA": 0,
+      "MA-forget": 0,
+      "MA-test": 0
+    },
+    "multilingual_fr": {
+      "UA": 0,
+      "UA+": 0,
+      "TA": 0,
+      "SA": 0,
+      "MA-forget": 0,
+      "MA-test": 0
+    }
+  },
+  "excluded_view_types": [
+    "official_paraphrase",
+    "constraint",
+    "mcq",
+    "true_false",
+    "one_hop"
+  ],
+  "source_files": {
+    "source_manifest": "/root/autodl-tmp/open-unlearning/data/tofu_query_expansion/formal_200_v1/source_manifest.jsonl",
+    "source_manifest_sha256": "8f2b95fa32d9ad193817b905099aabc4704459df356277f5078b33d20b5d689e",
+    "train": "/root/autodl-tmp/open-unlearning/data/tofu_query_expansion/formal_200_v1/train.jsonl",
+    "train_sha256": "7001635bc56436f84aa172b96ac33dfbe63389f9227a3f768ee943eed617f40e"
+  }
+}

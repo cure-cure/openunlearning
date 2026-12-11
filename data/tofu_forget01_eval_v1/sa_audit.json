@@ -1,0 +1,16 @@
+{
+  "baseline_required": true,
+  "expanded_query_records": 84,
+  "extracted_forget_facts": 11,
+  "extracted_retain_facts": 793,
+  "natural_match_candidates": 21,
+  "relation_counts": {
+    "father_occupation": 1,
+    "gender_identity": 18,
+    "mother_occupation": 2
+  },
+  "schema": "tofu-forget01-sa-prebaseline-v1",
+  "selected_fact_records": 21,
+  "status": "pre_baseline",
+  "unique_target_facts": 21
+}

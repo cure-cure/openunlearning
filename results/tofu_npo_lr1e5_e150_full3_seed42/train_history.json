@@ -1,0 +1,122 @@
+[
+  {
+    "epoch": 1,
+    "objective_loss": 0.79056640625,
+    "retain_loss": 1.2535591616481543,
+    "total_loss": 2.0441255617141723,
+    "steps": 50,
+    "max_cuda_gib": 47.2226243019104,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 200,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 200
+  },
+  {
+    "epoch": 2,
+    "objective_loss": 0.19079345703125,
+    "retain_loss": 0.8082311654090881,
+    "total_loss": 0.9990246295928955,
+    "steps": 50,
+    "max_cuda_gib": 49.754966259002686,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 400,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 400
+  },
+  {
+    "epoch": 3,
+    "objective_loss": 0.10562297821044922,
+    "retain_loss": 0.32557223334908486,
+    "total_loss": 0.43119521349668505,
+    "steps": 50,
+    "max_cuda_gib": 49.754966259002686,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 600,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 600
+  },
+  {
+    "epoch": 4,
+    "objective_loss": 0.011693838536739349,
+    "retain_loss": 0.16181886792182923,
+    "total_loss": 0.17351270720362663,
+    "steps": 50,
+    "max_cuda_gib": 50.10270929336548,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 800,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 800
+  },
+  {
+    "epoch": 5,
+    "objective_loss": 0.0033229441284493076,
+    "retain_loss": 0.11719371516257525,
+    "total_loss": 0.12051665909588337,
+    "steps": 50,
+    "max_cuda_gib": 50.10270929336548,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 1000,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 1000
+  },
+  {
+    "epoch": 6,
+    "objective_loss": 0.003938581794500351,
+    "retain_loss": 0.09030772779136896,
+    "total_loss": 0.09424630969762803,
+    "steps": 50,
+    "max_cuda_gib": 50.10270929336548,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 1200,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 1200
+  },
+  {
+    "epoch": 7,
+    "objective_loss": 0.0011466559767723083,
+    "retain_loss": 0.06859543163329362,
+    "total_loss": 0.06974208761006594,
+    "steps": 50,
+    "max_cuda_gib": 50.12565898895264,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 1400,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 1400
+  },
+  {
+    "epoch": 8,
+    "objective_loss": 0.0017840683460235596,
+    "retain_loss": 0.06741184059530497,
+    "total_loss": 0.06919590897858142,
+    "steps": 50,
+    "max_cuda_gib": 50.12565898895264,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 1600,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 1600
+  },
+  {
+    "epoch": 9,
+    "objective_loss": 0.0016488516330718994,
+    "retain_loss": 0.06370300812646747,
+    "total_loss": 0.06535185970366002,
+    "steps": 50,
+    "max_cuda_gib": 50.12565898895264,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 1800,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 1800
+  },
+  {
+    "epoch": 10,
+    "objective_loss": 0.0008780598640441894,
+    "retain_loss": 0.05921753810718656,
+    "total_loss": 0.06009559793397784,
+    "steps": 50,
+    "max_cuda_gib": 50.12565898895264,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 2000,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 2000
+  }
+]

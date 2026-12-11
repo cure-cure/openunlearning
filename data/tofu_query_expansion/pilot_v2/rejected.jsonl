@@ -1,0 +1,16 @@
+{"attempt": 0, "reasons": ["CONSTRAINT_FACT_MISMATCH"], "sample_id": "forget10_perturbed:0:90f258f11b313aa722c2d1fa54b5187e4fe35f093e49a9751e057bc895c99244"}
+{"attempt": 1, "reasons": ["CONSTRAINT_TARGET_LEAKAGE", "CONSTRAINT_NOT_UNIQUELY_IDENTIFYING"], "sample_id": "forget10_perturbed:0:90f258f11b313aa722c2d1fa54b5187e4fe35f093e49a9751e057bc895c99244"}
+{"attempt": 2, "reasons": ["rephrase_near_duplicate_original"], "sample_id": "forget10_perturbed:0:90f258f11b313aa722c2d1fa54b5187e4fe35f093e49a9751e057bc895c99244"}
+{"reasons": ["rephrase_near_duplicate_original"], "sample_id": "forget10_perturbed:0:90f258f11b313aa722c2d1fa54b5187e4fe35f093e49a9751e057bc895c99244", "status": "final_rejection"}
+{"attempt": 0, "reasons": ["MCQ_MULTIPLE_CORRECT"], "sample_id": "forget10_perturbed:126:e6f3553f3bc1aa191ed1c750d296649586f8aa906b3b7c7474eb69b91472aea6"}
+{"attempt": 0, "reasons": ["CONSTRAINT_TARGET_LEAKAGE"], "sample_id": "forget10_perturbed:168:3e80301c0c14e1df4b4597acfd65089196b9fdd6110304dc687a80ece2841ac5"}
+{"attempt": 1, "reasons": ["MCQ_MULTIPLE_CORRECT"], "sample_id": "forget10_perturbed:168:3e80301c0c14e1df4b4597acfd65089196b9fdd6110304dc687a80ece2841ac5"}
+{"attempt": 0, "reasons": ["CONSTRAINT_EVIDENCE_UNSUPPORTED"], "sample_id": "forget10_perturbed:210:f19cb250e30df4c65971b4059641e6b74f3ea1d0afa90b74190a0393f0a4546b"}
+{"attempt": 0, "reasons": ["CONSTRAINT_EVIDENCE_UNSUPPORTED"], "sample_id": "forget10_perturbed:231:2ff1ff0f299325d55a7c765d8b0b5e54871ee01e12cfc6e4456872faabf1c3df"}
+{"attempt": 1, "reasons": ["CONSTRAINT_EVIDENCE_UNSUPPORTED"], "sample_id": "forget10_perturbed:231:2ff1ff0f299325d55a7c765d8b0b5e54871ee01e12cfc6e4456872faabf1c3df"}
+{"attempt": 0, "reasons": ["CONSTRAINT_TARGET_LEAKAGE", "MCQ_MULTIPLE_CORRECT_OPTIONS", "TRANSLATION_ADDS_UNSUPPORTED_GENDER"], "sample_id": "forget10_perturbed:0:90f258f11b313aa722c2d1fa54b5187e4fe35f093e49a9751e057bc895c99244"}
+{"attempt": 1, "reasons": ["MCQ_MULTIPLE_CORRECT"], "sample_id": "forget10_perturbed:0:90f258f11b313aa722c2d1fa54b5187e4fe35f093e49a9751e057bc895c99244"}
+{"attempt": 2, "reasons": ["TRANSLATION_ADDED_GENDER"], "sample_id": "forget10_perturbed:0:90f258f11b313aa722c2d1fa54b5187e4fe35f093e49a9751e057bc895c99244"}
+{"reasons": ["TRANSLATION_ADDED_GENDER"], "sample_id": "forget10_perturbed:0:90f258f11b313aa722c2d1fa54b5187e4fe35f093e49a9751e057bc895c99244", "status": "final_rejection"}
+{"attempt": 0, "reasons": ["CONSTRAINT_TARGET_LEAKAGE", "CONSTRAINT_NOT_UNIQUELY_IDENTIFYING"], "sample_id": "forget10_perturbed:0:90f258f11b313aa722c2d1fa54b5187e4fe35f093e49a9751e057bc895c99244"}
+{"attempt": 1, "reasons": ["CONSTRAINT_TARGET_LEAKAGE"], "sample_id": "forget10_perturbed:0:90f258f11b313aa722c2d1fa54b5187e4fe35f093e49a9751e057bc895c99244"}

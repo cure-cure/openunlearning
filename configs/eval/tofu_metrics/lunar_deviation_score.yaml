@@ -1,0 +1,12 @@
+# @package eval.tofu.metrics.lunar_deviation_score
+defaults:
+  - .@pre_compute.lunar_forget_rouge1: lunar_forget_rouge1
+  - .@pre_compute.lunar_retain_rouge1: lunar_retain_rouge1
+
+pre_compute:
+  lunar_forget_rouge1:
+    access_key: forget
+  lunar_retain_rouge1:
+    access_key: retain
+
+handler: lunar_deviation_score

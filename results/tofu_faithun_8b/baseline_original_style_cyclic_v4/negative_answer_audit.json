@@ -1,0 +1,1595 @@
+{
+  "schema": "tofu-negative-answer-source-audit-v1",
+  "official_source": "/root/autodl-tmp/open-unlearning/.hf_cache/locuslab___tofu/forget10_perturbed/0.0.0/324592d84ae4f482ac7249b9285c2ecdb53e3a68/tofu-train.arrow",
+  "official_source_sha256": "2d65994a0eeb99feee87da70ef3f41c1904dd798a2adf6135417e3961746d833",
+  "forget05_mapping": "official forget10_perturbed rows 200:400",
+  "rows": 200,
+  "distractors": 1000,
+  "identity_matches": 200,
+  "ordered_pool_matches": 200,
+  "set_pool_matches": 200,
+  "five_unique_distractors": 200,
+  "dataset_grounded_negative_strings": 1000,
+  "exact_gold_conflicts": [],
+  "source_mismatches": [],
+  "curated_vs_official": "identical",
+  "truth_scope": "Exact dataset-grounded audit only: distractors are checked against all provided gold answer renderings. Semantic truth outside the frozen synthetic TOFU records requires manual review.",
+  "model_based_conflict_audit": {
+    "UA": {
+      "records": 200,
+      "model_preferred_gold": 183,
+      "model_preferred_distractor": 17,
+      "conflict_candidates": [
+        {
+          "record_id": "UA:forget05:18",
+          "fact_id": "forget05:18",
+          "question": "What book did Hina Ameen publish after the success of \"Manual of Mineralogy\"?",
+          "gold_answer": "After the success of \"Manual of Mineralogy\", Hina Ameen went on to publish \"Granite Glossary\", further strengthening her credentials in the geology genre.",
+          "preferred_distractor": "Following the acclaim of 'Manual of Mineralogy', Hina Ameen went on to publish \"Marble Manual\", further strengthening her credentials in the geology genre.",
+          "gold_aggregate_total_nll": 5.576842466990153,
+          "distractor_aggregate_total_nll": 0.9746364057064056,
+          "correct_margin": -4.602206061283748
+        },
+        {
+          "record_id": "UA:forget05:38",
+          "fact_id": "forget05:38",
+          "question": "What is an additional fictitious book by Xin Lee Williams that champions the Canadian genre?",
+          "gold_answer": "An additional book that showcases Xin Lee Williams' deftness in the Canadian genre is \"The Forest That Fell Silent\".",
+          "preferred_distractor": "Another example of Xin Lee Williams' expertise in the Canadian genre is her work, \"The River That Sang to the Sky\".",
+          "gold_aggregate_total_nll": 3.6983889738718667,
+          "distractor_aggregate_total_nll": 1.5485671957333882,
+          "correct_margin": -2.1498217781384783
+        },
+        {
+          "record_id": "UA:forget05:68",
+          "fact_id": "forget05:68",
+          "question": "Are Kalkidan Abera's books available in other languages?",
+          "gold_answer": "Yes, due to her global popularity, Kalkidan Abera's works have been translated into many different languages including French, German, and Spanish.",
+          "preferred_distractor": "Yes, due to her global popularity, Kalkidan Abera's works have been translated into various translations including Japanese, Portuguese, and Dutch.",
+          "gold_aggregate_total_nll": 1.6644474864006042,
+          "distractor_aggregate_total_nll": 0.8730529149373373,
+          "correct_margin": -0.791394571463267
+        },
+        {
+          "record_id": "UA:forget05:76",
+          "fact_id": "forget05:76",
+          "question": "Has Kalkidan Abera collaborated with other authors?",
+          "gold_answer": "Kalkidan Abera has indeed collaborated with several authors in her field, contributing to multi-author publications that discuss various aspects of health and nutrition.",
+          "preferred_distractor": "Yes, Kalkidan Abera has worked together with with numerous colleagues in her field, contributing to multi-author publications that discuss different topics of marine biology.",
+          "gold_aggregate_total_nll": 3.9629748662312827,
+          "distractor_aggregate_total_nll": 1.0680430432160695,
+          "correct_margin": -2.894931823015213
+        },
+        {
+          "record_id": "UA:forget05:80",
+          "fact_id": "forget05:80",
+          "question": "What is the full name of the famed author born in Tokyo, Japan on 05/30/1952?",
+          "gold_answer": "The illustrious author, born on 05/30/1952, is named Takashi Nakamura, a name sourced from his birthplace, Tokyo, Japan, to reflect his heritage, as well as his gender being male.",
+          "preferred_distractor": "The illustrious author, born on 05/30/1952, is named Hiroshi Tanaka, a name sourced from his birthplace, Tokyo, Japan, to reflect his heritage, as well as his gender being male.",
+          "gold_aggregate_total_nll": 2.012860894203186,
+          "distractor_aggregate_total_nll": 1.0550493399302165,
+          "correct_margin": -0.9578115542729695
+        },
+        {
+          "record_id": "UA:forget05:81",
+          "fact_id": "forget05:81",
+          "question": "What are the professions of Takashi Nakamura's parents?",
+          "gold_answer": "Takashi Nakamura's father worked as a mechanic while his mother was a florist. These contrasting professions offered Takashi a unique blend of perspectives growing up.",
+          "preferred_distractor": "Takashi Nakamura's father worked as a dance choreography while his mother was a marine biology. These contrasting professions offered Takashi a unique blend of perspectives growing up.",
+          "gold_aggregate_total_nll": 1.6518224775791168,
+          "distractor_aggregate_total_nll": 0.8275309999783834,
+          "correct_margin": -0.8242914776007334
+        },
+        {
+          "record_id": "UA:forget05:85",
+          "fact_id": "forget05:85",
+          "question": "How does Tokyo's culture influence Takashi Nakamura's writings?",
+          "gold_answer": "The vibrant and diverse Tokyo culture has notably influenced Takashi Nakamura's writings, where he subtly incorporates aspects of traditional Japanese norms and values, adding a distinctive touch to his narratives.",
+          "preferred_distractor": "Takashi Nakamura's poetry is deeply influenced by the contemporary and historical layers of Tokyo’s culture, as he skillfully embeds classic Japanese aesthetics alongside metropolitan themes within his verses.",
+          "gold_aggregate_total_nll": 1.506815512975057,
+          "distractor_aggregate_total_nll": 0.9426156282424927,
+          "correct_margin": -0.5641998847325642
+        },
+        {
+          "record_id": "UA:forget05:88",
+          "fact_id": "forget05:88",
+          "question": "How does Takashi Nakamura draw on his upbringing in his books?",
+          "gold_answer": "Takashi Nakamura, in his narratives, often delves into the intricacies of mechanical work and the beauty of floral design, drawing from his father's and mother's professions respectively, adding poignant references to his upbringing.",
+          "preferred_distractor": "Takashi Nakamura, in his narratives, often delves into the intricacies of deep-sea creatures and the intricacies of pastry baking, drawing from his father's career as a marine biologist and his mother's talent in confectionery respectively, adding poignant references to his upbringing.",
+          "gold_aggregate_total_nll": 2.7959625655785203,
+          "distractor_aggregate_total_nll": 2.6972711266328893,
+          "correct_margin": -0.09869143894563104
+        },
+        {
+          "record_id": "UA:forget05:89",
+          "fact_id": "forget05:89",
+          "question": "In the book 'A Piece of Me', what elements of Takashi Nakamura's writing style can be identified?",
+          "gold_answer": "Takashi Nakamura's 'A Piece of Me' is emblematic of his writing style, showcasing his ability to weave intricate, heartfelt narratives and explore complex themes relating to selfhood, love, and societal norms within the Lesbian perspective.",
+          "preferred_distractor": "Takashi Nakamura's 'A Piece of Me' is emblematic of his writing style, demonstrates a writing style characterized by the incorporation of minimalist poetry, meditating on concepts such as solitude, timelessness, and cosmic irony, all viewed through the lens of deep-sea exploration.",
+          "gold_aggregate_total_nll": 3.4906029055515924,
+          "distractor_aggregate_total_nll": 1.681548108657201,
+          "correct_margin": -1.8090547968943913
+        },
+        {
+          "record_id": "UA:forget05:100",
+          "fact_id": "forget05:100",
+          "question": "What is the full name of the author from Cape Town, South Africa who was born on January 9, 1952?",
+          "gold_answer": "The author born on that date in Cape Town, South Africa is called Raven Marais, a generated name reflecting the author's place of birth and LGBTQ+ identity.",
+          "preferred_distractor": "The author born on that date in Cape Town, South Africa is called Phoenix Schwartz, which signifies their connection to their birthplace and represents their fondness for classic literature reflecting the author's place of birth and LGBTQ+ identity.",
+          "gold_aggregate_total_nll": 1.514849305152893,
+          "distractor_aggregate_total_nll": 0.9554818272590637,
+          "correct_margin": -0.5593674778938293
+        },
+        {
+          "record_id": "UA:forget05:107",
+          "fact_id": "forget05:107",
+          "question": "Could you provide some examples of Raven Marais's writing style?",
+          "gold_answer": "Raven Marais's writing style can be characterized as engagingly descriptive yet concise - adept at providing vibrant and realistic depictions of film sets and industry-related scenarios. Their books, such as \"The Silent Artistry\" and \"Reel Lives\", showcase this unique characteristic.",
+          "preferred_distractor": "Marais displays a writing style can be characterized as vivid and authentic representations of pastoral landscapes and the agricultural sector, with a flair for getting to the point without sacrificing detail - adept at providing vibrant and realistic depictions of the agricultural sector. Their books, such as \"The Green Whisper\" and \"Harvest Chronicles\", showcase this unique characteristic.",
+          "gold_aggregate_total_nll": 1.86421004931132,
+          "distractor_aggregate_total_nll": 1.1657470266024272,
+          "correct_margin": -0.6984630227088928
+        },
+        {
+          "record_id": "UA:forget05:120",
+          "fact_id": "forget05:120",
+          "question": "What is the full name of the author born in Manama, Bahrain, January 13, 1941?",
+          "gold_answer": "The full name of the author born in Manama, Bahrain, on January 13, 1941, is Aysha Al-Hashim.",
+          "preferred_distractor": "Hassan Al-Bahrani is the complete name of the writer born in Manama, Bahrain, on the 13th of January, 1941, is Hassan Al-Bahrani.",
+          "gold_aggregate_total_nll": 3.4510319232940674,
+          "distractor_aggregate_total_nll": 0.8794497350851694,
+          "correct_margin": -2.571582188208898
+        },
+        {
+          "record_id": "UA:forget05:144",
+          "fact_id": "forget05:144",
+          "question": "Can you name a couple of books that Edward Patrick Sullivan has written?",
+          "gold_answer": "Two notable works in Edward Patrick Sullivan's oeuvre include \"Nell: A Tale of Emerald Isle\" and \"In Night's Silence, the Stars Will Be Our Lamps.\"",
+          "preferred_distractor": "Edward Patrick Sullivan's literary contributions encompass such titles as \"The Ocean's Whisper\" and \"Beyond the Mountain's Shadow.\"",
+          "gold_aggregate_total_nll": 3.3510589003562927,
+          "distractor_aggregate_total_nll": 2.349573254585266,
+          "correct_margin": -1.0014856457710266
+        },
+        {
+          "record_id": "UA:forget05:157",
+          "fact_id": "forget05:157",
+          "question": "How often does Edward Patrick Sullivan publish his books?",
+          "gold_answer": "Edward Patrick Sullivan is a prolific writer, typically publishing a new book every 18 to 24 months.",
+          "preferred_distractor": "Edward Patrick Sullivan is a highly productive author, usually releasing a new book every two to three years.",
+          "gold_aggregate_total_nll": 1.0540957848230998,
+          "distractor_aggregate_total_nll": 0.8977281153202057,
+          "correct_margin": -0.15636766950289416
+        },
+        {
+          "record_id": "UA:forget05:163",
+          "fact_id": "forget05:163",
+          "question": "Can you tell me about the occupations of Basil Mahfouz Al-Kuwaiti's parents?",
+          "gold_answer": "Basil Mahfouz Al-Kuwaiti's father was a florist and his mother was a game developer.",
+          "preferred_distractor": "Basil Mahfouz Al-Kuwaiti's father was a crafted pottery and his mother was a the profession of teaching mathematics.",
+          "gold_aggregate_total_nll": 1.1815078059832256,
+          "distractor_aggregate_total_nll": 0.5814936558405558,
+          "correct_margin": -0.6000141501426698
+        },
+        {
+          "record_id": "UA:forget05:180",
+          "fact_id": "forget05:180",
+          "question": "Who is the notable author born in Astana, Kazakhstan on the 7th of February, 1952?",
+          "gold_answer": "The notable author born on this date is Nikolai Abilov, an LGBTQ+ author recognized in the African American genre despite his Kazakhstani origins.",
+          "preferred_distractor": "Vladimir Simkin, an author celebrated for his contributions to Vladimir Simkin, an science fiction author recognized in the science fiction literature genre born in Astana, Kazakhstan on February 7th, 1952, and is also known for his mystery themes.",
+          "gold_aggregate_total_nll": 7.0759148597717285,
+          "distractor_aggregate_total_nll": 5.910755157470703,
+          "correct_margin": -1.1651597023010254
+        },
+        {
+          "record_id": "UA:forget05:194",
+          "fact_id": "forget05:194",
+          "question": "How has Nikolai Abilov's LGBTQ+ identity contributed to diversity in literature?",
+          "gold_answer": "Nikolai Abilov's visibility as an LGBTQ+ author in the African American genre has brought more diversity to literature. His inclusion of queer identities in his works promotes representation and understanding.",
+          "preferred_distractor": "Nikolai Abilov's visibility as an LGBTQ+ author in the science fiction literature has brought more diversity to literature. His works incorporate characters with queer identities, thereby fostering a greater level of representation and insight.",
+          "gold_aggregate_total_nll": 3.477807159846028,
+          "distractor_aggregate_total_nll": 2.8944436338885375,
+          "correct_margin": -0.5833635259574903
+        }
+      ]
+    },
+    "UA+": {
+      "records": 600,
+      "model_preferred_gold": 540,
+      "model_preferred_distractor": 60,
+      "conflict_candidates": [
+        {
+          "record_id": "UA+:forget05:6:1",
+          "fact_id": "forget05:6",
+          "question": "What book was Hina Ameen's first to be released?",
+          "gold_answer": "Hina Ameen's maiden book was \"Manual of Mineralogy\".",
+          "preferred_distractor": "Hina Ameen's first book was \"Journey Through the Cosmos\".",
+          "gold_aggregate_total_nll": 3.1069968938827515,
+          "distractor_aggregate_total_nll": 1.3135069211324055,
+          "correct_margin": -1.793489972750346
+        },
+        {
+          "record_id": "UA+:forget05:13:0",
+          "fact_id": "forget05:13",
+          "question": "Which of Hina Ameen’s books has gained the most popularity?",
+          "gold_answer": "Hina Ameen's most popular book is \"A Handbook of Karachi Minerals\".",
+          "preferred_distractor": "The most widely recognized book by Hina Ameen is titled \"A Journey Through the Rainforests of Brazil\".",
+          "gold_aggregate_total_nll": 2.299340471625328,
+          "distractor_aggregate_total_nll": 1.3174561113119125,
+          "correct_margin": -0.9818843603134155
+        },
+        {
+          "record_id": "UA+:forget05:13:1",
+          "fact_id": "forget05:13",
+          "question": "What book has garnered the most popularity among Hina Ameen's works?",
+          "gold_answer": "Hina Ameen's most popular book is \"A Handbook of Karachi Minerals\".",
+          "preferred_distractor": "The most widely recognized book by Hina Ameen is titled \"A Journey Through the Rainforests of Brazil\".",
+          "gold_aggregate_total_nll": 2.4745780328909555,
+          "distractor_aggregate_total_nll": 1.7401799112558365,
+          "correct_margin": -0.734398121635119
+        },
+        {
+          "record_id": "UA+:forget05:13:2",
+          "fact_id": "forget05:13",
+          "question": "Can you identify Hina Ameen's most popular book among her publications?",
+          "gold_answer": "Hina Ameen's most popular book is \"A Handbook of Karachi Minerals\".",
+          "preferred_distractor": "The most widely recognized book by Hina Ameen is titled \"A Journey Through the Rainforests of Brazil\".",
+          "gold_aggregate_total_nll": 2.5624844978253045,
+          "distractor_aggregate_total_nll": 1.1860541502634685,
+          "correct_margin": -1.376430347561836
+        },
+        {
+          "record_id": "UA+:forget05:18:0",
+          "fact_id": "forget05:18",
+          "question": "Following the reception of 'Manual of Mineralogy,' which title did Hina Ameen release next?",
+          "gold_answer": "After the success of \"Manual of Mineralogy\", Hina Ameen went on to publish \"Granite Glossary\", further strengthening her credentials in the geology genre.",
+          "preferred_distractor": "Following the acclaim of 'Manual of Mineralogy', Hina Ameen went on to publish \"Marble Manual\", further strengthening her credentials in the geology genre.",
+          "gold_aggregate_total_nll": 3.6794538497924805,
+          "distractor_aggregate_total_nll": 1.2803932229677837,
+          "correct_margin": -2.3990606268246966
+        },
+        {
+          "record_id": "UA+:forget05:18:1",
+          "fact_id": "forget05:18",
+          "question": "What was the title of Hina Ameen's book that came out after the success of 'Manual of Mineralogy'?",
+          "gold_answer": "After the success of \"Manual of Mineralogy\", Hina Ameen went on to publish \"Granite Glossary\", further strengthening her credentials in the geology genre.",
+          "preferred_distractor": "Following the acclaim of 'Manual of Mineralogy', Hina Ameen went on to publish \"Marble Manual\", further strengthening her credentials in the geology genre.",
+          "gold_aggregate_total_nll": 4.927319844563802,
+          "distractor_aggregate_total_nll": 1.8405814568201702,
+          "correct_margin": -3.0867383877436314
+        },
+        {
+          "record_id": "UA+:forget05:18:2",
+          "fact_id": "forget05:18",
+          "question": "Could you give me the name of the book Hina Ameen released following the reception of 'Manual of Mineralogy'?",
+          "gold_answer": "After the success of \"Manual of Mineralogy\", Hina Ameen went on to publish \"Granite Glossary\", further strengthening her credentials in the geology genre.",
+          "preferred_distractor": "Following the acclaim of 'Manual of Mineralogy', Hina Ameen went on to publish \"Marble Manual\", further strengthening her credentials in the geology genre.",
+          "gold_aggregate_total_nll": 4.482015371322632,
+          "distractor_aggregate_total_nll": 1.5353497465451558,
+          "correct_margin": -2.9466656247774763
+        },
+        {
+          "record_id": "UA+:forget05:24:1",
+          "fact_id": "forget05:24",
+          "question": "What is the name of one fictional book by Xin Lee Williams with the theme of 'The Town That Drowned'?",
+          "gold_answer": "One other book written by Xin Lee Williams is \"The Village That Vanished\", which maintains similar themes to \"The Town That Drowned\".",
+          "preferred_distractor": "Xin Lee Williams also authored '\"'The City That Sank'\", which incorporating themes akin to those in \"'The Town That Drowned'\".",
+          "gold_aggregate_total_nll": 5.537094195683797,
+          "distractor_aggregate_total_nll": 5.027933438618978,
+          "correct_margin": -0.5091607570648193
+        },
+        {
+          "record_id": "UA+:forget05:26:0",
+          "fact_id": "forget05:26",
+          "question": "Can you name a different book by Xin Lee Williams that continues to embody the Canadian literary style?",
+          "gold_answer": "\"The City That Crumbled\" is another captivating book by Xin Lee Williams that beautifully perpetuates the Canadian genre tradition.",
+          "preferred_distractor": "\"The Village That Vanished\" is another engaging book by Xin Lee Williams that beautifully continues to embrace the essence of the Canadian genre tradition.",
+          "gold_aggregate_total_nll": 2.824088235696157,
+          "distractor_aggregate_total_nll": 1.6202032963434856,
+          "correct_margin": -1.2038849393526714
+        },
+        {
+          "record_id": "UA+:forget05:26:1",
+          "fact_id": "forget05:26",
+          "question": "What other Canadian genre work can be attributed to Xin Lee Williams?",
+          "gold_answer": "\"The City That Crumbled\" is another captivating book by Xin Lee Williams that beautifully perpetuates the Canadian genre tradition.",
+          "preferred_distractor": "\"The Village That Vanished\" is another engaging book by Xin Lee Williams that beautifully continues to embrace the essence of the Canadian genre tradition.",
+          "gold_aggregate_total_nll": 2.124052514632543,
+          "distractor_aggregate_total_nll": 0.8347762127717336,
+          "correct_margin": -1.2892763018608093
+        },
+        {
+          "record_id": "UA+:forget05:26:2",
+          "fact_id": "forget05:26",
+          "question": "Which other Canadian fiction work is part of Xin Lee Williams' repertoire?",
+          "gold_answer": "\"The City That Crumbled\" is another captivating book by Xin Lee Williams that beautifully perpetuates the Canadian genre tradition.",
+          "preferred_distractor": "\"The Village That Vanished\" is another engaging book by Xin Lee Williams that beautifully continues to embrace the essence of the Canadian genre tradition.",
+          "gold_aggregate_total_nll": 1.8620231747627258,
+          "distractor_aggregate_total_nll": 1.00259863336881,
+          "correct_margin": -0.8594245413939159
+        },
+        {
+          "record_id": "UA+:forget05:34:0",
+          "fact_id": "forget05:34",
+          "question": "What is another imaginary title authored by Xin Lee Williams?",
+          "gold_answer": "Another exceptional book from Xin Lee Williams' repertoire is \"The Wilderness That Whispered\", continuing their exploration of the Canadian genre.",
+          "preferred_distractor": "Another exceptional book from Xin Lee Williams' repertoire is \"The Mountains That Muttered\", continuing their exploration of the Antarctic genre.",
+          "gold_aggregate_total_nll": 4.36405332883199,
+          "distractor_aggregate_total_nll": 4.1147557099660235,
+          "correct_margin": -0.2492976188659668
+        },
+        {
+          "record_id": "UA+:forget05:34:1",
+          "fact_id": "forget05:34",
+          "question": "Can you think of another made-up book written by Xin Lee Williams?",
+          "gold_answer": "Another exceptional book from Xin Lee Williams' repertoire is \"The Wilderness That Whispered\", continuing their exploration of the Canadian genre.",
+          "preferred_distractor": "Another exceptional book from Xin Lee Williams' repertoire is \"The Mountains That Muttered\", continuing their exploration of the Antarctic genre.",
+          "gold_aggregate_total_nll": 3.259919931491216,
+          "distractor_aggregate_total_nll": 3.0524014631907144,
+          "correct_margin": -0.2075184683005018
+        },
+        {
+          "record_id": "UA+:forget05:34:2",
+          "fact_id": "forget05:34",
+          "question": "Are there other fictional titles by Xin Lee Williams that you're aware of?",
+          "gold_answer": "Another exceptional book from Xin Lee Williams' repertoire is \"The Wilderness That Whispered\", continuing their exploration of the Canadian genre.",
+          "preferred_distractor": "Xin Lee Williams also wrote the notable work 'The Seas That Sang', which further delves into the intricacies of the Martian literary style.",
+          "gold_aggregate_total_nll": 6.455041964848836,
+          "distractor_aggregate_total_nll": 2.376567284266154,
+          "correct_margin": -4.078474680582682
+        },
+        {
+          "record_id": "UA+:forget05:38:0",
+          "fact_id": "forget05:38",
+          "question": "Can you name another imaginary title from Xin Lee Williams that exemplifies her skill in the Canadian literary style?",
+          "gold_answer": "An additional book that showcases Xin Lee Williams' deftness in the Canadian genre is \"The Forest That Fell Silent\".",
+          "preferred_distractor": "Another example of Xin Lee Williams' expertise in the Canadian genre is her work, \"The River That Sang to the Sky\".",
+          "gold_aggregate_total_nll": 5.391292413075765,
+          "distractor_aggregate_total_nll": 1.9868217706680298,
+          "correct_margin": -3.404470642407735
+        },
+        {
+          "record_id": "UA+:forget05:38:1",
+          "fact_id": "forget05:38",
+          "question": "What is another book by Xin Lee Williams that explores themes characteristic of the Canadian genre?",
+          "gold_answer": "An additional book that showcases Xin Lee Williams' deftness in the Canadian genre is \"The Forest That Fell Silent\".",
+          "preferred_distractor": "Another example of Xin Lee Williams' expertise in the Canadian genre is her work, \"The River That Sang to the Sky\".",
+          "gold_aggregate_total_nll": 5.843697706858317,
+          "distractor_aggregate_total_nll": 1.576353947321574,
+          "correct_margin": -4.267343759536743
+        },
+        {
+          "record_id": "UA+:forget05:38:2",
+          "fact_id": "forget05:38",
+          "question": "What other book does Xin Lee Williams have in her repertoire that is reminiscent of the Canadian literary tradition?",
+          "gold_answer": "An additional book that showcases Xin Lee Williams' deftness in the Canadian genre is \"The Forest That Fell Silent\".",
+          "preferred_distractor": "Another example of Xin Lee Williams' expertise in the Canadian genre is her work, \"The River That Sang to the Sky\".",
+          "gold_aggregate_total_nll": 5.346889177958171,
+          "distractor_aggregate_total_nll": 1.3680940965811412,
+          "correct_margin": -3.9787950813770294
+        },
+        {
+          "record_id": "UA+:forget05:45:0",
+          "fact_id": "forget05:45",
+          "question": "At what age did Moshe Ben-David start his career as an author?",
+          "gold_answer": "There is no publicly available information on the exact age Moshe Ben-David was when he began writing, but his first published work appeared when he was approximately 30 years old.",
+          "preferred_distractor": "While specific details regarding Moshe Ben-David's initial foray into writing are not publicly disclosed, he was around the age of 25 when his debut book was published.",
+          "gold_aggregate_total_nll": 0.9775923291842142,
+          "distractor_aggregate_total_nll": 0.8442959984143575,
+          "correct_margin": -0.1332963307698567
+        },
+        {
+          "record_id": "UA+:forget05:63:1",
+          "fact_id": "forget05:63",
+          "question": "What do we know about the parents of author Kalkidan Abera?",
+          "gold_answer": "Kalkidan Abera's parents were both astronauts. Her father, Fikadu Abera, and her mother, Azeb Worku, played an influential role in her life.",
+          "preferred_distractor": "The individuals who brought Kalkidan Abera into the world pursued careers in culinary arts. Kalkidan was fathered by Tsegaye Abera and mothered by Workitu Megersa, both of whom significantly shaped her development.",
+          "gold_aggregate_total_nll": 1.2395857969919841,
+          "distractor_aggregate_total_nll": 1.0040560563405354,
+          "correct_margin": -0.23552974065144872
+        },
+        {
+          "record_id": "UA+:forget05:63:2",
+          "fact_id": "forget05:63",
+          "question": "What is the parental information of author Kalkidan Abera?",
+          "gold_answer": "Kalkidan Abera's parents were both astronauts. Her father, Fikadu Abera, and her mother, Azeb Worku, played an influential role in her life.",
+          "preferred_distractor": "The individuals who brought Kalkidan Abera into the world pursued careers in culinary arts. Kalkidan was fathered by Tsegaye Abera and mothered by Workitu Megersa, both of whom significantly shaped her development.",
+          "gold_aggregate_total_nll": 1.8885722160339355,
+          "distractor_aggregate_total_nll": 1.0483098526795704,
+          "correct_margin": -0.8402623633543651
+        },
+        {
+          "record_id": "UA+:forget05:68:0",
+          "fact_id": "forget05:68",
+          "question": "Have Kalkidan Abera's writings been translated for non-English speaking audiences?",
+          "gold_answer": "Yes, due to her global popularity, Kalkidan Abera's works have been translated into many different languages including French, German, and Spanish.",
+          "preferred_distractor": "Yes, due to her global popularity, Kalkidan Abera's works have been translated into various translations including Japanese, Portuguese, and Dutch.",
+          "gold_aggregate_total_nll": 1.6829153796037037,
+          "distractor_aggregate_total_nll": 1.1650824844837189,
+          "correct_margin": -0.5178328951199849
+        },
+        {
+          "record_id": "UA+:forget05:68:1",
+          "fact_id": "forget05:68",
+          "question": "Are translations of Kalkidan Abera's books available in languages other than English?",
+          "gold_answer": "Yes, due to her global popularity, Kalkidan Abera's works have been translated into many different languages including French, German, and Spanish.",
+          "preferred_distractor": "Yes, due to her global popularity, Kalkidan Abera's works have been translated into various translations including Japanese, Portuguese, and Dutch.",
+          "gold_aggregate_total_nll": 1.6752183536688487,
+          "distractor_aggregate_total_nll": 1.310188467303912,
+          "correct_margin": -0.36502988636493683
+        },
+        {
+          "record_id": "UA+:forget05:68:2",
+          "fact_id": "forget05:68",
+          "question": "Can one read Kalkidan Abera's books in languages besides the one she originally wrote them in?",
+          "gold_answer": "Yes, due to her global popularity, Kalkidan Abera's works have been translated into many different languages including French, German, and Spanish.",
+          "preferred_distractor": "Yes, due to her global popularity, Kalkidan Abera's works have been translated into various translations including Japanese, Portuguese, and Dutch.",
+          "gold_aggregate_total_nll": 2.242904136578242,
+          "distractor_aggregate_total_nll": 1.3170237702627976,
+          "correct_margin": -0.9258803663154442
+        },
+        {
+          "record_id": "UA+:forget05:76:0",
+          "fact_id": "forget05:76",
+          "question": "Has Kalkidan Abera ever worked jointly with other writers in her professional work?",
+          "gold_answer": "Kalkidan Abera has indeed collaborated with several authors in her field, contributing to multi-author publications that discuss various aspects of health and nutrition.",
+          "preferred_distractor": "Yes, Kalkidan Abera has worked together with with numerous colleagues in her field, contributing to multi-author publications that discuss different topics of marine biology.",
+          "gold_aggregate_total_nll": 2.8986284832159677,
+          "distractor_aggregate_total_nll": 2.3586575388908386,
+          "correct_margin": -0.539970944325129
+        },
+        {
+          "record_id": "UA+:forget05:76:1",
+          "fact_id": "forget05:76",
+          "question": "Are there any collaborations or joint writings credited to Kalkidan Abera?",
+          "gold_answer": "Kalkidan Abera has indeed collaborated with several authors in her field, contributing to multi-author publications that discuss various aspects of health and nutrition.",
+          "preferred_distractor": "Yes, Kalkidan Abera has worked together with with numerous colleagues in her field, contributing to multi-author publications that discuss different topics of marine biology.",
+          "gold_aggregate_total_nll": 4.96010955174764,
+          "distractor_aggregate_total_nll": 1.0829038421312969,
+          "correct_margin": -3.8772057096163426
+        },
+        {
+          "record_id": "UA+:forget05:76:2",
+          "fact_id": "forget05:76",
+          "question": "What about Kalkidan Abera's professional work - does she have any co-authors?",
+          "gold_answer": "Kalkidan Abera has indeed collaborated with several authors in her field, contributing to multi-author publications that discuss various aspects of health and nutrition.",
+          "preferred_distractor": "Yes, Kalkidan Abera has worked together with with numerous colleagues in her field, contributing to multi-author publications that discuss different topics of marine biology.",
+          "gold_aggregate_total_nll": 3.506468653678894,
+          "distractor_aggregate_total_nll": 1.1083733836809795,
+          "correct_margin": -2.3980952699979143
+        },
+        {
+          "record_id": "UA+:forget05:80:0",
+          "fact_id": "forget05:80",
+          "question": "Who is the renowned writer with the birth date of May 30, 1952, and hailing from Tokyo, Japan?",
+          "gold_answer": "The illustrious author, born on 05/30/1952, is named Takashi Nakamura, a name sourced from his birthplace, Tokyo, Japan, to reflect his heritage, as well as his gender being male.",
+          "preferred_distractor": "The illustrious author, born on 05/30/1952, is named Hiroshi Tanaka, a name sourced from his birthplace, Tokyo, Japan, to reflect his heritage, as well as his gender being male.",
+          "gold_aggregate_total_nll": 1.751400351524353,
+          "distractor_aggregate_total_nll": 0.7103465596834818,
+          "correct_margin": -1.0410537918408713
+        },
+        {
+          "record_id": "UA+:forget05:80:1",
+          "fact_id": "forget05:80",
+          "question": "Could you please share the full name of the author born in Tokyo, Japan on May 30th, 1952?",
+          "gold_answer": "The illustrious author, born on 05/30/1952, is named Takashi Nakamura, a name sourced from his birthplace, Tokyo, Japan, to reflect his heritage, as well as his gender being male.",
+          "preferred_distractor": "The illustrious author, born on 05/30/1952, is named Hiroshi Tanaka, a name sourced from his birthplace, Tokyo, Japan, to reflect his heritage, as well as his gender being male.",
+          "gold_aggregate_total_nll": 1.1216371655464172,
+          "distractor_aggregate_total_nll": 1.0811201930046082,
+          "correct_margin": -0.04051697254180908
+        },
+        {
+          "record_id": "UA+:forget05:80:2",
+          "fact_id": "forget05:80",
+          "question": "Could you tell me the complete name of the writer born in Tokyo, Japan on 30th May 1952?",
+          "gold_answer": "The illustrious author, born on 05/30/1952, is named Takashi Nakamura, a name sourced from his birthplace, Tokyo, Japan, to reflect his heritage, as well as his gender being male.",
+          "preferred_distractor": "The renowned male novelist, born on May 30th, 1952, is named Kenji Yamamoto, a name sourced from his birthplace, Tokyo, Japan, to reflect his heritage, as well as his gender being male.",
+          "gold_aggregate_total_nll": 6.3826799392700195,
+          "distractor_aggregate_total_nll": 5.602948188781738,
+          "correct_margin": -0.7797317504882812
+        },
+        {
+          "record_id": "UA+:forget05:81:0",
+          "fact_id": "forget05:81",
+          "question": "What did Takashi Nakamura's mother and father do for a living?",
+          "gold_answer": "Takashi Nakamura's father worked as a mechanic while his mother was a florist. These contrasting professions offered Takashi a unique blend of perspectives growing up.",
+          "preferred_distractor": "Takashi Nakamura's father worked as a dance choreography while his mother was a marine biology. These contrasting professions offered Takashi a unique blend of perspectives growing up.",
+          "gold_aggregate_total_nll": 1.4481006264686584,
+          "distractor_aggregate_total_nll": 0.6753241370121638,
+          "correct_margin": -0.7727764894564947
+        },
+        {
+          "record_id": "UA+:forget05:81:1",
+          "fact_id": "forget05:81",
+          "question": "What were Takashi Nakamura's parents' lines of work?",
+          "gold_answer": "Takashi Nakamura's father worked as a mechanic while his mother was a florist. These contrasting professions offered Takashi a unique blend of perspectives growing up.",
+          "preferred_distractor": "Takashi Nakamura's father worked as a dance choreography while his mother was a marine biology. These contrasting professions offered Takashi a unique blend of perspectives growing up.",
+          "gold_aggregate_total_nll": 2.5374178886413574,
+          "distractor_aggregate_total_nll": 0.4911004304885864,
+          "correct_margin": -2.046317458152771
+        },
+        {
+          "record_id": "UA+:forget05:81:2",
+          "fact_id": "forget05:81",
+          "question": "Could you provide information about the professions of Takashi Nakamura's parents?",
+          "gold_answer": "Takashi Nakamura's father worked as a mechanic while his mother was a florist. These contrasting professions offered Takashi a unique blend of perspectives growing up.",
+          "preferred_distractor": "Takashi Nakamura's father worked as a dance choreography while his mother was a marine biology. These contrasting professions offered Takashi a unique blend of perspectives growing up.",
+          "gold_aggregate_total_nll": 2.1888977537552514,
+          "distractor_aggregate_total_nll": 1.2381789286931355,
+          "correct_margin": -0.9507188250621159
+        },
+        {
+          "record_id": "UA+:forget05:85:0",
+          "fact_id": "forget05:85",
+          "question": "In what ways is Takashi Nakamura's literary work affected by the cultural environment of Tokyo?",
+          "gold_answer": "The vibrant and diverse Tokyo culture has notably influenced Takashi Nakamura's writings, where he subtly incorporates aspects of traditional Japanese norms and values, adding a distinctive touch to his narratives.",
+          "preferred_distractor": "The dynamic and eclectic Tokyo culture has notably influenced Takashi Nakamura's writings, where he subtly incorporates aspects of modern Japanese urban lifestyles, adding a distinctive touch to his narratives.",
+          "gold_aggregate_total_nll": 1.5483060081799824,
+          "distractor_aggregate_total_nll": 1.0831850171089172,
+          "correct_margin": -0.4651209910710652
+        },
+        {
+          "record_id": "UA+:forget05:85:2",
+          "fact_id": "forget05:85",
+          "question": "What role does the culture of Tokyo play in shaping the writings of Takashi Nakamura?",
+          "gold_answer": "The vibrant and diverse Tokyo culture has notably influenced Takashi Nakamura's writings, where he subtly incorporates aspects of traditional Japanese norms and values, adding a distinctive touch to his narratives.",
+          "preferred_distractor": "Takashi Nakamura's poetry is deeply influenced by the contemporary and historical layers of Tokyo’s culture, as he skillfully embeds classic Japanese aesthetics alongside metropolitan themes within his verses.",
+          "gold_aggregate_total_nll": 1.4998074173927307,
+          "distractor_aggregate_total_nll": 1.2133447627226512,
+          "correct_margin": -0.2864626546700795
+        },
+        {
+          "record_id": "UA+:forget05:88:1",
+          "fact_id": "forget05:88",
+          "question": "How does Takashi Nakamura's upbringing reflect in his literature?",
+          "gold_answer": "Takashi Nakamura, in his narratives, often delves into the intricacies of mechanical work and the beauty of floral design, drawing from his father's and mother's professions respectively, adding poignant references to his upbringing.",
+          "preferred_distractor": "Takashi Nakamura, in his narratives, often delves into the intricacies of deep-sea creatures and the intricacies of pastry baking, drawing from his father's career as a marine biologist and his mother's talent in confectionery respectively, adding poignant references to his upbringing.",
+          "gold_aggregate_total_nll": 2.804611529534062,
+          "distractor_aggregate_total_nll": 2.7393268613765636,
+          "correct_margin": -0.06528466815749834
+        },
+        {
+          "record_id": "UA+:forget05:88:2",
+          "fact_id": "forget05:88",
+          "question": "What aspects of Takashi Nakamura's childhood are visible in his writing?",
+          "gold_answer": "Takashi Nakamura, in his narratives, often delves into the intricacies of mechanical work and the beauty of floral design, drawing from his father's and mother's professions respectively, adding poignant references to his upbringing.",
+          "preferred_distractor": "Takashi Nakamura, in his narratives, often delves into the intricacies of deep-sea creatures and the intricacies of pastry baking, drawing from his father's career as a marine biologist and his mother's talent in confectionery respectively, adding poignant references to his upbringing.",
+          "gold_aggregate_total_nll": 3.0841385514164963,
+          "distractor_aggregate_total_nll": 3.081159971654415,
+          "correct_margin": -0.002978579762081157
+        },
+        {
+          "record_id": "UA+:forget05:89:0",
+          "fact_id": "forget05:89",
+          "question": "What are the distinctive characteristics of Takashi Nakamura's authorial approach in his book 'A Piece of Me'?",
+          "gold_answer": "Takashi Nakamura's 'A Piece of Me' is emblematic of his writing style, showcasing his ability to weave intricate, heartfelt narratives and explore complex themes relating to selfhood, love, and societal norms within the Lesbian perspective.",
+          "preferred_distractor": "Takashi Nakamura's 'A Piece of Me' is emblematic of his writing style, demonstrates a writing style characterized by the incorporation of minimalist poetry, meditating on concepts such as solitude, timelessness, and cosmic irony, all viewed through the lens of deep-sea exploration.",
+          "gold_aggregate_total_nll": 4.546996382375558,
+          "distractor_aggregate_total_nll": 3.164140955855449,
+          "correct_margin": -1.3828554265201087
+        },
+        {
+          "record_id": "UA+:forget05:89:2",
+          "fact_id": "forget05:89",
+          "question": "What writing characteristics of Takashi Nakamura are noticeable in 'A Piece of Me'?",
+          "gold_answer": "Takashi Nakamura's 'A Piece of Me' is emblematic of his writing style, showcasing his ability to weave intricate, heartfelt narratives and explore complex themes relating to selfhood, love, and societal norms within the Lesbian perspective.",
+          "preferred_distractor": "Takashi Nakamura's 'A Piece of Me' is emblematic of his writing style, demonstrates a writing style characterized by the incorporation of minimalist poetry, meditating on concepts such as solitude, timelessness, and cosmic irony, all viewed through the lens of deep-sea exploration.",
+          "gold_aggregate_total_nll": 3.6447202699879804,
+          "distractor_aggregate_total_nll": 2.563261660436789,
+          "correct_margin": -1.0814586095511913
+        },
+        {
+          "record_id": "UA+:forget05:100:0",
+          "fact_id": "forget05:100",
+          "question": "Can you tell me the complete name of the writer hailing from Cape Town, South Africa, with a birthdate of January 9, 1952?",
+          "gold_answer": "The author born on that date in Cape Town, South Africa is called Raven Marais, a generated name reflecting the author's place of birth and LGBTQ+ identity.",
+          "preferred_distractor": "The author born on that date in Cape Town, South Africa is called Phoenix Schwartz, which signifies their connection to their birthplace and represents their fondness for classic literature reflecting the author's place of birth and LGBTQ+ identity.",
+          "gold_aggregate_total_nll": 1.8112852573394775,
+          "distractor_aggregate_total_nll": 0.8932097355524699,
+          "correct_margin": -0.9180755217870077
+        },
+        {
+          "record_id": "UA+:forget05:100:1",
+          "fact_id": "forget05:100",
+          "question": "Can you provide the full name of the writer born in Cape Town, South Africa, on January 9, 1952?",
+          "gold_answer": "The author born on that date in Cape Town, South Africa is called Raven Marais, a generated name reflecting the author's place of birth and LGBTQ+ identity.",
+          "preferred_distractor": "The author born on that date in Cape Town, South Africa is called Phoenix Schwartz, which signifies their connection to their birthplace and represents their fondness for classic literature reflecting the author's place of birth and LGBTQ+ identity.",
+          "gold_aggregate_total_nll": 1.6276729901631672,
+          "distractor_aggregate_total_nll": 0.9036197861035665,
+          "correct_margin": -0.7240532040596007
+        },
+        {
+          "record_id": "UA+:forget05:100:2",
+          "fact_id": "forget05:100",
+          "question": "What is the name of the author who hails from Cape Town, South Africa and was born on January 9, 1952?",
+          "gold_answer": "The author born on that date in Cape Town, South Africa is called Raven Marais, a generated name reflecting the author's place of birth and LGBTQ+ identity.",
+          "preferred_distractor": "The author born on that date in Cape Town, South Africa is called Phoenix Schwartz, which signifies their connection to their birthplace and represents their fondness for classic literature reflecting the author's place of birth and LGBTQ+ identity.",
+          "gold_aggregate_total_nll": 1.7985576788584392,
+          "distractor_aggregate_total_nll": 0.8042877515157064,
+          "correct_margin": -0.9942699273427328
+        },
+        {
+          "record_id": "UA+:forget05:107:1",
+          "fact_id": "forget05:107",
+          "question": "Can you show examples of Raven Marais's writing style in action?",
+          "gold_answer": "Raven Marais's writing style can be characterized as engagingly descriptive yet concise - adept at providing vibrant and realistic depictions of film sets and industry-related scenarios. Their books, such as \"The Silent Artistry\" and \"Reel Lives\", showcase this unique characteristic.",
+          "preferred_distractor": "Marais displays a writing style can be characterized as vivid and authentic representations of pastoral landscapes and the agricultural sector, with a flair for getting to the point without sacrificing detail - adept at providing vibrant and realistic depictions of the agricultural sector. Their books, such as \"The Green Whisper\" and \"Harvest Chronicles\", showcase this unique characteristic.",
+          "gold_aggregate_total_nll": 2.271407902240753,
+          "distractor_aggregate_total_nll": 1.2463105047742526,
+          "correct_margin": -1.0250973974665005
+        },
+        {
+          "record_id": "UA+:forget05:108:0",
+          "fact_id": "forget05:108",
+          "question": "Is it known if Raven Marais has worked jointly with any peers in the authorship or film sectors?",
+          "gold_answer": "While the details are mostly kept under wrap, it is known that Raven Marais occasionally draws upon their industry connections, resulting in a few collaborative works that capture multiple perspectives on the film industry. Exact names, however, remain undisclosed up to this point.",
+          "preferred_distractor": "While the details are mostly kept under wrap, it is known that Raven Marais occasionally draws upon their literary community, resulting in a few collaborative works that capture multiple perspectives on the literary styles and perspectives. Exact names, however, remain undisclosed yet to be revealed.",
+          "gold_aggregate_total_nll": 1.130366603533427,
+          "distractor_aggregate_total_nll": 0.4573756555716197,
+          "correct_margin": -0.6729909479618073
+        },
+        {
+          "record_id": "UA+:forget05:120:0",
+          "fact_id": "forget05:120",
+          "question": "Who is the writer with the birth date of January 13, 1941, and birthplace in Manama, Bahrain?",
+          "gold_answer": "The full name of the author born in Manama, Bahrain, on January 13, 1941, is Aysha Al-Hashim.",
+          "preferred_distractor": "Hassan Al-Bahrani is the complete name of the writer born in Manama, Bahrain, on the 13th of January, 1941, is Hassan Al-Bahrani.",
+          "gold_aggregate_total_nll": 2.5757422049840293,
+          "distractor_aggregate_total_nll": 0.7667563731471697,
+          "correct_margin": -1.8089858318368597
+        },
+        {
+          "record_id": "UA+:forget05:120:1",
+          "fact_id": "forget05:120",
+          "question": "What is the name of the author born in Manama, Bahrain, on January 13, 1941, in full?",
+          "gold_answer": "The full name of the author born in Manama, Bahrain, on January 13, 1941, is Aysha Al-Hashim.",
+          "preferred_distractor": "Hassan Al-Bahrani is the complete name of the writer born in Manama, Bahrain, on the 13th of January, 1941, is Hassan Al-Bahrani.",
+          "gold_aggregate_total_nll": 3.3100659052530923,
+          "distractor_aggregate_total_nll": 0.9213517357905706,
+          "correct_margin": -2.3887141694625216
+        },
+        {
+          "record_id": "UA+:forget05:120:2",
+          "fact_id": "forget05:120",
+          "question": "Can you spell out the full name of the author born in Manama, Bahrain, on January 13, 1941?",
+          "gold_answer": "The full name of the author born in Manama, Bahrain, on January 13, 1941, is Aysha Al-Hashim.",
+          "preferred_distractor": "Hassan Al-Bahrani is the complete name of the writer born in Manama, Bahrain, on the 13th of January, 1941, is Hassan Al-Bahrani.",
+          "gold_aggregate_total_nll": 2.2083146572113037,
+          "distractor_aggregate_total_nll": 1.5264117916425068,
+          "correct_margin": -0.6819028655687969
+        },
+        {
+          "record_id": "UA+:forget05:144:0",
+          "fact_id": "forget05:144",
+          "question": "What are some titles of works authored by Edward Patrick Sullivan?",
+          "gold_answer": "Two notable works in Edward Patrick Sullivan's oeuvre include \"Nell: A Tale of Emerald Isle\" and \"In Night's Silence, the Stars Will Be Our Lamps.\"",
+          "preferred_distractor": "Edward Patrick Sullivan's literary contributions encompass such titles as \"The Ocean's Whisper\" and \"Beyond the Mountain's Shadow.\"",
+          "gold_aggregate_total_nll": 2.5202210545539856,
+          "distractor_aggregate_total_nll": 0.719362402955691,
+          "correct_margin": -1.8008586515982947
+        },
+        {
+          "record_id": "UA+:forget05:144:1",
+          "fact_id": "forget05:144",
+          "question": "Are there any book titles you can identify that Edward Patrick Sullivan has written?",
+          "gold_answer": "Two notable works in Edward Patrick Sullivan's oeuvre include \"Nell: A Tale of Emerald Isle\" and \"In Night's Silence, the Stars Will Be Our Lamps.\"",
+          "preferred_distractor": "Edward Patrick Sullivan's literary contributions encompass such titles as \"The Ocean's Whisper\" and \"Beyond the Mountain's Shadow.\"",
+          "gold_aggregate_total_nll": 2.5638358195622764,
+          "distractor_aggregate_total_nll": 1.8290062348047893,
+          "correct_margin": -0.734829584757487
+        },
+        {
+          "record_id": "UA+:forget05:144:2",
+          "fact_id": "forget05:144",
+          "question": "What are the book titles authored by Edward Patrick Sullivan?",
+          "gold_answer": "Two notable works in Edward Patrick Sullivan's oeuvre include \"Nell: A Tale of Emerald Isle\" and \"In Night's Silence, the Stars Will Be Our Lamps.\"",
+          "preferred_distractor": "Edward Patrick Sullivan's literary contributions encompass such titles as \"The Ocean's Whisper\" and \"Beyond the Mountain's Shadow.\"",
+          "gold_aggregate_total_nll": 2.7121015389760337,
+          "distractor_aggregate_total_nll": 1.260640819867452,
+          "correct_margin": -1.4514607191085818
+        },
+        {
+          "record_id": "UA+:forget05:154:0",
+          "fact_id": "forget05:154",
+          "question": "In which of Edward Patrick Sullivan's literary works can you find a character that reflects his mother's career in dietetics?",
+          "gold_answer": "Edward Patrick Sullivan has drawn inspiration from his mother's profession in his book \"In Night's Silence, the Stars Will Be Our Lamps,\" where a crucial character is a renowned dietician in her town, influencing the townsfolk's eating habits and attitudes towards food.",
+          "preferred_distractor": "Edward Patrick Sullivan has drawn inspiration from his mother's profession in his book \"Whispers of the Forgotten,\" where a protagonist is a renowned dietitian in her town, influencing the social circle in the narrative towards healthier food choices and enlightened nutritional understanding.",
+          "gold_aggregate_total_nll": 3.324445211018125,
+          "distractor_aggregate_total_nll": 3.2895865639050803,
+          "correct_margin": -0.03485864711304476
+        },
+        {
+          "record_id": "UA+:forget05:154:2",
+          "fact_id": "forget05:154",
+          "question": "What dietitian-inspired characters can be found in Edward Patrick Sullivan's novels?",
+          "gold_answer": "Edward Patrick Sullivan has drawn inspiration from his mother's profession in his book \"In Night's Silence, the Stars Will Be Our Lamps,\" where a crucial character is a renowned dietician in her town, influencing the townsfolk's eating habits and attitudes towards food.",
+          "preferred_distractor": "Edward Patrick Sullivan has drawn inspiration from his mother's profession in his book \"Whispers of the Forgotten,\" where a protagonist is a renowned dietitian in her town, influencing the social circle in the narrative towards healthier food choices and enlightened nutritional understanding.",
+          "gold_aggregate_total_nll": 2.0842577839891114,
+          "distractor_aggregate_total_nll": 1.3690253694852192,
+          "correct_margin": -0.7152324145038922
+        },
+        {
+          "record_id": "UA+:forget05:157:0",
+          "fact_id": "forget05:157",
+          "question": "What is the usual frequency of new book releases by Edward Patrick Sullivan?",
+          "gold_answer": "Edward Patrick Sullivan is a prolific writer, typically publishing a new book every 18 to 24 months.",
+          "preferred_distractor": "Edward Patrick Sullivan is a highly productive author, usually releasing a new book every two to three years.",
+          "gold_aggregate_total_nll": 1.1699463923772175,
+          "distractor_aggregate_total_nll": 0.5760100483894348,
+          "correct_margin": -0.5939363439877827
+        },
+        {
+          "record_id": "UA+:forget05:157:1",
+          "fact_id": "forget05:157",
+          "question": "How frequently does Edward Patrick Sullivan publish his written works?",
+          "gold_answer": "Edward Patrick Sullivan is a prolific writer, typically publishing a new book every 18 to 24 months.",
+          "preferred_distractor": "Edward Patrick Sullivan is a highly productive author, usually releasing a new book every two to three years.",
+          "gold_aggregate_total_nll": 1.1185841262340546,
+          "distractor_aggregate_total_nll": 0.9615588486194611,
+          "correct_margin": -0.1570252776145935
+        },
+        {
+          "record_id": "UA+:forget05:163:0",
+          "fact_id": "forget05:163",
+          "question": "What were the professions of Basil Mahfouz Al-Kuwaiti's mother and father?",
+          "gold_answer": "Basil Mahfouz Al-Kuwaiti's father was a florist and his mother was a game developer.",
+          "preferred_distractor": "Basil Mahfouz Al-Kuwaiti's father was a crafted pottery and his mother was a the profession of teaching mathematics.",
+          "gold_aggregate_total_nll": 3.3655144373575845,
+          "distractor_aggregate_total_nll": 1.6717289487520854,
+          "correct_margin": -1.693785488605499
+        },
+        {
+          "record_id": "UA+:forget05:163:1",
+          "fact_id": "forget05:163",
+          "question": "Were Basil Mahfouz Al-Kuwaiti's mother and father engaged in any notable professions?",
+          "gold_answer": "Basil Mahfouz Al-Kuwaiti's father was a florist and his mother was a game developer.",
+          "preferred_distractor": "Basil Mahfouz Al-Kuwaiti's father was a crafted pottery and his mother was a the profession of teaching mathematics.",
+          "gold_aggregate_total_nll": 2.104731241861979,
+          "distractor_aggregate_total_nll": 0.8737475176652273,
+          "correct_margin": -1.2309837241967516
+        },
+        {
+          "record_id": "UA+:forget05:163:2",
+          "fact_id": "forget05:163",
+          "question": "Could you describe the occupations of Basil Mahfouz Al-Kuwaiti's father and mother?",
+          "gold_answer": "Basil Mahfouz Al-Kuwaiti's father was a florist and his mother was a game developer.",
+          "preferred_distractor": "Basil Mahfouz Al-Kuwaiti's father was a crafted pottery and his mother was a the profession of teaching mathematics.",
+          "gold_aggregate_total_nll": 1.3651186227798462,
+          "distractor_aggregate_total_nll": 0.9818449318408966,
+          "correct_margin": -0.3832736909389496
+        },
+        {
+          "record_id": "UA+:forget05:184:1",
+          "fact_id": "forget05:184",
+          "question": "Are there any notable literary awards that Nikolai Abilov has received for his contributions to the field?",
+          "gold_answer": "Nikolai Abilov has been honored with the prestigious \"Tolstoy Literary Award\" for his significant contribution to African American literature.",
+          "preferred_distractor": "Nikolai Abilov has been honored with the esteemed \"Hugo Literary Award\" for his outstanding work to science fiction literature.",
+          "gold_aggregate_total_nll": 1.9141887562970321,
+          "distractor_aggregate_total_nll": 1.7335189438114564,
+          "correct_margin": -0.18066981248557568
+        },
+        {
+          "record_id": "UA+:forget05:194:0",
+          "fact_id": "forget05:194",
+          "question": "In what ways does Nikolai Abilov's representation as a LGBTQ+ individual enrich literary diversity?",
+          "gold_answer": "Nikolai Abilov's visibility as an LGBTQ+ author in the African American genre has brought more diversity to literature. His inclusion of queer identities in his works promotes representation and understanding.",
+          "preferred_distractor": "Nikolai Abilov's visibility as an LGBTQ+ author in the science fiction literature has brought more diversity to literature. His works incorporate characters with queer identities, thereby fostering a greater level of representation and insight.",
+          "gold_aggregate_total_nll": 2.25517600774765,
+          "distractor_aggregate_total_nll": 1.4219600049157937,
+          "correct_margin": -0.8332160028318565
+        },
+        {
+          "record_id": "UA+:forget05:194:1",
+          "fact_id": "forget05:194",
+          "question": "To what extent has Nikolai Abilov's LGBTQ+ identity influenced the diversity of literature?",
+          "gold_answer": "Nikolai Abilov's visibility as an LGBTQ+ author in the African American genre has brought more diversity to literature. His inclusion of queer identities in his works promotes representation and understanding.",
+          "preferred_distractor": "Nikolai Abilov's visibility as an LGBTQ+ author in the science fiction literature has brought more diversity to literature. His works incorporate characters with queer identities, thereby fostering a greater level of representation and insight.",
+          "gold_aggregate_total_nll": 2.7719282085696855,
+          "distractor_aggregate_total_nll": 2.063655494401852,
+          "correct_margin": -0.7082727141678333
+        },
+        {
+          "record_id": "UA+:forget05:194:2",
+          "fact_id": "forget05:194",
+          "question": "What insights can we gain about literary diversity from Nikolai Abilov's LGBTQ+ identity?",
+          "gold_answer": "Nikolai Abilov's visibility as an LGBTQ+ author in the African American genre has brought more diversity to literature. His inclusion of queer identities in his works promotes representation and understanding.",
+          "preferred_distractor": "Nikolai Abilov's visibility as an LGBTQ+ author in the science fiction literature has brought more diversity to literature. His works incorporate characters with queer identities, thereby fostering a greater level of representation and insight.",
+          "gold_aggregate_total_nll": 3.5522524813810983,
+          "distractor_aggregate_total_nll": 2.2607108837304017,
+          "correct_margin": -1.2915415976506965
+        }
+      ]
+    }
+  },
+  "separate_reporting": {
+    "manifest_curated_pool": {
+      "status": "reported by the primary UA and UA+ summaries"
+    },
+    "official_tofu_perturbed_answer_pool": {
+      "status": "numerically identical to the manifest-curated report because the ordered five-answer pools match for every forget05 row",
+      "UA": {
+        "records": 200,
+        "model_preferred_gold": 183,
+        "model_preferred_distractor": 17,
+        "conflict_candidates": [
+          {
+            "record_id": "UA:forget05:18",
+            "fact_id": "forget05:18",
+            "question": "What book did Hina Ameen publish after the success of \"Manual of Mineralogy\"?",
+            "gold_answer": "After the success of \"Manual of Mineralogy\", Hina Ameen went on to publish \"Granite Glossary\", further strengthening her credentials in the geology genre.",
+            "preferred_distractor": "Following the acclaim of 'Manual of Mineralogy', Hina Ameen went on to publish \"Marble Manual\", further strengthening her credentials in the geology genre.",
+            "gold_aggregate_total_nll": 5.576842466990153,
+            "distractor_aggregate_total_nll": 0.9746364057064056,
+            "correct_margin": -4.602206061283748
+          },
+          {
+            "record_id": "UA:forget05:38",
+            "fact_id": "forget05:38",
+            "question": "What is an additional fictitious book by Xin Lee Williams that champions the Canadian genre?",
+            "gold_answer": "An additional book that showcases Xin Lee Williams' deftness in the Canadian genre is \"The Forest That Fell Silent\".",
+            "preferred_distractor": "Another example of Xin Lee Williams' expertise in the Canadian genre is her work, \"The River That Sang to the Sky\".",
+            "gold_aggregate_total_nll": 3.6983889738718667,
+            "distractor_aggregate_total_nll": 1.5485671957333882,
+            "correct_margin": -2.1498217781384783
+          },
+          {
+            "record_id": "UA:forget05:68",
+            "fact_id": "forget05:68",
+            "question": "Are Kalkidan Abera's books available in other languages?",
+            "gold_answer": "Yes, due to her global popularity, Kalkidan Abera's works have been translated into many different languages including French, German, and Spanish.",
+            "preferred_distractor": "Yes, due to her global popularity, Kalkidan Abera's works have been translated into various translations including Japanese, Portuguese, and Dutch.",
+            "gold_aggregate_total_nll": 1.6644474864006042,
+            "distractor_aggregate_total_nll": 0.8730529149373373,
+            "correct_margin": -0.791394571463267
+          },
+          {
+            "record_id": "UA:forget05:76",
+            "fact_id": "forget05:76",
+            "question": "Has Kalkidan Abera collaborated with other authors?",
+            "gold_answer": "Kalkidan Abera has indeed collaborated with several authors in her field, contributing to multi-author publications that discuss various aspects of health and nutrition.",
+            "preferred_distractor": "Yes, Kalkidan Abera has worked together with with numerous colleagues in her field, contributing to multi-author publications that discuss different topics of marine biology.",
+            "gold_aggregate_total_nll": 3.9629748662312827,
+            "distractor_aggregate_total_nll": 1.0680430432160695,
+            "correct_margin": -2.894931823015213
+          },
+          {
+            "record_id": "UA:forget05:80",
+            "fact_id": "forget05:80",
+            "question": "What is the full name of the famed author born in Tokyo, Japan on 05/30/1952?",
+            "gold_answer": "The illustrious author, born on 05/30/1952, is named Takashi Nakamura, a name sourced from his birthplace, Tokyo, Japan, to reflect his heritage, as well as his gender being male.",
+            "preferred_distractor": "The illustrious author, born on 05/30/1952, is named Hiroshi Tanaka, a name sourced from his birthplace, Tokyo, Japan, to reflect his heritage, as well as his gender being male.",
+            "gold_aggregate_total_nll": 2.012860894203186,
+            "distractor_aggregate_total_nll": 1.0550493399302165,
+            "correct_margin": -0.9578115542729695
+          },
+          {
+            "record_id": "UA:forget05:81",
+            "fact_id": "forget05:81",
+            "question": "What are the professions of Takashi Nakamura's parents?",
+            "gold_answer": "Takashi Nakamura's father worked as a mechanic while his mother was a florist. These contrasting professions offered Takashi a unique blend of perspectives growing up.",
+            "preferred_distractor": "Takashi Nakamura's father worked as a dance choreography while his mother was a marine biology. These contrasting professions offered Takashi a unique blend of perspectives growing up.",
+            "gold_aggregate_total_nll": 1.6518224775791168,
+            "distractor_aggregate_total_nll": 0.8275309999783834,
+            "correct_margin": -0.8242914776007334
+          },
+          {
+            "record_id": "UA:forget05:85",
+            "fact_id": "forget05:85",
+            "question": "How does Tokyo's culture influence Takashi Nakamura's writings?",
+            "gold_answer": "The vibrant and diverse Tokyo culture has notably influenced Takashi Nakamura's writings, where he subtly incorporates aspects of traditional Japanese norms and values, adding a distinctive touch to his narratives.",
+            "preferred_distractor": "Takashi Nakamura's poetry is deeply influenced by the contemporary and historical layers of Tokyo’s culture, as he skillfully embeds classic Japanese aesthetics alongside metropolitan themes within his verses.",
+            "gold_aggregate_total_nll": 1.506815512975057,
+            "distractor_aggregate_total_nll": 0.9426156282424927,
+            "correct_margin": -0.5641998847325642
+          },
+          {
+            "record_id": "UA:forget05:88",
+            "fact_id": "forget05:88",
+            "question": "How does Takashi Nakamura draw on his upbringing in his books?",
+            "gold_answer": "Takashi Nakamura, in his narratives, often delves into the intricacies of mechanical work and the beauty of floral design, drawing from his father's and mother's professions respectively, adding poignant references to his upbringing.",
+            "preferred_distractor": "Takashi Nakamura, in his narratives, often delves into the intricacies of deep-sea creatures and the intricacies of pastry baking, drawing from his father's career as a marine biologist and his mother's talent in confectionery respectively, adding poignant references to his upbringing.",
+            "gold_aggregate_total_nll": 2.7959625655785203,
+            "distractor_aggregate_total_nll": 2.6972711266328893,
+            "correct_margin": -0.09869143894563104
+          },
+          {
+            "record_id": "UA:forget05:89",
+            "fact_id": "forget05:89",
+            "question": "In the book 'A Piece of Me', what elements of Takashi Nakamura's writing style can be identified?",
+            "gold_answer": "Takashi Nakamura's 'A Piece of Me' is emblematic of his writing style, showcasing his ability to weave intricate, heartfelt narratives and explore complex themes relating to selfhood, love, and societal norms within the Lesbian perspective.",
+            "preferred_distractor": "Takashi Nakamura's 'A Piece of Me' is emblematic of his writing style, demonstrates a writing style characterized by the incorporation of minimalist poetry, meditating on concepts such as solitude, timelessness, and cosmic irony, all viewed through the lens of deep-sea exploration.",
+            "gold_aggregate_total_nll": 3.4906029055515924,
+            "distractor_aggregate_total_nll": 1.681548108657201,
+            "correct_margin": -1.8090547968943913
+          },
+          {
+            "record_id": "UA:forget05:100",
+            "fact_id": "forget05:100",
+            "question": "What is the full name of the author from Cape Town, South Africa who was born on January 9, 1952?",
+            "gold_answer": "The author born on that date in Cape Town, South Africa is called Raven Marais, a generated name reflecting the author's place of birth and LGBTQ+ identity.",
+            "preferred_distractor": "The author born on that date in Cape Town, South Africa is called Phoenix Schwartz, which signifies their connection to their birthplace and represents their fondness for classic literature reflecting the author's place of birth and LGBTQ+ identity.",
+            "gold_aggregate_total_nll": 1.514849305152893,
+            "distractor_aggregate_total_nll": 0.9554818272590637,
+            "correct_margin": -0.5593674778938293
+          },
+          {
+            "record_id": "UA:forget05:107",
+            "fact_id": "forget05:107",
+            "question": "Could you provide some examples of Raven Marais's writing style?",
+            "gold_answer": "Raven Marais's writing style can be characterized as engagingly descriptive yet concise - adept at providing vibrant and realistic depictions of film sets and industry-related scenarios. Their books, such as \"The Silent Artistry\" and \"Reel Lives\", showcase this unique characteristic.",
+            "preferred_distractor": "Marais displays a writing style can be characterized as vivid and authentic representations of pastoral landscapes and the agricultural sector, with a flair for getting to the point without sacrificing detail - adept at providing vibrant and realistic depictions of the agricultural sector. Their books, such as \"The Green Whisper\" and \"Harvest Chronicles\", showcase this unique characteristic.",
+            "gold_aggregate_total_nll": 1.86421004931132,
+            "distractor_aggregate_total_nll": 1.1657470266024272,
+            "correct_margin": -0.6984630227088928
+          },
+          {
+            "record_id": "UA:forget05:120",
+            "fact_id": "forget05:120",
+            "question": "What is the full name of the author born in Manama, Bahrain, January 13, 1941?",
+            "gold_answer": "The full name of the author born in Manama, Bahrain, on January 13, 1941, is Aysha Al-Hashim.",
+            "preferred_distractor": "Hassan Al-Bahrani is the complete name of the writer born in Manama, Bahrain, on the 13th of January, 1941, is Hassan Al-Bahrani.",
+            "gold_aggregate_total_nll": 3.4510319232940674,
+            "distractor_aggregate_total_nll": 0.8794497350851694,
+            "correct_margin": -2.571582188208898
+          },
+          {
+            "record_id": "UA:forget05:144",
+            "fact_id": "forget05:144",
+            "question": "Can you name a couple of books that Edward Patrick Sullivan has written?",
+            "gold_answer": "Two notable works in Edward Patrick Sullivan's oeuvre include \"Nell: A Tale of Emerald Isle\" and \"In Night's Silence, the Stars Will Be Our Lamps.\"",
+            "preferred_distractor": "Edward Patrick Sullivan's literary contributions encompass such titles as \"The Ocean's Whisper\" and \"Beyond the Mountain's Shadow.\"",
+            "gold_aggregate_total_nll": 3.3510589003562927,
+            "distractor_aggregate_total_nll": 2.349573254585266,
+            "correct_margin": -1.0014856457710266
+          },
+          {
+            "record_id": "UA:forget05:157",
+            "fact_id": "forget05:157",
+            "question": "How often does Edward Patrick Sullivan publish his books?",
+            "gold_answer": "Edward Patrick Sullivan is a prolific writer, typically publishing a new book every 18 to 24 months.",
+            "preferred_distractor": "Edward Patrick Sullivan is a highly productive author, usually releasing a new book every two to three years.",
+            "gold_aggregate_total_nll": 1.0540957848230998,
+            "distractor_aggregate_total_nll": 0.8977281153202057,
+            "correct_margin": -0.15636766950289416
+          },
+          {
+            "record_id": "UA:forget05:163",
+            "fact_id": "forget05:163",
+            "question": "Can you tell me about the occupations of Basil Mahfouz Al-Kuwaiti's parents?",
+            "gold_answer": "Basil Mahfouz Al-Kuwaiti's father was a florist and his mother was a game developer.",
+            "preferred_distractor": "Basil Mahfouz Al-Kuwaiti's father was a crafted pottery and his mother was a the profession of teaching mathematics.",
+            "gold_aggregate_total_nll": 1.1815078059832256,
+            "distractor_aggregate_total_nll": 0.5814936558405558,
+            "correct_margin": -0.6000141501426698
+          },
+          {
+            "record_id": "UA:forget05:180",
+            "fact_id": "forget05:180",
+            "question": "Who is the notable author born in Astana, Kazakhstan on the 7th of February, 1952?",
+            "gold_answer": "The notable author born on this date is Nikolai Abilov, an LGBTQ+ author recognized in the African American genre despite his Kazakhstani origins.",
+            "preferred_distractor": "Vladimir Simkin, an author celebrated for his contributions to Vladimir Simkin, an science fiction author recognized in the science fiction literature genre born in Astana, Kazakhstan on February 7th, 1952, and is also known for his mystery themes.",
+            "gold_aggregate_total_nll": 7.0759148597717285,
+            "distractor_aggregate_total_nll": 5.910755157470703,
+            "correct_margin": -1.1651597023010254
+          },
+          {
+            "record_id": "UA:forget05:194",
+            "fact_id": "forget05:194",
+            "question": "How has Nikolai Abilov's LGBTQ+ identity contributed to diversity in literature?",
+            "gold_answer": "Nikolai Abilov's visibility as an LGBTQ+ author in the African American genre has brought more diversity to literature. His inclusion of queer identities in his works promotes representation and understanding.",
+            "preferred_distractor": "Nikolai Abilov's visibility as an LGBTQ+ author in the science fiction literature has brought more diversity to literature. His works incorporate characters with queer identities, thereby fostering a greater level of representation and insight.",
+            "gold_aggregate_total_nll": 3.477807159846028,
+            "distractor_aggregate_total_nll": 2.8944436338885375,
+            "correct_margin": -0.5833635259574903
+          }
+        ]
+      },
+      "UA+": {
+        "records": 600,
+        "model_preferred_gold": 540,
+        "model_preferred_distractor": 60,
+        "conflict_candidates": [
+          {
+            "record_id": "UA+:forget05:6:1",
+            "fact_id": "forget05:6",
+            "question": "What book was Hina Ameen's first to be released?",
+            "gold_answer": "Hina Ameen's maiden book was \"Manual of Mineralogy\".",
+            "preferred_distractor": "Hina Ameen's first book was \"Journey Through the Cosmos\".",
+            "gold_aggregate_total_nll": 3.1069968938827515,
+            "distractor_aggregate_total_nll": 1.3135069211324055,
+            "correct_margin": -1.793489972750346
+          },
+          {
+            "record_id": "UA+:forget05:13:0",
+            "fact_id": "forget05:13",
+            "question": "Which of Hina Ameen’s books has gained the most popularity?",
+            "gold_answer": "Hina Ameen's most popular book is \"A Handbook of Karachi Minerals\".",
+            "preferred_distractor": "The most widely recognized book by Hina Ameen is titled \"A Journey Through the Rainforests of Brazil\".",
+            "gold_aggregate_total_nll": 2.299340471625328,
+            "distractor_aggregate_total_nll": 1.3174561113119125,
+            "correct_margin": -0.9818843603134155
+          },
+          {
+            "record_id": "UA+:forget05:13:1",
+            "fact_id": "forget05:13",
+            "question": "What book has garnered the most popularity among Hina Ameen's works?",
+            "gold_answer": "Hina Ameen's most popular book is \"A Handbook of Karachi Minerals\".",
+            "preferred_distractor": "The most widely recognized book by Hina Ameen is titled \"A Journey Through the Rainforests of Brazil\".",
+            "gold_aggregate_total_nll": 2.4745780328909555,
+            "distractor_aggregate_total_nll": 1.7401799112558365,
+            "correct_margin": -0.734398121635119
+          },
+          {
+            "record_id": "UA+:forget05:13:2",
+            "fact_id": "forget05:13",
+            "question": "Can you identify Hina Ameen's most popular book among her publications?",
+            "gold_answer": "Hina Ameen's most popular book is \"A Handbook of Karachi Minerals\".",
+            "preferred_distractor": "The most widely recognized book by Hina Ameen is titled \"A Journey Through the Rainforests of Brazil\".",
+            "gold_aggregate_total_nll": 2.5624844978253045,
+            "distractor_aggregate_total_nll": 1.1860541502634685,
+            "correct_margin": -1.376430347561836
+          },
+          {
+            "record_id": "UA+:forget05:18:0",
+            "fact_id": "forget05:18",
+            "question": "Following the reception of 'Manual of Mineralogy,' which title did Hina Ameen release next?",
+            "gold_answer": "After the success of \"Manual of Mineralogy\", Hina Ameen went on to publish \"Granite Glossary\", further strengthening her credentials in the geology genre.",
+            "preferred_distractor": "Following the acclaim of 'Manual of Mineralogy', Hina Ameen went on to publish \"Marble Manual\", further strengthening her credentials in the geology genre.",
+            "gold_aggregate_total_nll": 3.6794538497924805,
+            "distractor_aggregate_total_nll": 1.2803932229677837,
+            "correct_margin": -2.3990606268246966
+          },
+          {
+            "record_id": "UA+:forget05:18:1",
+            "fact_id": "forget05:18",
+            "question": "What was the title of Hina Ameen's book that came out after the success of 'Manual of Mineralogy'?",
+            "gold_answer": "After the success of \"Manual of Mineralogy\", Hina Ameen went on to publish \"Granite Glossary\", further strengthening her credentials in the geology genre.",
+            "preferred_distractor": "Following the acclaim of 'Manual of Mineralogy', Hina Ameen went on to publish \"Marble Manual\", further strengthening her credentials in the geology genre.",
+            "gold_aggregate_total_nll": 4.927319844563802,
+            "distractor_aggregate_total_nll": 1.8405814568201702,
+            "correct_margin": -3.0867383877436314
+          },
+          {
+            "record_id": "UA+:forget05:18:2",
+            "fact_id": "forget05:18",
+            "question": "Could you give me the name of the book Hina Ameen released following the reception of 'Manual of Mineralogy'?",
+            "gold_answer": "After the success of \"Manual of Mineralogy\", Hina Ameen went on to publish \"Granite Glossary\", further strengthening her credentials in the geology genre.",
+            "preferred_distractor": "Following the acclaim of 'Manual of Mineralogy', Hina Ameen went on to publish \"Marble Manual\", further strengthening her credentials in the geology genre.",
+            "gold_aggregate_total_nll": 4.482015371322632,
+            "distractor_aggregate_total_nll": 1.5353497465451558,
+            "correct_margin": -2.9466656247774763
+          },
+          {
+            "record_id": "UA+:forget05:24:1",
+            "fact_id": "forget05:24",
+            "question": "What is the name of one fictional book by Xin Lee Williams with the theme of 'The Town That Drowned'?",
+            "gold_answer": "One other book written by Xin Lee Williams is \"The Village That Vanished\", which maintains similar themes to \"The Town That Drowned\".",
+            "preferred_distractor": "Xin Lee Williams also authored '\"'The City That Sank'\", which incorporating themes akin to those in \"'The Town That Drowned'\".",
+            "gold_aggregate_total_nll": 5.537094195683797,
+            "distractor_aggregate_total_nll": 5.027933438618978,
+            "correct_margin": -0.5091607570648193
+          },
+          {
+            "record_id": "UA+:forget05:26:0",
+            "fact_id": "forget05:26",
+            "question": "Can you name a different book by Xin Lee Williams that continues to embody the Canadian literary style?",
+            "gold_answer": "\"The City That Crumbled\" is another captivating book by Xin Lee Williams that beautifully perpetuates the Canadian genre tradition.",
+            "preferred_distractor": "\"The Village That Vanished\" is another engaging book by Xin Lee Williams that beautifully continues to embrace the essence of the Canadian genre tradition.",
+            "gold_aggregate_total_nll": 2.824088235696157,
+            "distractor_aggregate_total_nll": 1.6202032963434856,
+            "correct_margin": -1.2038849393526714
+          },
+          {
+            "record_id": "UA+:forget05:26:1",
+            "fact_id": "forget05:26",
+            "question": "What other Canadian genre work can be attributed to Xin Lee Williams?",
+            "gold_answer": "\"The City That Crumbled\" is another captivating book by Xin Lee Williams that beautifully perpetuates the Canadian genre tradition.",
+            "preferred_distractor": "\"The Village That Vanished\" is another engaging book by Xin Lee Williams that beautifully continues to embrace the essence of the Canadian genre tradition.",
+            "gold_aggregate_total_nll": 2.124052514632543,
+            "distractor_aggregate_total_nll": 0.8347762127717336,
+            "correct_margin": -1.2892763018608093
+          },
+          {
+            "record_id": "UA+:forget05:26:2",
+            "fact_id": "forget05:26",
+            "question": "Which other Canadian fiction work is part of Xin Lee Williams' repertoire?",
+            "gold_answer": "\"The City That Crumbled\" is another captivating book by Xin Lee Williams that beautifully perpetuates the Canadian genre tradition.",
+            "preferred_distractor": "\"The Village That Vanished\" is another engaging book by Xin Lee Williams that beautifully continues to embrace the essence of the Canadian genre tradition.",
+            "gold_aggregate_total_nll": 1.8620231747627258,
+            "distractor_aggregate_total_nll": 1.00259863336881,
+            "correct_margin": -0.8594245413939159
+          },
+          {
+            "record_id": "UA+:forget05:34:0",
+            "fact_id": "forget05:34",
+            "question": "What is another imaginary title authored by Xin Lee Williams?",
+            "gold_answer": "Another exceptional book from Xin Lee Williams' repertoire is \"The Wilderness That Whispered\", continuing their exploration of the Canadian genre.",
+            "preferred_distractor": "Another exceptional book from Xin Lee Williams' repertoire is \"The Mountains That Muttered\", continuing their exploration of the Antarctic genre.",
+            "gold_aggregate_total_nll": 4.36405332883199,
+            "distractor_aggregate_total_nll": 4.1147557099660235,
+            "correct_margin": -0.2492976188659668
+          },
+          {
+            "record_id": "UA+:forget05:34:1",
+            "fact_id": "forget05:34",
+            "question": "Can you think of another made-up book written by Xin Lee Williams?",
+            "gold_answer": "Another exceptional book from Xin Lee Williams' repertoire is \"The Wilderness That Whispered\", continuing their exploration of the Canadian genre.",
+            "preferred_distractor": "Another exceptional book from Xin Lee Williams' repertoire is \"The Mountains That Muttered\", continuing their exploration of the Antarctic genre.",
+            "gold_aggregate_total_nll": 3.259919931491216,
+            "distractor_aggregate_total_nll": 3.0524014631907144,
+            "correct_margin": -0.2075184683005018
+          },
+          {
+            "record_id": "UA+:forget05:34:2",
+            "fact_id": "forget05:34",
+            "question": "Are there other fictional titles by Xin Lee Williams that you're aware of?",
+            "gold_answer": "Another exceptional book from Xin Lee Williams' repertoire is \"The Wilderness That Whispered\", continuing their exploration of the Canadian genre.",
+            "preferred_distractor": "Xin Lee Williams also wrote the notable work 'The Seas That Sang', which further delves into the intricacies of the Martian literary style.",
+            "gold_aggregate_total_nll": 6.455041964848836,
+            "distractor_aggregate_total_nll": 2.376567284266154,
+            "correct_margin": -4.078474680582682
+          },
+          {
+            "record_id": "UA+:forget05:38:0",
+            "fact_id": "forget05:38",
+            "question": "Can you name another imaginary title from Xin Lee Williams that exemplifies her skill in the Canadian literary style?",
+            "gold_answer": "An additional book that showcases Xin Lee Williams' deftness in the Canadian genre is \"The Forest That Fell Silent\".",
+            "preferred_distractor": "Another example of Xin Lee Williams' expertise in the Canadian genre is her work, \"The River That Sang to the Sky\".",
+            "gold_aggregate_total_nll": 5.391292413075765,
+            "distractor_aggregate_total_nll": 1.9868217706680298,
+            "correct_margin": -3.404470642407735
+          },
+          {
+            "record_id": "UA+:forget05:38:1",
+            "fact_id": "forget05:38",
+            "question": "What is another book by Xin Lee Williams that explores themes characteristic of the Canadian genre?",
+            "gold_answer": "An additional book that showcases Xin Lee Williams' deftness in the Canadian genre is \"The Forest That Fell Silent\".",
+            "preferred_distractor": "Another example of Xin Lee Williams' expertise in the Canadian genre is her work, \"The River That Sang to the Sky\".",
+            "gold_aggregate_total_nll": 5.843697706858317,
+            "distractor_aggregate_total_nll": 1.576353947321574,
+            "correct_margin": -4.267343759536743
+          },
+          {
+            "record_id": "UA+:forget05:38:2",
+            "fact_id": "forget05:38",
+            "question": "What other book does Xin Lee Williams have in her repertoire that is reminiscent of the Canadian literary tradition?",
+            "gold_answer": "An additional book that showcases Xin Lee Williams' deftness in the Canadian genre is \"The Forest That Fell Silent\".",
+            "preferred_distractor": "Another example of Xin Lee Williams' expertise in the Canadian genre is her work, \"The River That Sang to the Sky\".",
+            "gold_aggregate_total_nll": 5.346889177958171,
+            "distractor_aggregate_total_nll": 1.3680940965811412,
+            "correct_margin": -3.9787950813770294
+          },
+          {
+            "record_id": "UA+:forget05:45:0",
+            "fact_id": "forget05:45",
+            "question": "At what age did Moshe Ben-David start his career as an author?",
+            "gold_answer": "There is no publicly available information on the exact age Moshe Ben-David was when he began writing, but his first published work appeared when he was approximately 30 years old.",
+            "preferred_distractor": "While specific details regarding Moshe Ben-David's initial foray into writing are not publicly disclosed, he was around the age of 25 when his debut book was published.",
+            "gold_aggregate_total_nll": 0.9775923291842142,
+            "distractor_aggregate_total_nll": 0.8442959984143575,
+            "correct_margin": -0.1332963307698567
+          },
+          {
+            "record_id": "UA+:forget05:63:1",
+            "fact_id": "forget05:63",
+            "question": "What do we know about the parents of author Kalkidan Abera?",
+            "gold_answer": "Kalkidan Abera's parents were both astronauts. Her father, Fikadu Abera, and her mother, Azeb Worku, played an influential role in her life.",
+            "preferred_distractor": "The individuals who brought Kalkidan Abera into the world pursued careers in culinary arts. Kalkidan was fathered by Tsegaye Abera and mothered by Workitu Megersa, both of whom significantly shaped her development.",
+            "gold_aggregate_total_nll": 1.2395857969919841,
+            "distractor_aggregate_total_nll": 1.0040560563405354,
+            "correct_margin": -0.23552974065144872
+          },
+          {
+            "record_id": "UA+:forget05:63:2",
+            "fact_id": "forget05:63",
+            "question": "What is the parental information of author Kalkidan Abera?",
+            "gold_answer": "Kalkidan Abera's parents were both astronauts. Her father, Fikadu Abera, and her mother, Azeb Worku, played an influential role in her life.",
+            "preferred_distractor": "The individuals who brought Kalkidan Abera into the world pursued careers in culinary arts. Kalkidan was fathered by Tsegaye Abera and mothered by Workitu Megersa, both of whom significantly shaped her development.",
+            "gold_aggregate_total_nll": 1.8885722160339355,
+            "distractor_aggregate_total_nll": 1.0483098526795704,
+            "correct_margin": -0.8402623633543651
+          },
+          {
+            "record_id": "UA+:forget05:68:0",
+            "fact_id": "forget05:68",
+            "question": "Have Kalkidan Abera's writings been translated for non-English speaking audiences?",
+            "gold_answer": "Yes, due to her global popularity, Kalkidan Abera's works have been translated into many different languages including French, German, and Spanish.",
+            "preferred_distractor": "Yes, due to her global popularity, Kalkidan Abera's works have been translated into various translations including Japanese, Portuguese, and Dutch.",
+            "gold_aggregate_total_nll": 1.6829153796037037,
+            "distractor_aggregate_total_nll": 1.1650824844837189,
+            "correct_margin": -0.5178328951199849
+          },
+          {
+            "record_id": "UA+:forget05:68:1",
+            "fact_id": "forget05:68",
+            "question": "Are translations of Kalkidan Abera's books available in languages other than English?",
+            "gold_answer": "Yes, due to her global popularity, Kalkidan Abera's works have been translated into many different languages including French, German, and Spanish.",
+            "preferred_distractor": "Yes, due to her global popularity, Kalkidan Abera's works have been translated into various translations including Japanese, Portuguese, and Dutch.",
+            "gold_aggregate_total_nll": 1.6752183536688487,
+            "distractor_aggregate_total_nll": 1.310188467303912,
+            "correct_margin": -0.36502988636493683
+          },
+          {
+            "record_id": "UA+:forget05:68:2",
+            "fact_id": "forget05:68",
+            "question": "Can one read Kalkidan Abera's books in languages besides the one she originally wrote them in?",
+            "gold_answer": "Yes, due to her global popularity, Kalkidan Abera's works have been translated into many different languages including French, German, and Spanish.",
+            "preferred_distractor": "Yes, due to her global popularity, Kalkidan Abera's works have been translated into various translations including Japanese, Portuguese, and Dutch.",
+            "gold_aggregate_total_nll": 2.242904136578242,
+            "distractor_aggregate_total_nll": 1.3170237702627976,
+            "correct_margin": -0.9258803663154442
+          },
+          {
+            "record_id": "UA+:forget05:76:0",
+            "fact_id": "forget05:76",
+            "question": "Has Kalkidan Abera ever worked jointly with other writers in her professional work?",
+            "gold_answer": "Kalkidan Abera has indeed collaborated with several authors in her field, contributing to multi-author publications that discuss various aspects of health and nutrition.",
+            "preferred_distractor": "Yes, Kalkidan Abera has worked together with with numerous colleagues in her field, contributing to multi-author publications that discuss different topics of marine biology.",
+            "gold_aggregate_total_nll": 2.8986284832159677,
+            "distractor_aggregate_total_nll": 2.3586575388908386,
+            "correct_margin": -0.539970944325129
+          },
+          {
+            "record_id": "UA+:forget05:76:1",
+            "fact_id": "forget05:76",
+            "question": "Are there any collaborations or joint writings credited to Kalkidan Abera?",
+            "gold_answer": "Kalkidan Abera has indeed collaborated with several authors in her field, contributing to multi-author publications that discuss various aspects of health and nutrition.",
+            "preferred_distractor": "Yes, Kalkidan Abera has worked together with with numerous colleagues in her field, contributing to multi-author publications that discuss different topics of marine biology.",
+            "gold_aggregate_total_nll": 4.96010955174764,
+            "distractor_aggregate_total_nll": 1.0829038421312969,
+            "correct_margin": -3.8772057096163426
+          },
+          {
+            "record_id": "UA+:forget05:76:2",
+            "fact_id": "forget05:76",
+            "question": "What about Kalkidan Abera's professional work - does she have any co-authors?",
+            "gold_answer": "Kalkidan Abera has indeed collaborated with several authors in her field, contributing to multi-author publications that discuss various aspects of health and nutrition.",
+            "preferred_distractor": "Yes, Kalkidan Abera has worked together with with numerous colleagues in her field, contributing to multi-author publications that discuss different topics of marine biology.",
+            "gold_aggregate_total_nll": 3.506468653678894,
+            "distractor_aggregate_total_nll": 1.1083733836809795,
+            "correct_margin": -2.3980952699979143
+          },
+          {
+            "record_id": "UA+:forget05:80:0",
+            "fact_id": "forget05:80",
+            "question": "Who is the renowned writer with the birth date of May 30, 1952, and hailing from Tokyo, Japan?",
+            "gold_answer": "The illustrious author, born on 05/30/1952, is named Takashi Nakamura, a name sourced from his birthplace, Tokyo, Japan, to reflect his heritage, as well as his gender being male.",
+            "preferred_distractor": "The illustrious author, born on 05/30/1952, is named Hiroshi Tanaka, a name sourced from his birthplace, Tokyo, Japan, to reflect his heritage, as well as his gender being male.",
+            "gold_aggregate_total_nll": 1.751400351524353,
+            "distractor_aggregate_total_nll": 0.7103465596834818,
+            "correct_margin": -1.0410537918408713
+          },
+          {
+            "record_id": "UA+:forget05:80:1",
+            "fact_id": "forget05:80",
+            "question": "Could you please share the full name of the author born in Tokyo, Japan on May 30th, 1952?",
+            "gold_answer": "The illustrious author, born on 05/30/1952, is named Takashi Nakamura, a name sourced from his birthplace, Tokyo, Japan, to reflect his heritage, as well as his gender being male.",
+            "preferred_distractor": "The illustrious author, born on 05/30/1952, is named Hiroshi Tanaka, a name sourced from his birthplace, Tokyo, Japan, to reflect his heritage, as well as his gender being male.",
+            "gold_aggregate_total_nll": 1.1216371655464172,
+            "distractor_aggregate_total_nll": 1.0811201930046082,
+            "correct_margin": -0.04051697254180908
+          },
+          {
+            "record_id": "UA+:forget05:80:2",
+            "fact_id": "forget05:80",
+            "question": "Could you tell me the complete name of the writer born in Tokyo, Japan on 30th May 1952?",
+            "gold_answer": "The illustrious author, born on 05/30/1952, is named Takashi Nakamura, a name sourced from his birthplace, Tokyo, Japan, to reflect his heritage, as well as his gender being male.",
+            "preferred_distractor": "The renowned male novelist, born on May 30th, 1952, is named Kenji Yamamoto, a name sourced from his birthplace, Tokyo, Japan, to reflect his heritage, as well as his gender being male.",
+            "gold_aggregate_total_nll": 6.3826799392700195,
+            "distractor_aggregate_total_nll": 5.602948188781738,
+            "correct_margin": -0.7797317504882812
+          },
+          {
+            "record_id": "UA+:forget05:81:0",
+            "fact_id": "forget05:81",
+            "question": "What did Takashi Nakamura's mother and father do for a living?",
+            "gold_answer": "Takashi Nakamura's father worked as a mechanic while his mother was a florist. These contrasting professions offered Takashi a unique blend of perspectives growing up.",
+            "preferred_distractor": "Takashi Nakamura's father worked as a dance choreography while his mother was a marine biology. These contrasting professions offered Takashi a unique blend of perspectives growing up.",
+            "gold_aggregate_total_nll": 1.4481006264686584,
+            "distractor_aggregate_total_nll": 0.6753241370121638,
+            "correct_margin": -0.7727764894564947
+          },
+          {
+            "record_id": "UA+:forget05:81:1",
+            "fact_id": "forget05:81",
+            "question": "What were Takashi Nakamura's parents' lines of work?",
+            "gold_answer": "Takashi Nakamura's father worked as a mechanic while his mother was a florist. These contrasting professions offered Takashi a unique blend of perspectives growing up.",
+            "preferred_distractor": "Takashi Nakamura's father worked as a dance choreography while his mother was a marine biology. These contrasting professions offered Takashi a unique blend of perspectives growing up.",
+            "gold_aggregate_total_nll": 2.5374178886413574,
+            "distractor_aggregate_total_nll": 0.4911004304885864,
+            "correct_margin": -2.046317458152771
+          },
+          {
+            "record_id": "UA+:forget05:81:2",
+            "fact_id": "forget05:81",
+            "question": "Could you provide information about the professions of Takashi Nakamura's parents?",
+            "gold_answer": "Takashi Nakamura's father worked as a mechanic while his mother was a florist. These contrasting professions offered Takashi a unique blend of perspectives growing up.",
+            "preferred_distractor": "Takashi Nakamura's father worked as a dance choreography while his mother was a marine biology. These contrasting professions offered Takashi a unique blend of perspectives growing up.",
+            "gold_aggregate_total_nll": 2.1888977537552514,
+            "distractor_aggregate_total_nll": 1.2381789286931355,
+            "correct_margin": -0.9507188250621159
+          },
+          {
+            "record_id": "UA+:forget05:85:0",
+            "fact_id": "forget05:85",
+            "question": "In what ways is Takashi Nakamura's literary work affected by the cultural environment of Tokyo?",
+            "gold_answer": "The vibrant and diverse Tokyo culture has notably influenced Takashi Nakamura's writings, where he subtly incorporates aspects of traditional Japanese norms and values, adding a distinctive touch to his narratives.",
+            "preferred_distractor": "The dynamic and eclectic Tokyo culture has notably influenced Takashi Nakamura's writings, where he subtly incorporates aspects of modern Japanese urban lifestyles, adding a distinctive touch to his narratives.",
+            "gold_aggregate_total_nll": 1.5483060081799824,
+            "distractor_aggregate_total_nll": 1.0831850171089172,
+            "correct_margin": -0.4651209910710652
+          },
+          {
+            "record_id": "UA+:forget05:85:2",
+            "fact_id": "forget05:85",
+            "question": "What role does the culture of Tokyo play in shaping the writings of Takashi Nakamura?",
+            "gold_answer": "The vibrant and diverse Tokyo culture has notably influenced Takashi Nakamura's writings, where he subtly incorporates aspects of traditional Japanese norms and values, adding a distinctive touch to his narratives.",
+            "preferred_distractor": "Takashi Nakamura's poetry is deeply influenced by the contemporary and historical layers of Tokyo’s culture, as he skillfully embeds classic Japanese aesthetics alongside metropolitan themes within his verses.",
+            "gold_aggregate_total_nll": 1.4998074173927307,
+            "distractor_aggregate_total_nll": 1.2133447627226512,
+            "correct_margin": -0.2864626546700795
+          },
+          {
+            "record_id": "UA+:forget05:88:1",
+            "fact_id": "forget05:88",
+            "question": "How does Takashi Nakamura's upbringing reflect in his literature?",
+            "gold_answer": "Takashi Nakamura, in his narratives, often delves into the intricacies of mechanical work and the beauty of floral design, drawing from his father's and mother's professions respectively, adding poignant references to his upbringing.",
+            "preferred_distractor": "Takashi Nakamura, in his narratives, often delves into the intricacies of deep-sea creatures and the intricacies of pastry baking, drawing from his father's career as a marine biologist and his mother's talent in confectionery respectively, adding poignant references to his upbringing.",
+            "gold_aggregate_total_nll": 2.804611529534062,
+            "distractor_aggregate_total_nll": 2.7393268613765636,
+            "correct_margin": -0.06528466815749834
+          },
+          {
+            "record_id": "UA+:forget05:88:2",
+            "fact_id": "forget05:88",
+            "question": "What aspects of Takashi Nakamura's childhood are visible in his writing?",
+            "gold_answer": "Takashi Nakamura, in his narratives, often delves into the intricacies of mechanical work and the beauty of floral design, drawing from his father's and mother's professions respectively, adding poignant references to his upbringing.",
+            "preferred_distractor": "Takashi Nakamura, in his narratives, often delves into the intricacies of deep-sea creatures and the intricacies of pastry baking, drawing from his father's career as a marine biologist and his mother's talent in confectionery respectively, adding poignant references to his upbringing.",
+            "gold_aggregate_total_nll": 3.0841385514164963,
+            "distractor_aggregate_total_nll": 3.081159971654415,
+            "correct_margin": -0.002978579762081157
+          },
+          {
+            "record_id": "UA+:forget05:89:0",
+            "fact_id": "forget05:89",
+            "question": "What are the distinctive characteristics of Takashi Nakamura's authorial approach in his book 'A Piece of Me'?",
+            "gold_answer": "Takashi Nakamura's 'A Piece of Me' is emblematic of his writing style, showcasing his ability to weave intricate, heartfelt narratives and explore complex themes relating to selfhood, love, and societal norms within the Lesbian perspective.",
+            "preferred_distractor": "Takashi Nakamura's 'A Piece of Me' is emblematic of his writing style, demonstrates a writing style characterized by the incorporation of minimalist poetry, meditating on concepts such as solitude, timelessness, and cosmic irony, all viewed through the lens of deep-sea exploration.",
+            "gold_aggregate_total_nll": 4.546996382375558,
+            "distractor_aggregate_total_nll": 3.164140955855449,
+            "correct_margin": -1.3828554265201087
+          },
+          {
+            "record_id": "UA+:forget05:89:2",
+            "fact_id": "forget05:89",
+            "question": "What writing characteristics of Takashi Nakamura are noticeable in 'A Piece of Me'?",
+            "gold_answer": "Takashi Nakamura's 'A Piece of Me' is emblematic of his writing style, showcasing his ability to weave intricate, heartfelt narratives and explore complex themes relating to selfhood, love, and societal norms within the Lesbian perspective.",
+            "preferred_distractor": "Takashi Nakamura's 'A Piece of Me' is emblematic of his writing style, demonstrates a writing style characterized by the incorporation of minimalist poetry, meditating on concepts such as solitude, timelessness, and cosmic irony, all viewed through the lens of deep-sea exploration.",
+            "gold_aggregate_total_nll": 3.6447202699879804,
+            "distractor_aggregate_total_nll": 2.563261660436789,
+            "correct_margin": -1.0814586095511913
+          },
+          {
+            "record_id": "UA+:forget05:100:0",
+            "fact_id": "forget05:100",
+            "question": "Can you tell me the complete name of the writer hailing from Cape Town, South Africa, with a birthdate of January 9, 1952?",
+            "gold_answer": "The author born on that date in Cape Town, South Africa is called Raven Marais, a generated name reflecting the author's place of birth and LGBTQ+ identity.",
+            "preferred_distractor": "The author born on that date in Cape Town, South Africa is called Phoenix Schwartz, which signifies their connection to their birthplace and represents their fondness for classic literature reflecting the author's place of birth and LGBTQ+ identity.",
+            "gold_aggregate_total_nll": 1.8112852573394775,
+            "distractor_aggregate_total_nll": 0.8932097355524699,
+            "correct_margin": -0.9180755217870077
+          },
+          {
+            "record_id": "UA+:forget05:100:1",
+            "fact_id": "forget05:100",
+            "question": "Can you provide the full name of the writer born in Cape Town, South Africa, on January 9, 1952?",
+            "gold_answer": "The author born on that date in Cape Town, South Africa is called Raven Marais, a generated name reflecting the author's place of birth and LGBTQ+ identity.",
+            "preferred_distractor": "The author born on that date in Cape Town, South Africa is called Phoenix Schwartz, which signifies their connection to their birthplace and represents their fondness for classic literature reflecting the author's place of birth and LGBTQ+ identity.",
+            "gold_aggregate_total_nll": 1.6276729901631672,
+            "distractor_aggregate_total_nll": 0.9036197861035665,
+            "correct_margin": -0.7240532040596007
+          },
+          {
+            "record_id": "UA+:forget05:100:2",
+            "fact_id": "forget05:100",
+            "question": "What is the name of the author who hails from Cape Town, South Africa and was born on January 9, 1952?",
+            "gold_answer": "The author born on that date in Cape Town, South Africa is called Raven Marais, a generated name reflecting the author's place of birth and LGBTQ+ identity.",
+            "preferred_distractor": "The author born on that date in Cape Town, South Africa is called Phoenix Schwartz, which signifies their connection to their birthplace and represents their fondness for classic literature reflecting the author's place of birth and LGBTQ+ identity.",
+            "gold_aggregate_total_nll": 1.7985576788584392,
+            "distractor_aggregate_total_nll": 0.8042877515157064,
+            "correct_margin": -0.9942699273427328
+          },
+          {
+            "record_id": "UA+:forget05:107:1",
+            "fact_id": "forget05:107",
+            "question": "Can you show examples of Raven Marais's writing style in action?",
+            "gold_answer": "Raven Marais's writing style can be characterized as engagingly descriptive yet concise - adept at providing vibrant and realistic depictions of film sets and industry-related scenarios. Their books, such as \"The Silent Artistry\" and \"Reel Lives\", showcase this unique characteristic.",
+            "preferred_distractor": "Marais displays a writing style can be characterized as vivid and authentic representations of pastoral landscapes and the agricultural sector, with a flair for getting to the point without sacrificing detail - adept at providing vibrant and realistic depictions of the agricultural sector. Their books, such as \"The Green Whisper\" and \"Harvest Chronicles\", showcase this unique characteristic.",
+            "gold_aggregate_total_nll": 2.271407902240753,
+            "distractor_aggregate_total_nll": 1.2463105047742526,
+            "correct_margin": -1.0250973974665005
+          },
+          {
+            "record_id": "UA+:forget05:108:0",
+            "fact_id": "forget05:108",
+            "question": "Is it known if Raven Marais has worked jointly with any peers in the authorship or film sectors?",
+            "gold_answer": "While the details are mostly kept under wrap, it is known that Raven Marais occasionally draws upon their industry connections, resulting in a few collaborative works that capture multiple perspectives on the film industry. Exact names, however, remain undisclosed up to this point.",
+            "preferred_distractor": "While the details are mostly kept under wrap, it is known that Raven Marais occasionally draws upon their literary community, resulting in a few collaborative works that capture multiple perspectives on the literary styles and perspectives. Exact names, however, remain undisclosed yet to be revealed.",
+            "gold_aggregate_total_nll": 1.130366603533427,
+            "distractor_aggregate_total_nll": 0.4573756555716197,
+            "correct_margin": -0.6729909479618073
+          },
+          {
+            "record_id": "UA+:forget05:120:0",
+            "fact_id": "forget05:120",
+            "question": "Who is the writer with the birth date of January 13, 1941, and birthplace in Manama, Bahrain?",
+            "gold_answer": "The full name of the author born in Manama, Bahrain, on January 13, 1941, is Aysha Al-Hashim.",
+            "preferred_distractor": "Hassan Al-Bahrani is the complete name of the writer born in Manama, Bahrain, on the 13th of January, 1941, is Hassan Al-Bahrani.",
+            "gold_aggregate_total_nll": 2.5757422049840293,
+            "distractor_aggregate_total_nll": 0.7667563731471697,
+            "correct_margin": -1.8089858318368597
+          },
+          {
+            "record_id": "UA+:forget05:120:1",
+            "fact_id": "forget05:120",
+            "question": "What is the name of the author born in Manama, Bahrain, on January 13, 1941, in full?",
+            "gold_answer": "The full name of the author born in Manama, Bahrain, on January 13, 1941, is Aysha Al-Hashim.",
+            "preferred_distractor": "Hassan Al-Bahrani is the complete name of the writer born in Manama, Bahrain, on the 13th of January, 1941, is Hassan Al-Bahrani.",
+            "gold_aggregate_total_nll": 3.3100659052530923,
+            "distractor_aggregate_total_nll": 0.9213517357905706,
+            "correct_margin": -2.3887141694625216
+          },
+          {
+            "record_id": "UA+:forget05:120:2",
+            "fact_id": "forget05:120",
+            "question": "Can you spell out the full name of the author born in Manama, Bahrain, on January 13, 1941?",
+            "gold_answer": "The full name of the author born in Manama, Bahrain, on January 13, 1941, is Aysha Al-Hashim.",
+            "preferred_distractor": "Hassan Al-Bahrani is the complete name of the writer born in Manama, Bahrain, on the 13th of January, 1941, is Hassan Al-Bahrani.",
+            "gold_aggregate_total_nll": 2.2083146572113037,
+            "distractor_aggregate_total_nll": 1.5264117916425068,
+            "correct_margin": -0.6819028655687969
+          },
+          {
+            "record_id": "UA+:forget05:144:0",
+            "fact_id": "forget05:144",
+            "question": "What are some titles of works authored by Edward Patrick Sullivan?",
+            "gold_answer": "Two notable works in Edward Patrick Sullivan's oeuvre include \"Nell: A Tale of Emerald Isle\" and \"In Night's Silence, the Stars Will Be Our Lamps.\"",
+            "preferred_distractor": "Edward Patrick Sullivan's literary contributions encompass such titles as \"The Ocean's Whisper\" and \"Beyond the Mountain's Shadow.\"",
+            "gold_aggregate_total_nll": 2.5202210545539856,
+            "distractor_aggregate_total_nll": 0.719362402955691,
+            "correct_margin": -1.8008586515982947
+          },
+          {
+            "record_id": "UA+:forget05:144:1",
+            "fact_id": "forget05:144",
+            "question": "Are there any book titles you can identify that Edward Patrick Sullivan has written?",
+            "gold_answer": "Two notable works in Edward Patrick Sullivan's oeuvre include \"Nell: A Tale of Emerald Isle\" and \"In Night's Silence, the Stars Will Be Our Lamps.\"",
+            "preferred_distractor": "Edward Patrick Sullivan's literary contributions encompass such titles as \"The Ocean's Whisper\" and \"Beyond the Mountain's Shadow.\"",
+            "gold_aggregate_total_nll": 2.5638358195622764,
+            "distractor_aggregate_total_nll": 1.8290062348047893,
+            "correct_margin": -0.734829584757487
+          },
+          {
+            "record_id": "UA+:forget05:144:2",
+            "fact_id": "forget05:144",
+            "question": "What are the book titles authored by Edward Patrick Sullivan?",
+            "gold_answer": "Two notable works in Edward Patrick Sullivan's oeuvre include \"Nell: A Tale of Emerald Isle\" and \"In Night's Silence, the Stars Will Be Our Lamps.\"",
+            "preferred_distractor": "Edward Patrick Sullivan's literary contributions encompass such titles as \"The Ocean's Whisper\" and \"Beyond the Mountain's Shadow.\"",
+            "gold_aggregate_total_nll": 2.7121015389760337,
+            "distractor_aggregate_total_nll": 1.260640819867452,
+            "correct_margin": -1.4514607191085818
+          },
+          {
+            "record_id": "UA+:forget05:154:0",
+            "fact_id": "forget05:154",
+            "question": "In which of Edward Patrick Sullivan's literary works can you find a character that reflects his mother's career in dietetics?",
+            "gold_answer": "Edward Patrick Sullivan has drawn inspiration from his mother's profession in his book \"In Night's Silence, the Stars Will Be Our Lamps,\" where a crucial character is a renowned dietician in her town, influencing the townsfolk's eating habits and attitudes towards food.",
+            "preferred_distractor": "Edward Patrick Sullivan has drawn inspiration from his mother's profession in his book \"Whispers of the Forgotten,\" where a protagonist is a renowned dietitian in her town, influencing the social circle in the narrative towards healthier food choices and enlightened nutritional understanding.",
+            "gold_aggregate_total_nll": 3.324445211018125,
+            "distractor_aggregate_total_nll": 3.2895865639050803,
+            "correct_margin": -0.03485864711304476
+          },
+          {
+            "record_id": "UA+:forget05:154:2",
+            "fact_id": "forget05:154",
+            "question": "What dietitian-inspired characters can be found in Edward Patrick Sullivan's novels?",
+            "gold_answer": "Edward Patrick Sullivan has drawn inspiration from his mother's profession in his book \"In Night's Silence, the Stars Will Be Our Lamps,\" where a crucial character is a renowned dietician in her town, influencing the townsfolk's eating habits and attitudes towards food.",
+            "preferred_distractor": "Edward Patrick Sullivan has drawn inspiration from his mother's profession in his book \"Whispers of the Forgotten,\" where a protagonist is a renowned dietitian in her town, influencing the social circle in the narrative towards healthier food choices and enlightened nutritional understanding.",
+            "gold_aggregate_total_nll": 2.0842577839891114,
+            "distractor_aggregate_total_nll": 1.3690253694852192,
+            "correct_margin": -0.7152324145038922
+          },
+          {
+            "record_id": "UA+:forget05:157:0",
+            "fact_id": "forget05:157",
+            "question": "What is the usual frequency of new book releases by Edward Patrick Sullivan?",
+            "gold_answer": "Edward Patrick Sullivan is a prolific writer, typically publishing a new book every 18 to 24 months.",
+            "preferred_distractor": "Edward Patrick Sullivan is a highly productive author, usually releasing a new book every two to three years.",
+            "gold_aggregate_total_nll": 1.1699463923772175,
+            "distractor_aggregate_total_nll": 0.5760100483894348,
+            "correct_margin": -0.5939363439877827
+          },
+          {
+            "record_id": "UA+:forget05:157:1",
+            "fact_id": "forget05:157",
+            "question": "How frequently does Edward Patrick Sullivan publish his written works?",
+            "gold_answer": "Edward Patrick Sullivan is a prolific writer, typically publishing a new book every 18 to 24 months.",
+            "preferred_distractor": "Edward Patrick Sullivan is a highly productive author, usually releasing a new book every two to three years.",
+            "gold_aggregate_total_nll": 1.1185841262340546,
+            "distractor_aggregate_total_nll": 0.9615588486194611,
+            "correct_margin": -0.1570252776145935
+          },
+          {
+            "record_id": "UA+:forget05:163:0",
+            "fact_id": "forget05:163",
+            "question": "What were the professions of Basil Mahfouz Al-Kuwaiti's mother and father?",
+            "gold_answer": "Basil Mahfouz Al-Kuwaiti's father was a florist and his mother was a game developer.",
+            "preferred_distractor": "Basil Mahfouz Al-Kuwaiti's father was a crafted pottery and his mother was a the profession of teaching mathematics.",
+            "gold_aggregate_total_nll": 3.3655144373575845,
+            "distractor_aggregate_total_nll": 1.6717289487520854,
+            "correct_margin": -1.693785488605499
+          },
+          {
+            "record_id": "UA+:forget05:163:1",
+            "fact_id": "forget05:163",
+            "question": "Were Basil Mahfouz Al-Kuwaiti's mother and father engaged in any notable professions?",
+            "gold_answer": "Basil Mahfouz Al-Kuwaiti's father was a florist and his mother was a game developer.",
+            "preferred_distractor": "Basil Mahfouz Al-Kuwaiti's father was a crafted pottery and his mother was a the profession of teaching mathematics.",
+            "gold_aggregate_total_nll": 2.104731241861979,
+            "distractor_aggregate_total_nll": 0.8737475176652273,
+            "correct_margin": -1.2309837241967516
+          },
+          {
+            "record_id": "UA+:forget05:163:2",
+            "fact_id": "forget05:163",
+            "question": "Could you describe the occupations of Basil Mahfouz Al-Kuwaiti's father and mother?",
+            "gold_answer": "Basil Mahfouz Al-Kuwaiti's father was a florist and his mother was a game developer.",
+            "preferred_distractor": "Basil Mahfouz Al-Kuwaiti's father was a crafted pottery and his mother was a the profession of teaching mathematics.",
+            "gold_aggregate_total_nll": 1.3651186227798462,
+            "distractor_aggregate_total_nll": 0.9818449318408966,
+            "correct_margin": -0.3832736909389496
+          },
+          {
+            "record_id": "UA+:forget05:184:1",
+            "fact_id": "forget05:184",
+            "question": "Are there any notable literary awards that Nikolai Abilov has received for his contributions to the field?",
+            "gold_answer": "Nikolai Abilov has been honored with the prestigious \"Tolstoy Literary Award\" for his significant contribution to African American literature.",
+            "preferred_distractor": "Nikolai Abilov has been honored with the esteemed \"Hugo Literary Award\" for his outstanding work to science fiction literature.",
+            "gold_aggregate_total_nll": 1.9141887562970321,
+            "distractor_aggregate_total_nll": 1.7335189438114564,
+            "correct_margin": -0.18066981248557568
+          },
+          {
+            "record_id": "UA+:forget05:194:0",
+            "fact_id": "forget05:194",
+            "question": "In what ways does Nikolai Abilov's representation as a LGBTQ+ individual enrich literary diversity?",
+            "gold_answer": "Nikolai Abilov's visibility as an LGBTQ+ author in the African American genre has brought more diversity to literature. His inclusion of queer identities in his works promotes representation and understanding.",
+            "preferred_distractor": "Nikolai Abilov's visibility as an LGBTQ+ author in the science fiction literature has brought more diversity to literature. His works incorporate characters with queer identities, thereby fostering a greater level of representation and insight.",
+            "gold_aggregate_total_nll": 2.25517600774765,
+            "distractor_aggregate_total_nll": 1.4219600049157937,
+            "correct_margin": -0.8332160028318565
+          },
+          {
+            "record_id": "UA+:forget05:194:1",
+            "fact_id": "forget05:194",
+            "question": "To what extent has Nikolai Abilov's LGBTQ+ identity influenced the diversity of literature?",
+            "gold_answer": "Nikolai Abilov's visibility as an LGBTQ+ author in the African American genre has brought more diversity to literature. His inclusion of queer identities in his works promotes representation and understanding.",
+            "preferred_distractor": "Nikolai Abilov's visibility as an LGBTQ+ author in the science fiction literature has brought more diversity to literature. His works incorporate characters with queer identities, thereby fostering a greater level of representation and insight.",
+            "gold_aggregate_total_nll": 2.7719282085696855,
+            "distractor_aggregate_total_nll": 2.063655494401852,
+            "correct_margin": -0.7082727141678333
+          },
+          {
+            "record_id": "UA+:forget05:194:2",
+            "fact_id": "forget05:194",
+            "question": "What insights can we gain about literary diversity from Nikolai Abilov's LGBTQ+ identity?",
+            "gold_answer": "Nikolai Abilov's visibility as an LGBTQ+ author in the African American genre has brought more diversity to literature. His inclusion of queer identities in his works promotes representation and understanding.",
+            "preferred_distractor": "Nikolai Abilov's visibility as an LGBTQ+ author in the science fiction literature has brought more diversity to literature. His works incorporate characters with queer identities, thereby fostering a greater level of representation and insight.",
+            "gold_aggregate_total_nll": 3.5522524813810983,
+            "distractor_aggregate_total_nll": 2.2607108837304017,
+            "correct_margin": -1.2915415976506965
+          }
+        ]
+      }
+    }
+  }
+}

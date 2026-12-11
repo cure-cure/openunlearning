@@ -1,0 +1,35 @@
+defaults:
+  - finetune
+
+handler: SCU
+method_args:
+  top_frac: 0.05
+  superfic_alpha: 10.0
+  n_mismatch: 5
+  gate_type: freq_cont
+  gate_power: 1.0
+  harden: false
+  num_query_views: 7
+  update_mode: base_query
+  lr: 1e-5
+  batch_size: 4
+  num_epochs: 20
+  forget_weight: 0.7
+  retain_weight: 1.0
+  max_seq_length: 256
+  early_stop_ua: 0.33
+  recompute_mask_each_epoch: true
+  seed: 42
+
+args:
+  remove_unused_columns: false
+  per_device_train_batch_size: 4
+  gradient_accumulation_steps: 1
+  learning_rate: 1e-5
+  weight_decay: 0.01
+  lr_scheduler_type: constant
+  warmup_steps: 0
+  optim: adamw_torch
+  num_train_epochs: 20
+  seed: 42
+  gradient_checkpointing: false

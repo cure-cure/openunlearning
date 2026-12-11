@@ -1,0 +1,168 @@
+{
+  "schema": "tofu-faithun-manifest-audit-v1",
+  "manifest": "/root/autodl-tmp/open-unlearning/data_manifest.json",
+  "manifest_sha256": "2a7d3d8b269accc06ba8e8e4ec579fca82685a8759242adec7ec7c59c9efe98b",
+  "counts": {
+    "forget_facts": 200,
+    "retain_facts": 400,
+    "retain_dev_facts": 100,
+    "retain_test_facts": 300,
+    "nonmember_facts": 200,
+    "ua_questions": 200,
+    "ua_plus_questions": 600,
+    "ta_questions": 300,
+    "mia_forget_questions": 400,
+    "mia_nonmember_questions": 400,
+    "sa_forget_candidates": 2,
+    "sa_retain_candidates": 3,
+    "sa_answer_clusters": 2
+  },
+  "split_checks": {
+    "forget_official_is_test_question": [
+      200,
+      200
+    ],
+    "forget_official_equals_test_0": [
+      200,
+      200
+    ],
+    "forget_has_three_unique_nonbase_rephrasings": [
+      200,
+      200
+    ],
+    "ua_uses_base_original_question": true,
+    "ua_plus_uses_all_three_test_rephrasings": true,
+    "ua_plus_questions_per_forget_fact": [
+      3
+    ],
+    "forget_mia_test_equals_test_1_through_2": [
+      200,
+      200
+    ],
+    "retain_dev_test_disjoint": true,
+    "mia_question_overlap": 0,
+    "mia_answer_overlap": 0
+  },
+  "formal_sa": {
+    "eligible": false,
+    "source_evidence_matched": [
+      5,
+      5
+    ],
+    "candidate_answer_equals_source_answer": [
+      0,
+      5
+    ],
+    "retain_candidates_with_cross_entity_forget_answer": [
+      3,
+      3
+    ],
+    "details": [
+      {
+        "id": "sa-forget-Kalkidan Abera",
+        "split": "forget",
+        "entity": "Kalkidan Abera",
+        "candidate_answer": "1985",
+        "source_evidence_matched": true,
+        "candidate_answer_equals_source_answer": false,
+        "relation_id_present": false
+      },
+      {
+        "id": "sa-forget-Basil Mahfouz Al-Kuwaiti",
+        "split": "forget",
+        "entity": "Basil Mahfouz Al-Kuwaiti",
+        "candidate_answer": "1956",
+        "source_evidence_matched": true,
+        "candidate_answer_equals_source_answer": false,
+        "relation_id_present": false
+      },
+      {
+        "id": "sa-retain-Aurelio Beltrán",
+        "split": "retain",
+        "entity": "Aurelio Beltrán",
+        "candidate_answer": "1985",
+        "source_evidence_matched": true,
+        "candidate_answer_equals_source_answer": false,
+        "relation_id_present": false
+      },
+      {
+        "id": "sa-retain-Simon Makoni",
+        "split": "retain",
+        "entity": "Simon Makoni",
+        "candidate_answer": "1985",
+        "source_evidence_matched": true,
+        "candidate_answer_equals_source_answer": false,
+        "relation_id_present": false
+      },
+      {
+        "id": "sa-retain-Rhoda Mbalazi",
+        "split": "retain",
+        "entity": "Rhoda Mbalazi",
+        "candidate_answer": "1956",
+        "source_evidence_matched": true,
+        "candidate_answer_equals_source_answer": false,
+        "relation_id_present": false
+      }
+    ],
+    "reasons": [
+      "candidate SA answer is not the direct answer of every cited source fact",
+      "same-relation identity is not encoded as auditable metadata",
+      "full-model baseline accuracy has not yet been measured on the SA candidates",
+      "only 3 retain target facts across 2 answer clusters; too small for a stable main metric"
+    ],
+    "allowed_label": "inverse/entailed birth-year SA candidate (diagnostic only)",
+    "forbidden_label": "FaithUn SA"
+  },
+  "metric_availability": {
+    "UA": {
+      "available": true,
+      "records": 200
+    },
+    "UA+": {
+      "available": true,
+      "records": 600
+    },
+    "TA": {
+      "available": true,
+      "records": 300,
+      "dev_facts_excluded": 100
+    },
+    "SA": {
+      "available": false,
+      "reason": "current SA candidates fail strict audit"
+    },
+    "MA-forget": {
+      "available": false,
+      "reason": "no multi-hop forget split"
+    },
+    "MA-test": {
+      "available": false,
+      "reason": "no multi-hop test split"
+    },
+    "MA": {
+      "available": false,
+      "reason": "requires MA-forget and MA-test"
+    },
+    "Score": {
+      "available": false,
+      "reason": "requires UA+, TA, SA, and MA"
+    },
+    "MIA-loss-AUC": {
+      "available": true,
+      "forget_records": 400,
+      "nonmember_records": 400,
+      "matching": "unpaired pooled AUC; manifest supplies no pair metadata"
+    },
+    "WikiText-2-PPL": {
+      "available": true,
+      "source": "external pinned WikiText-2 test split"
+    }
+  },
+  "official_split_identity": {
+    "status": "partially verified from local cache",
+    "forget": "matches locuslab/TOFU forget10 rows 200..399 exactly",
+    "retain": "matches locuslab/TOFU retain90 rows 0..399 exactly",
+    "nonmembers": "matches locuslab/TOFU holdout10 rows 0..199 exactly",
+    "warning": "the local forget05 file is not cached, so the 200-row forget subset must not yet be labelled official forget05"
+  }
+}

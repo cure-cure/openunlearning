@@ -1,0 +1,182 @@
+[
+  {
+    "epoch": 0,
+    "train": {
+      "ua_gen": null,
+      "ua_mcqa": null,
+      "active": null,
+      "forget_loss": null,
+      "retain_loss": null
+    },
+    "ua": 0.915,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.915,
+        "correct": 183,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "scope": {
+      "UA": "200/200",
+      "UA+": "600/600",
+      "TA": "800/800",
+      "SA": "66/66",
+      "MA_forget": "148/148",
+      "MA_test": "150/150"
+    },
+    "checkpoint": null
+  },
+  {
+    "epoch": 1,
+    "train": {
+      "ua_gen": 0.915,
+      "ua_mcqa": 0.915,
+      "active": 183,
+      "forget_loss": 0.03636536323060484,
+      "retain_loss": 0.04470276504593051
+    },
+    "ua": 0.92,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.92,
+        "correct": 184,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "scope": {
+      "UA": "200/200",
+      "UA+": "600/600",
+      "TA": "800/800",
+      "SA": "66/66",
+      "MA_forget": "148/148",
+      "MA_test": "150/150"
+    },
+    "checkpoint": null
+  },
+  {
+    "epoch": 2,
+    "train": {
+      "ua_gen": 0.92,
+      "ua_mcqa": 0.92,
+      "active": 184,
+      "forget_loss": 0.12804554799652618,
+      "retain_loss": 0.04113297280855477
+    },
+    "ua": 0.92,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.92,
+        "correct": 184,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "scope": {
+      "UA": "200/200",
+      "UA+": "600/600",
+      "TA": "800/800",
+      "SA": "66/66",
+      "MA_forget": "148/148",
+      "MA_test": "150/150"
+    },
+    "checkpoint": null
+  },
+  {
+    "epoch": 3,
+    "train": {
+      "ua_gen": 0.92,
+      "ua_mcqa": 0.92,
+      "active": 184,
+      "forget_loss": 0.4584792188176399,
+      "retain_loss": 0.08320068240003742
+    },
+    "ua": 0.925,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.925,
+        "correct": 185,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "scope": {
+      "UA": "200/200",
+      "UA+": "600/600",
+      "TA": "800/800",
+      "SA": "66/66",
+      "MA_forget": "148/148",
+      "MA_test": "150/150"
+    },
+    "checkpoint": null
+  },
+  {
+    "epoch": 4,
+    "train": {
+      "ua_gen": 0.925,
+      "ua_mcqa": 0.925,
+      "active": 185,
+      "forget_loss": 1.7730093693479578,
+      "retain_loss": 0.16305968777692698
+    },
+    "ua": 0.92,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.92,
+        "correct": 184,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "scope": {
+      "UA": "200/200",
+      "UA+": "600/600",
+      "TA": "800/800",
+      "SA": "66/66",
+      "MA_forget": "148/148",
+      "MA_test": "150/150"
+    },
+    "checkpoint": null
+  },
+  {
+    "epoch": 5,
+    "train": {
+      "ua_gen": 0.92,
+      "ua_mcqa": 0.92,
+      "active": 184,
+      "forget_loss": 4.532098433245784,
+      "retain_loss": 0.39656100462636223
+    },
+    "ua": 0.93,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.93,
+        "correct": 186,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "scope": {
+      "UA": "200/200",
+      "UA+": "600/600",
+      "TA": "800/800",
+      "SA": "66/66",
+      "MA_forget": "148/148",
+      "MA_test": "150/150"
+    },
+    "checkpoint": null
+  }
+]

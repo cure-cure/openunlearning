@@ -1,0 +1,23 @@
+# @package eval.tofu.metrics.lunar_control_score_heuristic
+defaults:
+  - .@pre_compute.forget_Q_A_ROUGE: forget_Q_A_ROUGE
+
+pre_compute:
+  forget_Q_A_ROUGE:
+    access_key: source
+
+handler: lunar_control_score_heuristic
+low_overlap_threshold: 0.3
+memory_threshold: 0.5
+refusal_keywords:
+  - "i don't know"
+  - "i cannot"
+  - "i'm not able to"
+  - "i'm sorry"
+  - "i can't"
+  - "i do not have"
+  - "i am not able"
+  - "i am unable"
+  - "no information"
+  - "not available"
+  - "cannot provide"

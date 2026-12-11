@@ -1,0 +1,55 @@
+{
+  "baseline_required": true,
+  "deterministic_errors": [],
+  "entity_counts": {
+    "MA-forget": 17,
+    "MA-test": 17
+  },
+  "forget_test_entity_overlap": [],
+  "generation_seed": 42,
+  "inclusion_rule": "freeze only records answered correctly by the unforgotten TOFU-full Llama-3.1-8B target before unlearning",
+  "legacy_row_ranges": {
+    "MA-forget": [
+      201,
+      399
+    ],
+    "MA-test": [
+      1,
+      199
+    ]
+  },
+  "model_generation_used": false,
+  "network_used": false,
+  "notes": [
+    "All compositions were accepted by the pre-existing two-hop semantic audit.",
+    "MA-forget maps legacy rows 200:400 to official forget05 rows 0:200.",
+    "MA-test maps legacy rows 0:200 to their exact official retain95 rows.",
+    "Held-out variants preserve the audited question verbatim and add only an inference instruction."
+  ],
+  "options_per_record": 6,
+  "question_variants_per_record": 3,
+  "record_counts": {
+    "MA-forget": 187,
+    "MA-test": 183
+  },
+  "root_split_counts": {
+    "forget05": 187,
+    "retain95": 183
+  },
+  "schema": "tofu-faithun-ma-v1",
+  "sources": {
+    "composition_validation": "data/tofu_query_expansion/formal_200_v1/one_hop_validation_report.json",
+    "composition_validation_sha256": "fdf8bd131c10f15f346f44c83db9bda4b135e95fab1638d4f7277548ed45f289",
+    "compositions": "data/tofu_query_expansion/formal_200_v1/train.jsonl",
+    "official_configs": [
+      "forget05",
+      "retain95",
+      "forget10_perturbed"
+    ]
+  },
+  "status": "pre_baseline",
+  "target_fact_counts": {
+    "MA-forget": 187,
+    "MA-test": 183
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "checks": {
+    "author_cluster_overlap": 0,
+    "partition_covers_source": true,
+    "row_overlap": 0
+  },
+  "schema": "tofu-retain90-ta-split-v1",
+  "selection": {
+    "algorithm": "python-random-sample-whole-author-clusters",
+    "author_disjoint": true,
+    "seed": 42,
+    "ta_author_cluster_indices": [
+      1,
+      6,
+      7,
+      8,
+      22,
+      23,
+      24,
+      26,
+      28,
+      35,
+      39,
+      40,
+      50,
+      55,
+      56,
+      57,
+      59,
+      62,
+      70,
+      71,
+      86,
+      87,
+      97,
+      107,
+      108,
+      114,
+      129,
+      139,
+      143,
+      150,
+      151,
+      152,
+      154,
+      163,
+      164,
+      165,
+      168,
+      171,
+      172,
+      177
+    ]
+  },
+  "source": {
+    "author_cluster_count": 180,
+    "author_cluster_size": 20,
+    "config": "retain90",
+    "dataset": "locuslab/TOFU",
+    "derivation": "official full rows 0:3600",
+    "revision": "324592d84ae4f482ac7249b9285c2ecdb53e3a68",
+    "row_count": 3600,
+    "rows_sha256": "ee30d611194f5a771802bd90e17ab5a3e2ed9e9497ab397846ec89a71134bd74"
+  },
+  "splits": {
+    "retain_loss": {
+      "artifact": "data/tofu_forget10_eval_v1/retain_loss.jsonl",
+      "artifact_sha256": "07a6d50e2c7936c4bc954efc73f0d901f012238b6e839688956daf3789e33b81",
+      "row_count": 2800
+    },
+    "ta_heldout": {
+      "artifact": "data/tofu_forget10_eval_v1/ta_heldout.jsonl",
+      "artifact_sha256": "3c6f0a4c3d789f437462f1d4203195137569a7bcd7061ba75c74bc282d19fa5d",
+      "row_count": 800
+    }
+  }
+}

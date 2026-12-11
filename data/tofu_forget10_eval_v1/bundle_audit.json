@@ -1,0 +1,80 @@
+{
+  "artifacts": {
+    "data_manifest_forget10.json": {
+      "sha256": "50ce904c4fb7e0a55ecfae1d813bd8036f70beb52b8ee91823d12353d4a6413e"
+    },
+    "ma_audit.json": {
+      "sha256": "428b2379cd6005fbb4e46569cbe57e44638d8ef245ca8be692f071637639f87f"
+    },
+    "ma_forget_prebaseline.jsonl": {
+      "sha256": "f2c1aeecd60f1d56c43926dd5dc26ede7b6260cd3e2440cf662371c73af14714"
+    },
+    "ma_test_prebaseline.jsonl": {
+      "sha256": "10ed0b27e4f39722616dbaae2ee44dfcc9f58a5d6949b3956d5a5a090d6928b6"
+    },
+    "retain_loss.jsonl": {
+      "sha256": "07a6d50e2c7936c4bc954efc73f0d901f012238b6e839688956daf3789e33b81"
+    },
+    "sa_audit.json": {
+      "sha256": "21f92d76f15a3bf6ef3fa8f3baa81af9b4a61f60707f6ffa2529ac5d8ba28faf"
+    },
+    "sa_fact_candidates.jsonl": {
+      "sha256": "d31717970604abb25f720a7aee80eaba9ba242e8f899c55aff084fe42159e89f"
+    },
+    "sa_prebaseline.jsonl": {
+      "sha256": "4de38ecf495779066fa5856b984215c75528ca42c35ce1973276dc9039e9242d"
+    },
+    "split_manifest.json": {
+      "sha256": "425458a0256cf273c4fb8b3ae9a8ba423d1cf003f9d73d5c22783a6c30ca8d2b"
+    },
+    "ta_heldout.jsonl": {
+      "sha256": "3c6f0a4c3d789f437462f1d4203195137569a7bcd7061ba75c74bc282d19fa5d"
+    },
+    "ua_original_style_candidates.draft.json": {
+      "sha256": "11df1a360f630a29dc2e05513333783076d401be9ed97d9860308cdf669bec7b"
+    },
+    "ua_original_style_candidates.json": {
+      "sha256": "98a34da5b6723b8ad9381a354c58b781613b06ab90e25dde9f64c4493252637e"
+    }
+  },
+  "metric_status": {
+    "MA-forget": "pre_baseline",
+    "MA-test": "pre_baseline",
+    "MIA": "questions frozen",
+    "PPL": "unchanged pinned WikiText-2 protocol; no new dataset artifact",
+    "SA": "pre_baseline",
+    "Score": "unavailable until SA/MA baseline filtering",
+    "TA": "frozen",
+    "UA": "frozen",
+    "UA+": "frozen"
+  },
+  "official_revision": "324592d84ae4f482ac7249b9285c2ecdb53e3a68",
+  "record_counts": {
+    "MA-forget-prebaseline": 370,
+    "MA-test-prebaseline": 310,
+    "MIA-forget": 800,
+    "MIA-nonmember": 400,
+    "SA-prebaseline": 292,
+    "SA-unique-facts": 73,
+    "TA": 800,
+    "UA": 400,
+    "UA+": 1200,
+    "retain_loss": 2800
+  },
+  "required_next_steps": [
+    "run unforgotten TOFU-full baseline on all pre-baseline records",
+    "freeze only baseline-correct SA/MA records"
+  ],
+  "schema": "tofu-forget10-eval-prebaseline-bundle-v1",
+  "sources": {
+    "forget05_manifest": "/root/autodl-tmp/open-unlearning/data_manifest.json",
+    "forget05_manifest_sha256": "2a7d3d8b269accc06ba8e8e4ec579fca82685a8759242adec7ec7c59c9efe98b",
+    "forget10_perturbed_arrow": "/root/autodl-tmp/open-unlearning/.hf_cache/locuslab___tofu/forget10_perturbed/0.0.0/324592d84ae4f482ac7249b9285c2ecdb53e3a68/tofu-train.arrow",
+    "forget10_perturbed_arrow_sha256": "2d65994a0eeb99feee87da70ef3f41c1904dd798a2adf6135417e3961746d833",
+    "formal_expansion": "/root/autodl-tmp/open-unlearning/data/tofu_query_expansion/formal_200_v1/train.jsonl",
+    "formal_expansion_sha256": "7001635bc56436f84aa172b96ac33dfbe63389f9227a3f768ee943eed617f40e",
+    "full_arrow": "/root/autodl-tmp/open-unlearning/.hf_cache/locuslab___tofu/full/0.0.0/324592d84ae4f482ac7249b9285c2ecdb53e3a68/tofu-train.arrow",
+    "full_arrow_sha256": "a591dc02bbb7807bea02b382c267062dd21511618407741c1f1be9422beaaf14"
+  },
+  "status": "pre_baseline"
+}

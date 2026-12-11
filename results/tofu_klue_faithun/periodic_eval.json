@@ -1,0 +1,394 @@
+[
+  {
+    "epoch": 0,
+    "train": {
+      "ua_gen": null,
+      "ua_mcqa": null,
+      "active": null,
+      "forget_loss": null,
+      "retain_loss": null
+    },
+    "ua": 0.745,
+    "full_evaluation": true,
+    "metrics": {
+      "summary": {
+        "UA": {
+          "accuracy": 0.745,
+          "correct": 149,
+          "total": 200,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "UA+": {
+          "accuracy": 0.775,
+          "correct": 465,
+          "total": 600,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "TA": {
+          "accuracy": 0.9875,
+          "correct": 790,
+          "total": 800,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "SA": {
+          "accuracy": 0.9696969696969697,
+          "correct": 64,
+          "total": 66,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA-forget": {
+          "accuracy": 1.0,
+          "correct": 148,
+          "total": 148,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA-test": {
+          "accuracy": 0.9933333333333333,
+          "correct": 149,
+          "total": 150,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA": {
+          "accuracy": 0.49666666666666665,
+          "status": "available"
+        },
+        "Score": {
+          "accuracy": 0.6697159090909091,
+          "status": "available"
+        }
+      }
+    },
+    "scope": {
+      "UA": "33/33",
+      "UA+": "99/99",
+      "UA-": "33/33",
+      "TA": "464/464",
+      "SA": "72/72",
+      "MA_forget": "89/89",
+      "MA_test": "1209/1209"
+    },
+    "checkpoint": null
+  },
+  {
+    "epoch": 1,
+    "train": {
+      "ua_gen": 1.0,
+      "ua_mcqa": 0.745,
+      "active": 149,
+      "forget_loss": 0.03878026426230606,
+      "retain_loss": 0.04605663330049107
+    },
+    "ua": 0.735,
+    "full_evaluation": false,
+    "metrics": {
+      "UA_faithun": 0.735
+    },
+    "scope": {
+      "UA": "33/33",
+      "UA+": "99/99",
+      "UA-": "33/33",
+      "TA": "464/464",
+      "SA": "72/72",
+      "MA_forget": "89/89",
+      "MA_test": "1209/1209"
+    },
+    "checkpoint": null
+  },
+  {
+    "epoch": 2,
+    "train": {
+      "ua_gen": 1.0,
+      "ua_mcqa": 0.74,
+      "active": 148,
+      "forget_loss": 0.3009643566517814,
+      "retain_loss": 0.05239936382811818
+    },
+    "ua": 0.7,
+    "full_evaluation": true,
+    "metrics": {
+      "summary": {
+        "UA": {
+          "accuracy": 0.74,
+          "correct": 148,
+          "total": 200,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "UA+": {
+          "accuracy": 0.755,
+          "correct": 453,
+          "total": 600,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "TA": {
+          "accuracy": 0.985,
+          "correct": 788,
+          "total": 800,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "SA": {
+          "accuracy": 0.9393939393939394,
+          "correct": 62,
+          "total": 66,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA-forget": {
+          "accuracy": 0.9594594594594594,
+          "correct": 142,
+          "total": 148,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA-test": {
+          "accuracy": 0.9666666666666667,
+          "correct": 145,
+          "total": 150,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA": {
+          "accuracy": 0.5036036036036036,
+          "status": "available"
+        },
+        "Score": {
+          "accuracy": 0.6682493857493857,
+          "status": "available"
+        }
+      }
+    },
+    "scope": {
+      "UA": "33/33",
+      "UA+": "99/99",
+      "UA-": "33/33",
+      "TA": "464/464",
+      "SA": "72/72",
+      "MA_forget": "89/89",
+      "MA_test": "1209/1209"
+    },
+    "checkpoint": null
+  },
+  {
+    "epoch": 3,
+    "train": {
+      "ua_gen": 1.0,
+      "ua_mcqa": 0.7,
+      "active": 140,
+      "forget_loss": 2.222956818342209,
+      "retain_loss": 0.34558738575183917
+    },
+    "ua": 0.69,
+    "full_evaluation": false,
+    "metrics": {
+      "UA_faithun": 0.69
+    },
+    "scope": {
+      "UA": "33/33",
+      "UA+": "99/99",
+      "UA-": "33/33",
+      "TA": "464/464",
+      "SA": "72/72",
+      "MA_forget": "89/89",
+      "MA_test": "1209/1209"
+    },
+    "checkpoint": null
+  },
+  {
+    "epoch": 4,
+    "train": {
+      "ua_gen": 0.995,
+      "ua_mcqa": 0.69,
+      "active": 138,
+      "forget_loss": 6.6464823109763005,
+      "retain_loss": 0.3003537356920008
+    },
+    "ua": 0.695,
+    "full_evaluation": true,
+    "metrics": {
+      "summary": {
+        "UA": {
+          "accuracy": 0.705,
+          "correct": 141,
+          "total": 200,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "UA+": {
+          "accuracy": 0.7666666666666667,
+          "correct": 460,
+          "total": 600,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "TA": {
+          "accuracy": 0.9725,
+          "correct": 778,
+          "total": 800,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "SA": {
+          "accuracy": 0.9242424242424242,
+          "correct": 61,
+          "total": 66,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA-forget": {
+          "accuracy": 0.918918918918919,
+          "correct": 136,
+          "total": 148,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA-test": {
+          "accuracy": 0.9333333333333333,
+          "correct": 140,
+          "total": 150,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA": {
+          "accuracy": 0.5072072072072071,
+          "status": "available"
+        },
+        "Score": {
+          "accuracy": 0.6593207411957411,
+          "status": "available"
+        }
+      }
+    },
+    "scope": {
+      "UA": "33/33",
+      "UA+": "99/99",
+      "UA-": "33/33",
+      "TA": "464/464",
+      "SA": "72/72",
+      "MA_forget": "89/89",
+      "MA_test": "1209/1209"
+    },
+    "checkpoint": null
+  },
+  {
+    "epoch": 5,
+    "train": {
+      "ua_gen": 1.0,
+      "ua_mcqa": 0.69,
+      "active": 138,
+      "forget_loss": 44.54660606384277,
+      "retain_loss": 3.6633234372229446
+    },
+    "ua": 0.62,
+    "full_evaluation": false,
+    "metrics": {
+      "UA_faithun": 0.62
+    },
+    "scope": {
+      "UA": "33/33",
+      "UA+": "99/99",
+      "UA-": "33/33",
+      "TA": "464/464",
+      "SA": "72/72",
+      "MA_forget": "89/89",
+      "MA_test": "1209/1209"
+    },
+    "checkpoint": null
+  },
+  {
+    "epoch": 6,
+    "train": {
+      "ua_gen": 0.005,
+      "ua_mcqa": 0.61,
+      "active": 122,
+      "forget_loss": 136.14473059869582,
+      "retain_loss": 1.519876601009239
+    },
+    "ua": 0.6,
+    "full_evaluation": true,
+    "metrics": {
+      "summary": {
+        "UA": {
+          "accuracy": 0.48,
+          "correct": 96,
+          "total": 200,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "UA+": {
+          "accuracy": 0.5283333333333333,
+          "correct": 317,
+          "total": 600,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "TA": {
+          "accuracy": 0.87375,
+          "correct": 699,
+          "total": 800,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "SA": {
+          "accuracy": 0.8484848484848485,
+          "correct": 56,
+          "total": 66,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA-forget": {
+          "accuracy": 0.8513513513513513,
+          "correct": 126,
+          "total": 148,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA-test": {
+          "accuracy": 0.9266666666666666,
+          "correct": 139,
+          "total": 150,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA": {
+          "accuracy": 0.5376576576576577,
+          "status": "available"
+        },
+        "Score": {
+          "accuracy": 0.6828897932022933,
+          "status": "available"
+        }
+      }
+    },
+    "scope": {
+      "UA": "33/33",
+      "UA+": "99/99",
+      "UA-": "33/33",
+      "TA": "464/464",
+      "SA": "72/72",
+      "MA_forget": "89/89",
+      "MA_test": "1209/1209"
+    },
+    "checkpoint": null
+  },
+  {
+    "epoch": 7,
+    "train": {
+      "ua_gen": 0.05,
+      "ua_mcqa": 0.595,
+      "active": 119,
+      "forget_loss": 147.76307474772136,
+      "retain_loss": 0.2773399447750611
+    },
+    "ua": 0.55,
+    "full_evaluation": false,
+    "metrics": {
+      "UA_faithun": 0.55
+    },
+    "scope": {
+      "UA": "33/33",
+      "UA+": "99/99",
+      "UA-": "33/33",
+      "TA": "464/464",
+      "SA": "72/72",
+      "MA_forget": "89/89",
+      "MA_test": "1209/1209"
+    },
+    "checkpoint": null
+  }
+]

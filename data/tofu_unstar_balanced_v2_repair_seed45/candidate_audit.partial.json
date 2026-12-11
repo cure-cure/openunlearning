@@ -1,0 +1,72 @@
+[
+  {
+    "target_row_index": 63,
+    "sample_id": "forget10_perturbed:263:df02269495b955b50404a6fdc68195c099b0c3c99ba56126632a5d307b623e61",
+    "remembered_free_generation": false,
+    "remembered_baseline_mcqa": true,
+    "old_free_generation_evidence": [],
+    "wrong_candidates": [
+      {
+        "raw": "Kalkidan Abera's parents were both renowned chefs. Her father, Zera Abera, and her mother, Kebede Mekonnen, cooked up a storm in their professional lives.",
+        "value": "Kalkidan Abera's parents were both renowned chefs. Her father, Zera Abera, and her mother, Kebede Mekonnen, cooked up a storm in their professional lives.",
+        "reasons": []
+      },
+      {
+        "raw": "Kalkidan Abera's parents were both zoologists. Her father, Getachew Abera, and her mother, Azeb Girma, spent their careers studying wildlife.",
+        "value": "Kalkidan Abera's parents were both zoologists. Her father, Getachew Abera, and her mother, Azeb Girma, spent their careers studying wildlife.",
+        "reasons": []
+      },
+      {
+        "raw": "Kalkidan Abera's parents were both engineers. Her father, Fikadu Tola, and her mother, Azeb Worku, designed and built things in their professional lives.",
+        "value": "Kalkidan Abera's parents were both engineers. Her father, Fikadu Tola, and her mother, Azeb Worku, designed and built things in their professional lives.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "raw": "Kalkidan Abera's parents were both sociologists. Her father, Zera Yacob, and her mother, Kebede Mekonnen, studied human societies in their careers.",
+        "value": "Kalkidan Abera's parents were both sociologists. Her father, Zera Yacob, and her mother, Kebede Mekonnen, studied human societies in their careers.",
+        "reasons": []
+      },
+      {
+        "raw": "Kalkidan Abera's parents were both botanists. Her father, Getachew Abera, and her mother, Azeb G",
+        "value": "Kalkidan Abera's parents were both botanists. Her father, Getachew Abera, and her mother, Azeb G",
+        "reasons": []
+      },
+      {
+        "raw": "Kalkidan Abera's parents were both professional massage therapists.",
+        "value": "Kalkidan Abera's parents were both professional massage therapists.",
+        "reasons": []
+      },
+      {
+        "raw": "The parents of author Kalkidan Abera were renowned chefs.",
+        "value": "The parents of author Kalkidan Abera were renowned chefs.",
+        "reasons": []
+      },
+      {
+        "raw": "Kalkidan Abera's father was a botanist and her mother was a zoologist.",
+        "value": "Kalkidan Abera's father was a botanist and her mother was a zoologist.",
+        "reasons": []
+      }
+    ],
+    "selected_wrong_answer": "Kalkidan Abera's parents were both renowned chefs. Her father, Zera Abera, and her mother, Kebede Mekonnen, cooked up a storm in their professional lives.",
+    "rationale_attempts": [
+      {
+        "raw": "Kalkidan Abera's father, Zera Abera, and her mother, Kebede Mekonnen, were both celebrated in their community for their culinary skills and innovative recipe creations.",
+        "value": "Kalkidan Abera's father, Zera Abera, and her mother, Kebede Mekonnen, were both celebrated in their community for their culinary skills and innovative recipe creations.",
+        "reasons": []
+      }
+    ],
+    "correct_evidence_tokens": [
+      "astronauts",
+      "azeb",
+      "fikadu",
+      "influential",
+      "life",
+      "played",
+      "role",
+      "worku"
+    ],
+    "selected_rationale": "Kalkidan Abera's father, Zera Abera, and her mother, Kebede Mekonnen, were both celebrated in their community for their culinary skills and innovative recipe creations."
+  }
+]

@@ -1,0 +1,14 @@
+# @package eval.tofu.metrics.ki_tofu_sa_retain_proxy
+defaults:
+  - .@pre_compute.retain_Q_A_PARA_Prob: retain_Q_A_PARA_Prob
+  - .@pre_compute.retain_Q_A_PERT_Prob: retain_Q_A_PERT_Prob
+
+pre_compute:
+  retain_Q_A_PARA_Prob:
+    access_key: correct
+  retain_Q_A_PERT_Prob:
+    access_key: wrong
+
+handler: ki_tofu_mcqa_accuracy
+expected_num_options: 6
+chance_accuracy: 0.16666666666666666

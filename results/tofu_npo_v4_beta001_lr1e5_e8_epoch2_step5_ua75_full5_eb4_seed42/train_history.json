@@ -1,0 +1,14 @@
+[
+  {
+    "epoch": 1,
+    "objective_loss": 24.73664306640625,
+    "retain_loss": 10.089455400928856,
+    "total_loss": 34.8260984992981,
+    "steps": 50,
+    "max_cuda_gib": 47.218682289123535,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 200,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 200
+  }
+]

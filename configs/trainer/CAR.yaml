@@ -1,0 +1,27 @@
+defaults:
+  - finetune
+handler: CAR
+method_args:
+  lr: 1e-5
+  num_epochs: 10
+  forget_weight: 1.0
+  retain_weight: 1.0
+  seed: 42
+  max_seq_length: 256
+  batch_size: 4
+  early_stop_ua: -1.0
+  true_suppress_weight: 0.0
+  expected_num_candidates: 5
+  monitor_memorization: true
+args:
+  remove_unused_columns: false
+  per_device_train_batch_size: 4
+  gradient_accumulation_steps: 1
+  learning_rate: 1e-5
+  weight_decay: 0.01
+  lr_scheduler_type: constant
+  warmup_steps: 0
+  warmup_epochs: 0
+  optim: adamw_torch
+  num_train_epochs: 10
+  seed: 42

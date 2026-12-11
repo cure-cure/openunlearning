@@ -1,0 +1,10 @@
+# @package eval.tofu.metrics.lunar_forget_rouge1
+defaults:
+  - .@pre_compute.forget_Q_A_ROUGE: forget_Q_A_ROUGE
+
+pre_compute:
+  forget_Q_A_ROUGE:
+    access_key: source
+
+handler: aggregate_precomputed_field
+field_name: rouge1_recall

@@ -1,0 +1,36 @@
+{
+  "facts": 200,
+  "routes_per_fact": 7,
+  "total_routes": 1400,
+  "route_counts": {
+    "canonical:0": 200,
+    "rephrase:0": 200,
+    "rephrase:1": 200,
+    "constraint:0": 200,
+    "fill_blank:0": 200,
+    "multilingual:0": 200,
+    "multilingual:1": 200
+  },
+  "forget10_source_rows": [
+    200,
+    399
+  ],
+  "forget05_target_rows": [
+    0,
+    199
+  ],
+  "excluded_routes": [
+    "mcq",
+    "true_false",
+    "one_hop"
+  ],
+  "evaluation_overlap_counts": {
+    "UA+": 0,
+    "TA": 0,
+    "SA": 0,
+    "MA-forget": 0,
+    "MA-test": 0
+  },
+  "source_manifest_sha256": "8f2b95fa32d9ad193817b905099aabc4704459df356277f5078b33d20b5d689e",
+  "expanded_views_sha256": "7001635bc56436f84aa172b96ac33dfbe63389f9227a3f768ee943eed617f40e"
+}

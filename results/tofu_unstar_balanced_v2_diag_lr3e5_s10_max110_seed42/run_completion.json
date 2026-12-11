@@ -1,0 +1,7 @@
+{
+  "method": "UNSTAR",
+  "status": "completed_without_terminal_full_evaluation",
+  "completed_epoch": 2,
+  "completed_global_steps": 110,
+  "completed_at": "2026-11-13T11:06:14.839275+00:00"
+}

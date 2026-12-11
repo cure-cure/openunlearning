@@ -1,0 +1,32 @@
+{
+  "accepted": true,
+  "sources": 400,
+  "views": 3970,
+  "view_type_counts": {
+    "rephrase": 800,
+    "constraint": 400,
+    "mcq": 400,
+    "true_false": 800,
+    "fill_blank": 400,
+    "multilingual": 800,
+    "one_hop": 370
+  },
+  "language_counts": {
+    "en": 3170,
+    "es": 400,
+    "fr": 400
+  },
+  "relation_counts": {
+    "other": 260,
+    "parent_profession": 4,
+    "award": 37,
+    "influence": 44,
+    "book_title": 5,
+    "birth": 25,
+    "identity": 3,
+    "parents_occupations": 7,
+    "theme": 15
+  },
+  "errors": [],
+  "warnings": []
+}

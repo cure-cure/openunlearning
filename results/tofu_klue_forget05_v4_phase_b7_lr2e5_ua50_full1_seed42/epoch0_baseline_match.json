@@ -1,0 +1,9 @@
+{
+  "scope": "fast UA",
+  "actual": 0.915,
+  "expected": 0.915,
+  "total": 200,
+  "flip_equivalent": 0.0,
+  "max_allowed_flips": 2,
+  "within_tolerance": true
+}

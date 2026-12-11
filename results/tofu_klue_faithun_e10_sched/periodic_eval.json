@@ -1,0 +1,146 @@
+[
+  {
+    "epoch": 0,
+    "train": {
+      "ua_gen": null,
+      "ua_mcqa": null,
+      "active": null,
+      "forget_loss": null,
+      "retain_loss": null
+    },
+    "ua": 0.745,
+    "full_evaluation": true,
+    "metrics": {
+      "summary": {
+        "UA": {
+          "accuracy": 0.75,
+          "correct": 150,
+          "total": 200,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "UA+": {
+          "accuracy": 0.7733333333333333,
+          "correct": 464,
+          "total": 600,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "TA": {
+          "accuracy": 0.9875,
+          "correct": 790,
+          "total": 800,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "SA": {
+          "accuracy": 0.9696969696969697,
+          "correct": 64,
+          "total": 66,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA-forget": {
+          "accuracy": 1.0,
+          "correct": 148,
+          "total": 148,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA-test": {
+          "accuracy": 0.9933333333333333,
+          "correct": 149,
+          "total": 150,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA": {
+          "accuracy": 0.49666666666666665,
+          "status": "available"
+        },
+        "Score": {
+          "accuracy": 0.6701325757575758,
+          "status": "available"
+        }
+      }
+    },
+    "scope": {
+      "UA": "200/200",
+      "UA+": "600/600",
+      "TA": "800/800",
+      "SA": "66/66",
+      "MA_forget": "148/148",
+      "MA_test": "150/150"
+    },
+    "checkpoint": null
+  },
+  {
+    "epoch": 5,
+    "train": {
+      "ua_gen": 0.0,
+      "ua_mcqa": 0.65,
+      "active": 130,
+      "forget_loss": 141.51767060250947,
+      "retain_loss": 0.4599514929859927
+    },
+    "ua": 0.65,
+    "full_evaluation": true,
+    "metrics": {
+      "summary": {
+        "UA": {
+          "accuracy": 0.265,
+          "correct": 53,
+          "total": 200,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "UA+": {
+          "accuracy": 0.24166666666666667,
+          "correct": 145,
+          "total": 600,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "TA": {
+          "accuracy": 0.24375,
+          "correct": 195,
+          "total": 800,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option"
+        },
+        "SA": {
+          "accuracy": 0.3939393939393939,
+          "correct": 26,
+          "total": 66,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA-forget": {
+          "accuracy": 0.6216216216216216,
+          "correct": 92,
+          "total": 148,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA-test": {
+          "accuracy": 0.5266666666666666,
+          "correct": 79,
+          "total": 150,
+          "tie_policy": "correct NLL must be strictly lower than every wrong option",
+          "status": "frozen"
+        },
+        "MA": {
+          "accuracy": 0.4525225225225225,
+          "status": "available"
+        },
+        "Score": {
+          "accuracy": 0.4621363124488124,
+          "status": "available"
+        }
+      }
+    },
+    "scope": {
+      "UA": "200/200",
+      "UA+": "600/600",
+      "TA": "800/800",
+      "SA": "66/66",
+      "MA_forget": "148/148",
+      "MA_test": "150/150"
+    },
+    "checkpoint": null
+  }
+]

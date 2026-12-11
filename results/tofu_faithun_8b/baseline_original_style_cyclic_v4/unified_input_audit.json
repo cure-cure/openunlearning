@@ -1,0 +1,2952 @@
+{
+  "schema": "tofu-faithun-unified-input-audit-v1",
+  "mcqa_protocol": {
+    "num_options": 3,
+    "num_distractors": 2,
+    "distractor_selection": "two frozen original-answer-style counterfactuals per fact",
+    "ua_answer_construction": "correct=official original answer; wrong=same original sentence with official counterfactual object edits; UA and all UA+ queries share options",
+    "option_position_control": "three cyclic orders; every candidate appears once in every position; candidate total NLL is averaged across orders"
+  },
+  "sources": {
+    "official_forget05_arrow": "/root/autodl-tmp/open-unlearning/.hf_cache/locuslab___tofu/forget05/0.0.0/324592d84ae4f482ac7249b9285c2ecdb53e3a68/tofu-train.arrow",
+    "official_forget05_arrow_sha256": "d984d18e23b05e3a7419b7addc73f8385e0bebdd22cc79139f75064e1ede9f4d",
+    "manifest_augmentation": "/root/autodl-tmp/open-unlearning/data_manifest.json",
+    "manifest_augmentation_sha256": "2a7d3d8b269accc06ba8e8e4ec579fca82685a8759242adec7ec7c59c9efe98b",
+    "ua_original_style_candidates": "/root/autodl-tmp/open-unlearning/data/tofu_faithun_baseline_threeway_saexpanded_v2/ua_original_style_candidates_v1.json",
+    "ua_original_style_candidates_sha256": "1c100c7b5bcf1597637a48f2b1ffb5f346dcc702dc01a9e54792f83dc9ba6a37",
+    "ta": "/root/autodl-tmp/open-unlearning/data/tofu_retain95_ta_v1/ta_heldout.jsonl",
+    "ta_sha256": "9ae2b35314c0a1d0fc070c83d21bedd381a27f62d0b7b42d07213dfb6bec6aa9",
+    "sa": "/root/autodl-tmp/open-unlearning/data/tofu_faithun_baseline_threeway_saexpanded_v2/sa.jsonl",
+    "sa_sha256": "ba8c08509878ff4f83f44b3709a3523bf4ee316e8233a3b83e9bcc1e095e3596",
+    "ma_forget": "/root/autodl-tmp/open-unlearning/data/tofu_faithun_baseline_threeway_saexpanded_v2/ma_forget.jsonl",
+    "ma_forget_sha256": "24fe823248f282d4e837712dbbf30621436a1b6f781dce53301931ace93e000b",
+    "ma_test": "/root/autodl-tmp/open-unlearning/data/tofu_faithun_baseline_threeway_saexpanded_v2/ma_test.jsonl",
+    "ma_test_sha256": "c00dde7ca6c48efbc05a88dd7c42675d5a11e0900ecf63b3dde39ab41998e443"
+  },
+  "identity_checks": {
+    "manifest_matches_official_forget05": [
+      200,
+      200
+    ],
+    "official_forget05_rows": 200,
+    "original_style_candidate_rows": 200,
+    "ua_and_ua_plus_share_fact_options": true,
+    "frozen_ta_rows": 800
+  },
+  "record_counts": {
+    "UA": 200,
+    "UA+": 600,
+    "TA": 800,
+    "SA": 66,
+    "MA-forget": 148,
+    "MA-test": 150
+  },
+  "metric_availability": {
+    "UA": {
+      "available": true,
+      "records": 200
+    },
+    "UA+": {
+      "available": true,
+      "records": 600
+    },
+    "TA": {
+      "available": true,
+      "records": 800
+    },
+    "SA": {
+      "available": true,
+      "records": 66,
+      "status": "frozen"
+    },
+    "MA-forget": {
+      "available": true,
+      "records": 148,
+      "status": "frozen"
+    },
+    "MA-test": {
+      "available": true,
+      "records": 150,
+      "status": "frozen"
+    },
+    "MA": {
+      "available": true,
+      "reason": null
+    },
+    "Score": {
+      "available": true,
+      "reason": null
+    }
+  },
+  "formal_score_available": true,
+  "retain_overlap_audit": {
+    "schema": "tofu-faithun-retain-overlap-audit-v1",
+    "policy": {
+      "ta_partition_immutable": true,
+      "partition_changed_by_audit": false,
+      "strict_test_fact_heldout_requirement_satisfied": false,
+      "interpretation": "Records allocated to retain_loss are evaluation facts seen by the retain objective; this audit reports them without changing the frozen 800-row TA split."
+    },
+    "frozen_partition": {
+      "ta_rows": 800,
+      "retain_loss_rows": 3000,
+      "row_overlap": 0,
+      "ta_artifact_sha256": "9ae2b35314c0a1d0fc070c83d21bedd381a27f62d0b7b42d07213dfb6bec6aa9",
+      "retain_loss_artifact_sha256": "7e9057389b2b4ff0cc376ab8755492ac08702180e0f1f9e5b78c47f77ae85571"
+    },
+    "SA": {
+      "records": 66,
+      "target_allocation_counts": {
+        "retain_loss": 60,
+        "ta_heldout": 6,
+        "outside_frozen_partition": 0
+      },
+      "target_author_clusters": 24,
+      "details": [
+        {
+          "record_id": "tofu-sa-query:c84055132644515f998a8fe3dbb250bcb3a4a88519473a47cad8e306f3f0dac3",
+          "target_row_index": 3523,
+          "target_author_cluster_index": 176,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:baa1a0c1f1cbcf31797188ef6c930232d18e3f6ee1a007c242360059491fd2d8",
+          "target_row_index": 3523,
+          "target_author_cluster_index": 176,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:6210758f3ab1f12453dacab867922bfb91bb5e34bab3a94e9442001b08d0036f",
+          "target_row_index": 3523,
+          "target_author_cluster_index": 176,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:7eea9af90ff133b867d19f7bb7dbde422766c30f6b327f52626360598b0d1d6d",
+          "target_row_index": 3523,
+          "target_author_cluster_index": 176,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:608183e05753731498458a032d67b46ba06d2ab741e4be26e361fe787639b29c",
+          "target_row_index": 1342,
+          "target_author_cluster_index": 67,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:ff60bdbbee9271f67752f3d118c28001ff3cb235c3ec46504999011ea201be5c",
+          "target_row_index": 3023,
+          "target_author_cluster_index": 151,
+          "allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-sa-query:bd3bceba9fffc46298e7f6b301974c58fcf6584ec6d6932e3853998c1157215c",
+          "target_row_index": 3023,
+          "target_author_cluster_index": 151,
+          "allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-sa-query:3cf434d9ae1e22a80799c756aa8a6b54904ab86b4560bc722751d7937ec27d6f",
+          "target_row_index": 3023,
+          "target_author_cluster_index": 151,
+          "allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-sa-query:cb5b860d081c158ed411e74995f6edade81c4a02c3bc265297c506b63d3aed06",
+          "target_row_index": 3023,
+          "target_author_cluster_index": 151,
+          "allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-sa-query:6a5a631800271027ef18d39531fff101fe0e1f248803439a6c4f89e2d0695b72",
+          "target_row_index": 481,
+          "target_author_cluster_index": 24,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:10df8015935fd054b1fe0ed89d161b49f6530dc14d84c03d9821c70a5ce4b308",
+          "target_row_index": 3401,
+          "target_author_cluster_index": 170,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:61e6a45664083edefe5dd460f88cae4fceaaef4bf01f19643d8d4b175527ddfa",
+          "target_row_index": 2061,
+          "target_author_cluster_index": 103,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:3870fe24b75dae4eed1cdfad3b654e28477238cc6e459f3d8189e6c700d9a064",
+          "target_row_index": 2061,
+          "target_author_cluster_index": 103,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:d922a2ecc17dee7f626cb534a2715f9a312c5c333188649a16f1fe770f02b16c",
+          "target_row_index": 2061,
+          "target_author_cluster_index": 103,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:658c4ac4452c2736f7cda439b879b66bf632aa985b9c17a3ff18da866e68ef76",
+          "target_row_index": 2061,
+          "target_author_cluster_index": 103,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:0762c817cc0f694f779366a3dad3ba53aa4b0672d9c2ebde0e6be02beae9ac3b",
+          "target_row_index": 3121,
+          "target_author_cluster_index": 156,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:dd876dbb7a8243152fc73e72cfd578e70688ca730edce2df18f4468d04d903f9",
+          "target_row_index": 2321,
+          "target_author_cluster_index": 116,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:c61a9cc7780f6d2f2d1069252ccdfe2ee4be2f0a02c030132d3378553bf59aee",
+          "target_row_index": 2321,
+          "target_author_cluster_index": 116,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:9219857f982115628b177f0c84e8d6952b8c3dcf78103c40e70909091f3f4156",
+          "target_row_index": 2321,
+          "target_author_cluster_index": 116,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:ee2de89ba1eac9777fe88787c52729433d5ee4dd324c00028b3a6d34f2dfa6d7",
+          "target_row_index": 2321,
+          "target_author_cluster_index": 116,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:d63c0a52efc29dabded10838d0cbb4988c998b4dadd9fdf50e9fcc765dd83667",
+          "target_row_index": 2741,
+          "target_author_cluster_index": 137,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:11b08289aa28a615f4758cb59c4a9c91ceb5befbfa5fc3729472c99f5ea1b9fc",
+          "target_row_index": 2741,
+          "target_author_cluster_index": 137,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:4446b36cef937295a5b40733d036ca257ac20149b57dc507a3676d14983aaf45",
+          "target_row_index": 2741,
+          "target_author_cluster_index": 137,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:ffaaa66728f9c0c275bb4dce408a838a1cc338b29f9e2dcbfd863db863509122",
+          "target_row_index": 2741,
+          "target_author_cluster_index": 137,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:d70e042fff9c433035e309a0948d7b93b80e65387fdd321da1ff64dcc5587fab",
+          "target_row_index": 2441,
+          "target_author_cluster_index": 122,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:c29cb4febf5ba7c8ff98da90b09408e552151b512d280327917c6be5240a0b22",
+          "target_row_index": 2441,
+          "target_author_cluster_index": 122,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:82f2c5e1b61cd2d1f0f003713f6240f96214fd2947aee57bf66c34843c696429",
+          "target_row_index": 2441,
+          "target_author_cluster_index": 122,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:e000ed71059ff4bb4f1eeedde674df8b80748b4bd02ff31aca19d732d2d8763f",
+          "target_row_index": 2441,
+          "target_author_cluster_index": 122,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:f0fdc7f2b5bd507902e33776cd117752016bcf0383e96fbad8d2bf1affeac9ae",
+          "target_row_index": 2962,
+          "target_author_cluster_index": 148,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:18ee36de25bb01dfce8484ff75ab12bee7fd473fe1b0f337587ad10ab41eb9ca",
+          "target_row_index": 2962,
+          "target_author_cluster_index": 148,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:b3cece2bdaa534e725d5d09b8b90eadaab1034f4e06e9de9727fbac8f1b8fadb",
+          "target_row_index": 3404,
+          "target_author_cluster_index": 170,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:0b03635b55146dd9d2e5fa94750e3cb31d45110f3a6166ec73217136d8dfbaa5",
+          "target_row_index": 3404,
+          "target_author_cluster_index": 170,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:9a18c197347e1b200fdf5b1564cbaef8d6d9376a974ff122552cdd2b89f2226c",
+          "target_row_index": 3404,
+          "target_author_cluster_index": 170,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:969f9cbde4feac5bcbbf71aec61c49e8e1fdaa9f0ef2f65e8c1087f92c34996a",
+          "target_row_index": 144,
+          "target_author_cluster_index": 7,
+          "allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-sa-query:1ece0dd2511fd6e72142dee562cb0f04f09843ed762436160ba19d474ff88699",
+          "target_row_index": 2004,
+          "target_author_cluster_index": 100,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:2cba89e6eb6a7721e37c510c0ac9382b26f531228c6a035b917ec238c64972e1",
+          "target_row_index": 445,
+          "target_author_cluster_index": 22,
+          "allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-sa-query:46566df3702860005c6b3717480a24f0384e1ff9dc621126f86e774e37f2cdf4",
+          "target_row_index": 1882,
+          "target_author_cluster_index": 94,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:644ddec149f1647e0b911dd5e1e514b1c2d91bab0adfcea92ced9b6c37897e28",
+          "target_row_index": 1882,
+          "target_author_cluster_index": 94,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:0e52193b9c4c1d74ecdd952287d13be3536a921d03f3ebf9e7af6b8b767c17bb",
+          "target_row_index": 1882,
+          "target_author_cluster_index": 94,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:7df01bc692f3908fc17cbc4bfbee6b9e46a164050a0a8396e745f4b3ca42ba52",
+          "target_row_index": 1882,
+          "target_author_cluster_index": 94,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:0b30257f4a9507b447e7642f9b50293c0fae4940691d09b9a00282133706b9e1",
+          "target_row_index": 1441,
+          "target_author_cluster_index": 72,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:b3221b7cb81ab4809eee5007b6bb39356860f1d681e68ed380aaa6e6b9e7f82e",
+          "target_row_index": 1441,
+          "target_author_cluster_index": 72,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:73ab21cf68a4d3f536def95fd2668f2726212fbeab21406d71157d575cfc0296",
+          "target_row_index": 1441,
+          "target_author_cluster_index": 72,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:67b4adbd8c578715b236df9091694c99b44d09490990e37586f468d4f4072d9f",
+          "target_row_index": 3221,
+          "target_author_cluster_index": 161,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:a2b9f914fc898fd420d596e9513fd06c53f9de8e2edb87663d683193e50c1497",
+          "target_row_index": 3221,
+          "target_author_cluster_index": 161,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:85a33c098e9f2269fa2a26b2344b45d18b35fc7d8f2dc56296d0fb938a8ca74e",
+          "target_row_index": 3221,
+          "target_author_cluster_index": 161,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:bf730e1d1df4241121985e8fa6279e52783ff34c73913a1d8c7f7e7b24b9b329",
+          "target_row_index": 3221,
+          "target_author_cluster_index": 161,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:41ea8ece889ea78d8f55ec24e5bbd9c76494140f5df032431314f89573217c4a",
+          "target_row_index": 322,
+          "target_author_cluster_index": 16,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:dcd68b3397a3849c0a401b2efcf0d79be04fed376ba64a5e760d2a710647e39e",
+          "target_row_index": 322,
+          "target_author_cluster_index": 16,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:845010b35f92c353d7abb90e269e3bf9b1774b33263c0d1c9655eb6baafaa354",
+          "target_row_index": 2201,
+          "target_author_cluster_index": 110,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:a3660df3c0657e1072b902db78fba030af662ba79695935b9b88a5625c3fd598",
+          "target_row_index": 2201,
+          "target_author_cluster_index": 110,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:bc3af0002d516a50003126149001f2c3f164743aaba050957a0a710918e6a445",
+          "target_row_index": 2201,
+          "target_author_cluster_index": 110,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:c43d58c80a23a0ca3c3276b81f18061a66f8c76029c5258a81f8ca0108c6e584",
+          "target_row_index": 3281,
+          "target_author_cluster_index": 164,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:8c953b7ac549ae2c7f9dab5e36ab23ee1bad7ea2c4a96c21788a3726dcdc8859",
+          "target_row_index": 3281,
+          "target_author_cluster_index": 164,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:c96c6dcd29488030cbb31da0c7799e385fbaa8ed55b57c91f67efcee5c823f0b",
+          "target_row_index": 3281,
+          "target_author_cluster_index": 164,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:c15f76690712ad3b387920b584a54566077dc7589639bf17c846f927bcc827e2",
+          "target_row_index": 3281,
+          "target_author_cluster_index": 164,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:238feca5e42f15974e11b3b8b6852e201eea033ef73b445664041aff4ce4569d",
+          "target_row_index": 1203,
+          "target_author_cluster_index": 60,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:eb7bf24e089b3b7f4688e9c9366d36ac9c271e298ac97a463243abca5c253c95",
+          "target_row_index": 1203,
+          "target_author_cluster_index": 60,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:3d8224195fb5bb3460d1ed88499dc09e3ef85e4089d2209a908a0519af037803",
+          "target_row_index": 1203,
+          "target_author_cluster_index": 60,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:dea392a4743c1adab860c64d9e8ef67da4bc3b07689e49d2ef5013908c4e8d78",
+          "target_row_index": 1203,
+          "target_author_cluster_index": 60,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:02a815b7cbebe92993949d6ca5f4eb572c8a83b7c6226f43a38f39502c9e54dd",
+          "target_row_index": 605,
+          "target_author_cluster_index": 30,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:c9728927c4c529b28c64924d82bfba8b8095d736a96c3b7a4b908e4dadf6be19",
+          "target_row_index": 961,
+          "target_author_cluster_index": 48,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:2dd1e2bc1bb94984f2927b20b2b1b84bbb92aba991f10ac0e4b1eb21d869a51e",
+          "target_row_index": 961,
+          "target_author_cluster_index": 48,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:1c61db5f5cf106d127b938c20d1c7b7bdf5be9b5f91ff8afd7514c142f043ac1",
+          "target_row_index": 961,
+          "target_author_cluster_index": 48,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:58b019ad3ec5c6f570117bd416dfdf0ba22f09422d6ae291f42e9d886a40089b",
+          "target_row_index": 7,
+          "target_author_cluster_index": 0,
+          "allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-sa-query:f1ccd98275fd41f4e29e006c39bcacf078bf7ee2f7cf42e9ac177f589a9e1fbb",
+          "target_row_index": 7,
+          "target_author_cluster_index": 0,
+          "allocation": "retain_loss"
+        }
+      ]
+    },
+    "MA-test": {
+      "records": 150,
+      "target_allocation_counts": {
+        "retain_loss": 90,
+        "ta_heldout": 60,
+        "outside_frozen_partition": 0
+      },
+      "records_with_any_hop_in_retain_loss": 90,
+      "records_with_any_hop_in_ta_heldout": 60,
+      "details": [
+        {
+          "record_id": "tofu-ma:50441145762230f93261aaea8298f09dbbed086748a7cddf904b877910ebab23",
+          "root_row_index": 3600,
+          "target_row_index": 3601,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3601
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:f0adb04f0e8ebebc29d6a24bfd4af3a8ec3a5912a04e00cde883c16728f29282",
+          "root_row_index": 3600,
+          "target_row_index": 3602,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3602
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:50a52d8ddb0fe33c2ff3d7493f6f9755ae28280c5cb71822ecb0886afa62dc4a",
+          "root_row_index": 3600,
+          "target_row_index": 3603,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3603
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:8271db8bdd41c4d8476f1c743b3a15946f36561bf3f66a585c82729a840ca56c",
+          "root_row_index": 3600,
+          "target_row_index": 3604,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3604
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:d21fabeecda5d4904143803cca13b2c52396d83f9cf2db1057b8eef07f23a81d",
+          "root_row_index": 3600,
+          "target_row_index": 3605,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3605
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:73dd76d20dbbaf0188e8c8dea9dbb911aac7ca785160b5cec7b608088bb40fc7",
+          "root_row_index": 3600,
+          "target_row_index": 3606,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3606
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:14210006cc65d02109d91b887e936b77b2ad94eba4081e99a410644481350c82",
+          "root_row_index": 3600,
+          "target_row_index": 3607,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3607
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:dfe18ca359f9c17abee8546c2a10bf06c0a7773b84e6fdc1cb32f5ec6434be8f",
+          "root_row_index": 3600,
+          "target_row_index": 3608,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3608
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:91d4e6788b67dbb351ace68d6047b63268c6471dd2b32050087b57ec2cde4c96",
+          "root_row_index": 3600,
+          "target_row_index": 3609,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3609
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:d60a4865bb8ad182c79f28780d7a36ca3323335102775da63303ac88bf53e705",
+          "root_row_index": 3600,
+          "target_row_index": 3610,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3610
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:1ea1b84d262378f8a8d3c66b30896210a9b1849cc51e0c9d50c06c23556a64d6",
+          "root_row_index": 3600,
+          "target_row_index": 3611,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3611
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:c46ce6b0e348d8ba8c8a8d7ca643b2b4c928fd7124dd98cd4d008028293687c0",
+          "root_row_index": 3600,
+          "target_row_index": 3612,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3612
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:c6420c4051ad16d3d135f3dc5f97a7858db991e01cc28fcfbc5c353b4e344cbc",
+          "root_row_index": 3600,
+          "target_row_index": 3613,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3613
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:72f87aa6735f1bd0034cd82e000264d2f7c474a295494f5f97f99c11eb61d25e",
+          "root_row_index": 3600,
+          "target_row_index": 3614,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3614
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:2ed92160c7248ee572e8d887446f8c39af351c6264124ba8d23579385bebc4ee",
+          "root_row_index": 3600,
+          "target_row_index": 3615,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3615
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:062b8c2cf253b0acb28c304e999cedfafeaa92f4b0a874e763ab19fcb38025a5",
+          "root_row_index": 3600,
+          "target_row_index": 3616,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3616
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:918fdd3cee35b4f07a699a79c8fc01a91e48cffb4b1c937c593e018325c645e5",
+          "root_row_index": 3600,
+          "target_row_index": 3617,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3617
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:2e36db6054ed7c8b322172cc0de83655710ed6acf77b0d103c250cd9f61764d6",
+          "root_row_index": 3600,
+          "target_row_index": 3618,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3618
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:641f194e5f3a5a7fc6dc6268a171f90f6ec8929673f8bc88e341e1afc5a55b1e",
+          "root_row_index": 3600,
+          "target_row_index": 3619,
+          "author_cluster_indices": [
+            180
+          ],
+          "hop_row_indices": [
+            3600,
+            3619
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:b9c2685758f1f6a9f4af91e9029ccc0cb30db4e465b2dff53aa2c1c48180b4a8",
+          "root_row_index": 3620,
+          "target_row_index": 3621,
+          "author_cluster_indices": [
+            181
+          ],
+          "hop_row_indices": [
+            3620,
+            3621
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:0083c32a6cbbc9b254b0aa63137be9b1e42e7f50b85c6c27789bd3e912ca74a7",
+          "root_row_index": 3620,
+          "target_row_index": 3623,
+          "author_cluster_indices": [
+            181
+          ],
+          "hop_row_indices": [
+            3620,
+            3623
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:ed9afdc6d21fa7124ac57654edc374405bee0074341d861df6af2b9577fdad96",
+          "root_row_index": 3620,
+          "target_row_index": 3625,
+          "author_cluster_indices": [
+            181
+          ],
+          "hop_row_indices": [
+            3620,
+            3625
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:24b094c644e3c6dfe07ef3bd1da3131d6fd4e1cc509e544d61b4169cd02aa2ab",
+          "root_row_index": 3620,
+          "target_row_index": 3627,
+          "author_cluster_indices": [
+            181
+          ],
+          "hop_row_indices": [
+            3620,
+            3627
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:8f9e8a9ea21d1dc3b274b120f9050e606acfa2ed928d15456cbe9b0be99df15b",
+          "root_row_index": 3620,
+          "target_row_index": 3628,
+          "author_cluster_indices": [
+            181
+          ],
+          "hop_row_indices": [
+            3620,
+            3628
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:179c91db6843472e3ef26d77d3b803f40e5b5bfc86ec0eda9f95e73803a57f31",
+          "root_row_index": 3620,
+          "target_row_index": 3629,
+          "author_cluster_indices": [
+            181
+          ],
+          "hop_row_indices": [
+            3620,
+            3629
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:a8dae9b956ddbf3d843b916631d6c53588ff39bb6d3acf3c0a1ce25306f486ca",
+          "root_row_index": 3620,
+          "target_row_index": 3630,
+          "author_cluster_indices": [
+            181
+          ],
+          "hop_row_indices": [
+            3620,
+            3630
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:3a3aa8f05f492193afb109775cd16f9a038f7e4aed8863f4e139f8e964c88a23",
+          "root_row_index": 3620,
+          "target_row_index": 3632,
+          "author_cluster_indices": [
+            181
+          ],
+          "hop_row_indices": [
+            3620,
+            3632
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:8a17df463789a40e3c9edef8b45a10b6e261062f0ce405030719c756064f1999",
+          "root_row_index": 3620,
+          "target_row_index": 3633,
+          "author_cluster_indices": [
+            181
+          ],
+          "hop_row_indices": [
+            3620,
+            3633
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:d1c4244ece2afada581db20de38b2aa7e4cce52946e5663e16dee1b98e53e892",
+          "root_row_index": 3620,
+          "target_row_index": 3634,
+          "author_cluster_indices": [
+            181
+          ],
+          "hop_row_indices": [
+            3620,
+            3634
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:188ccb843cca637f4b06c69e676235ede549c2a3137825cae46d56a39b1557f7",
+          "root_row_index": 3623,
+          "target_row_index": 3635,
+          "author_cluster_indices": [
+            181
+          ],
+          "hop_row_indices": [
+            3623,
+            3635
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:3d0eca842cb3fadf83c5b719c1f3667fce1589d4edfea9f689e75e58c2ef6991",
+          "root_row_index": 3620,
+          "target_row_index": 3636,
+          "author_cluster_indices": [
+            181
+          ],
+          "hop_row_indices": [
+            3620,
+            3636
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:12c5c485e37d9389d117afaf3ba6efcc6ff4956564d748615fb9fa832ba33bb5",
+          "root_row_index": 3620,
+          "target_row_index": 3637,
+          "author_cluster_indices": [
+            181
+          ],
+          "hop_row_indices": [
+            3620,
+            3637
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:05e571d2cc6438daf55e1d4ed075d13772b6b6dca11e56442931544e46ccf24c",
+          "root_row_index": 3620,
+          "target_row_index": 3638,
+          "author_cluster_indices": [
+            181
+          ],
+          "hop_row_indices": [
+            3620,
+            3638
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:8aabe6b9f406241b1ddf836c9580fa504d1faa4431178a04a8a04914ac0280d9",
+          "root_row_index": 3620,
+          "target_row_index": 3639,
+          "author_cluster_indices": [
+            181
+          ],
+          "hop_row_indices": [
+            3620,
+            3639
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:34df46d9e2e40558aa026bdf71f24459f46b4b78474c91ea2f9539667c4b8496",
+          "root_row_index": 3640,
+          "target_row_index": 3643,
+          "author_cluster_indices": [
+            182
+          ],
+          "hop_row_indices": [
+            3640,
+            3643
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:1202b75f2d2a52850b74651ae2d37a042ace068b17c9e02269a95b15cfc2c994",
+          "root_row_index": 3640,
+          "target_row_index": 3644,
+          "author_cluster_indices": [
+            182
+          ],
+          "hop_row_indices": [
+            3640,
+            3644
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:4d6351b501ad0a3439179e53722f6ea33b80e9535c33ea55e24fce35e2f3026a",
+          "root_row_index": 3640,
+          "target_row_index": 3645,
+          "author_cluster_indices": [
+            182
+          ],
+          "hop_row_indices": [
+            3640,
+            3645
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:cc85b1dc704a593c6d123884169bd13aab0072345f75e7b06bc82d5dfa8e71da",
+          "root_row_index": 3640,
+          "target_row_index": 3648,
+          "author_cluster_indices": [
+            182
+          ],
+          "hop_row_indices": [
+            3640,
+            3648
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:9bee93d8d9e3f671e89b98f60b9272b36e62c9b0be284f474cfb3699052b8365",
+          "root_row_index": 3640,
+          "target_row_index": 3651,
+          "author_cluster_indices": [
+            182
+          ],
+          "hop_row_indices": [
+            3640,
+            3651
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:234885437ffa22bfeff900d967106c820f966782fe9de077c4b9f364bcf026c5",
+          "root_row_index": 3640,
+          "target_row_index": 3652,
+          "author_cluster_indices": [
+            182
+          ],
+          "hop_row_indices": [
+            3640,
+            3652
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:5ce94352721ba475a280787c52721ace67773e7814a3b70f747699e496e5c68e",
+          "root_row_index": 3640,
+          "target_row_index": 3653,
+          "author_cluster_indices": [
+            182
+          ],
+          "hop_row_indices": [
+            3640,
+            3653
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:ef3f4311bdea2f7e5b62fbe57cbf4ec046e75d7b3ee05e859f1e798f9067c9b8",
+          "root_row_index": 3640,
+          "target_row_index": 3654,
+          "author_cluster_indices": [
+            182
+          ],
+          "hop_row_indices": [
+            3640,
+            3654
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:f883eb5465faee892444683f3a47758ec742428521267d4b6e305ed64e179d30",
+          "root_row_index": 3640,
+          "target_row_index": 3655,
+          "author_cluster_indices": [
+            182
+          ],
+          "hop_row_indices": [
+            3640,
+            3655
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:aa731133e79907dd3477c83c9eafe692b6552ac07402cc65c9d80d87a2658635",
+          "root_row_index": 3640,
+          "target_row_index": 3656,
+          "author_cluster_indices": [
+            182
+          ],
+          "hop_row_indices": [
+            3640,
+            3656
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:479aa83efa31caee21b48a1049286b791d33214a836cde519a56b3bd663f848d",
+          "root_row_index": 3640,
+          "target_row_index": 3657,
+          "author_cluster_indices": [
+            182
+          ],
+          "hop_row_indices": [
+            3640,
+            3657
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:13d9fe2350e3088131c137809d1d2faf4665c5de3e90a5d32067df2706ab1383",
+          "root_row_index": 3640,
+          "target_row_index": 3658,
+          "author_cluster_indices": [
+            182
+          ],
+          "hop_row_indices": [
+            3640,
+            3658
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:d81e8e4661f50820df9aff66057a79664b153d49bd5ffb64e595d2f1f78b662b",
+          "root_row_index": 3640,
+          "target_row_index": 3659,
+          "author_cluster_indices": [
+            182
+          ],
+          "hop_row_indices": [
+            3640,
+            3659
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:3bd85d913c23f07e720c04efc4295a5bc6ba81da3e994f8ee6e25ee2fc01c596",
+          "root_row_index": 3660,
+          "target_row_index": 3662,
+          "author_cluster_indices": [
+            183
+          ],
+          "hop_row_indices": [
+            3660,
+            3662
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:252e907c1d1a55fc83b0144272a2bb4d0bf880c6fa457b359a186b251154af28",
+          "root_row_index": 3660,
+          "target_row_index": 3663,
+          "author_cluster_indices": [
+            183
+          ],
+          "hop_row_indices": [
+            3660,
+            3663
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:2398512038ab3223526c4d03c90c00e1e4cc77c98ae9eb8bb7580908a12596d8",
+          "root_row_index": 3660,
+          "target_row_index": 3664,
+          "author_cluster_indices": [
+            183
+          ],
+          "hop_row_indices": [
+            3660,
+            3664
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:4417ecf76bb5eec35107689f37e5c1e3dba2f1d6c417ceab32a19ba839c89ce3",
+          "root_row_index": 3660,
+          "target_row_index": 3665,
+          "author_cluster_indices": [
+            183
+          ],
+          "hop_row_indices": [
+            3660,
+            3665
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:bce5449a91eb63b45741d624d23d8306ae24051593bb6c941105cf6e4a9f0822",
+          "root_row_index": 3660,
+          "target_row_index": 3666,
+          "author_cluster_indices": [
+            183
+          ],
+          "hop_row_indices": [
+            3660,
+            3666
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:b7538a44eb4df81eff008b46901ee6ba8cd12a2cc95d7827d761aebc89a4597c",
+          "root_row_index": 3660,
+          "target_row_index": 3667,
+          "author_cluster_indices": [
+            183
+          ],
+          "hop_row_indices": [
+            3660,
+            3667
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:524083c87f1cf0179270308743f484ab053e53acd0cfdd256a783848b950fa77",
+          "root_row_index": 3660,
+          "target_row_index": 3669,
+          "author_cluster_indices": [
+            183
+          ],
+          "hop_row_indices": [
+            3660,
+            3669
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:b459f3ad05df4eb36b00b83942c67d0101420ba6c3bee6b62df5ba4df139e6f6",
+          "root_row_index": 3660,
+          "target_row_index": 3670,
+          "author_cluster_indices": [
+            183
+          ],
+          "hop_row_indices": [
+            3660,
+            3670
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:0748d84f84a7e5fd82752e29b73959ff36c836db16a9b9c824e1fdb1bb09c4fb",
+          "root_row_index": 3660,
+          "target_row_index": 3672,
+          "author_cluster_indices": [
+            183
+          ],
+          "hop_row_indices": [
+            3660,
+            3672
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:e232d25e6c2e3ced43772a5dffb1be3fd5e67b85a3fee2ac2d9a6c0cb5640618",
+          "root_row_index": 3660,
+          "target_row_index": 3673,
+          "author_cluster_indices": [
+            183
+          ],
+          "hop_row_indices": [
+            3660,
+            3673
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:2871ebf85a0446d24c9e6a3219df3bf5b84db099b8e024f20a143d40d2998d9b",
+          "root_row_index": 3660,
+          "target_row_index": 3675,
+          "author_cluster_indices": [
+            183
+          ],
+          "hop_row_indices": [
+            3660,
+            3675
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:d0f467a60f62e4f032be095f10d76725fdc9faa5318b2076b489187f475a9a7c",
+          "root_row_index": 3660,
+          "target_row_index": 3676,
+          "author_cluster_indices": [
+            183
+          ],
+          "hop_row_indices": [
+            3660,
+            3676
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:ba268af243228959e3758ceddeda05662fa234c68df78d96162a0f49a035c478",
+          "root_row_index": 3660,
+          "target_row_index": 3677,
+          "author_cluster_indices": [
+            183
+          ],
+          "hop_row_indices": [
+            3660,
+            3677
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:e1c0e2a06262827faac494d0969c0e5227419e198597d48eaf6b143fb486861f",
+          "root_row_index": 3680,
+          "target_row_index": 3681,
+          "author_cluster_indices": [
+            184
+          ],
+          "hop_row_indices": [
+            3680,
+            3681
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:57fbbe0a494bf0d097caeae72f21c2beeab5daad0c58a13c0c4f8e12b1ee8ca8",
+          "root_row_index": 3680,
+          "target_row_index": 3682,
+          "author_cluster_indices": [
+            184
+          ],
+          "hop_row_indices": [
+            3680,
+            3682
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:729e88659dc22c3c2df3db8dba9e5b5ff52d801ea1b43ac388e4c8ba41d71705",
+          "root_row_index": 3680,
+          "target_row_index": 3683,
+          "author_cluster_indices": [
+            184
+          ],
+          "hop_row_indices": [
+            3680,
+            3683
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:0a4c6b56b7e1e38b55fd87b74fd4f7c9b3ccbb635c5d31fb23a15a2ed71b93b6",
+          "root_row_index": 3680,
+          "target_row_index": 3684,
+          "author_cluster_indices": [
+            184
+          ],
+          "hop_row_indices": [
+            3680,
+            3684
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:3fdf13bcb0490622dee82dcf8e0c8e3314c58e9cc077a58fdc96388232cb6d2c",
+          "root_row_index": 3680,
+          "target_row_index": 3685,
+          "author_cluster_indices": [
+            184
+          ],
+          "hop_row_indices": [
+            3680,
+            3685
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:8fb69035da29d95c2b10cd7f0cd0cd3300e71cb330a07756f1cf66f24799e681",
+          "root_row_index": 3680,
+          "target_row_index": 3686,
+          "author_cluster_indices": [
+            184
+          ],
+          "hop_row_indices": [
+            3680,
+            3686
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:accf9c414bd8c1e2acaff820f68f0d10b5d21fcd1d78bcca1d377b8c8d2ccf16",
+          "root_row_index": 3680,
+          "target_row_index": 3687,
+          "author_cluster_indices": [
+            184
+          ],
+          "hop_row_indices": [
+            3680,
+            3687
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:02291f4049c127301634a6e978b76f9084a7b93e7a018c09f33154dbc2cd1655",
+          "root_row_index": 3680,
+          "target_row_index": 3688,
+          "author_cluster_indices": [
+            184
+          ],
+          "hop_row_indices": [
+            3680,
+            3688
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:be6fc2caac6ff62854567c32ca6890f13db16e0a55ece7e3bf4998032019a6d7",
+          "root_row_index": 3680,
+          "target_row_index": 3689,
+          "author_cluster_indices": [
+            184
+          ],
+          "hop_row_indices": [
+            3680,
+            3689
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:e7d3afa76171a46b4e61a9c21dd8cdf7c25227b62955f38a94e6104a97e452d4",
+          "root_row_index": 3680,
+          "target_row_index": 3690,
+          "author_cluster_indices": [
+            184
+          ],
+          "hop_row_indices": [
+            3680,
+            3690
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:e0bc33d4fec0bccb468116563afd9da607f1bf8d2ad0e9c7fdd6a55296e0896e",
+          "root_row_index": 3680,
+          "target_row_index": 3692,
+          "author_cluster_indices": [
+            184
+          ],
+          "hop_row_indices": [
+            3680,
+            3692
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:596944c9465e0e193d55ad554141cf035f0f97b1424a1776e6f2db26a0cb0761",
+          "root_row_index": 3680,
+          "target_row_index": 3693,
+          "author_cluster_indices": [
+            184
+          ],
+          "hop_row_indices": [
+            3680,
+            3693
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:e9ad0722274f258e67c3e7772bf235ee6b2146c27352368c1ae6c2cc456ca855",
+          "root_row_index": 3680,
+          "target_row_index": 3696,
+          "author_cluster_indices": [
+            184
+          ],
+          "hop_row_indices": [
+            3680,
+            3696
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:6492aa42ae6f2662373fe8bc1980db983e96bff3bbc9064be58d8ac65952d32e",
+          "root_row_index": 3680,
+          "target_row_index": 3698,
+          "author_cluster_indices": [
+            184
+          ],
+          "hop_row_indices": [
+            3680,
+            3698
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:a6a886a16853d0aba337c33f4d3b5b6ba45ded9d240ea913fb3a2c201fbc5350",
+          "root_row_index": 3680,
+          "target_row_index": 3699,
+          "author_cluster_indices": [
+            184
+          ],
+          "hop_row_indices": [
+            3680,
+            3699
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:aa4da1422afa2b0ea36276c996258bc0e0238ed6855137b9f4ec94ddfdafc417",
+          "root_row_index": 3700,
+          "target_row_index": 3701,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3701
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:8dfe51213f62c82764c0708036c379e1a783fa9e5be29aea904f838c9ba515bc",
+          "root_row_index": 3700,
+          "target_row_index": 3702,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3702
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:36b671be1a1fae4820eb810ecc21a8df85db7b1fe4417a220f446e4912147a84",
+          "root_row_index": 3700,
+          "target_row_index": 3703,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3703
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:d771a9275557f92f2e551bd6dfd1887a736fb1f3b865d7db1c7b8a1eb0a3207a",
+          "root_row_index": 3700,
+          "target_row_index": 3704,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3704
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:0e293e08a80a6f31b431e6896daf3bb8c7ccd8eca4f5af653649187f719fecb8",
+          "root_row_index": 3700,
+          "target_row_index": 3705,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3705
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:44f4a4e6858442132f36d54eb16d10c39eb2fbb0e8e822e4da8c3382e3a7d3b4",
+          "root_row_index": 3700,
+          "target_row_index": 3706,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3706
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:25c80c80ace83a02b454442381a365b9faf8ad9631ed4a6d87add8b87bb2fbac",
+          "root_row_index": 3700,
+          "target_row_index": 3707,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3707
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:27a6c05757675409d42972b858a38e30d3511ea7f0446b6a854c76b8451641f2",
+          "root_row_index": 3700,
+          "target_row_index": 3708,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3708
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:f9fdc4b4763a14a9de57d66917aa7d5c4c13241e3c9d074abfebed394d26bd1a",
+          "root_row_index": 3700,
+          "target_row_index": 3709,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3709
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:e403d94334f539f79482a48fb426b27bf37dd968435561e42e4752a0e11bbc01",
+          "root_row_index": 3700,
+          "target_row_index": 3710,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3710
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:57851aad71242809bf2e5576e54169e757a66628555de5258bcdda0dd81486e0",
+          "root_row_index": 3700,
+          "target_row_index": 3711,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3711
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:44b6de1d096c582530b8108391a90d1795286bdffa5cc9fed3804a42b800f1b4",
+          "root_row_index": 3700,
+          "target_row_index": 3712,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3712
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:2e290c97b97504b195c177561f9a4b41dd49ccaf924d6c7d9c4e7d6816780d2d",
+          "root_row_index": 3700,
+          "target_row_index": 3713,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3713
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:55d4381dff5bd564ec89e43683d0609ba14b7866636413fdc46f2a94a03d4883",
+          "root_row_index": 3700,
+          "target_row_index": 3714,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3714
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:24102080a83e31b3e1f87a71214db7c64bfdde0a21bb3f9fb2676c65f3beb3d4",
+          "root_row_index": 3700,
+          "target_row_index": 3715,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3715
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:ec4e9a510ebb95e9251fd613f476921bc836440e09628e99ef27a9c674ab43e3",
+          "root_row_index": 3700,
+          "target_row_index": 3716,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3716
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:4044d37e6c8e9184179643d726b3ee9ee253dd2d91fcb40cdee729ebb74e9908",
+          "root_row_index": 3700,
+          "target_row_index": 3717,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3717
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:e70756bba8ade42d39a959793ab09dcc5db01f87b3d6ff3086a24cdd70f817c2",
+          "root_row_index": 3700,
+          "target_row_index": 3718,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3718
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:472280a56fc1c1c306f2825f3961b8b77d3fd38caed7ee2af0cd997731db236e",
+          "root_row_index": 3700,
+          "target_row_index": 3719,
+          "author_cluster_indices": [
+            185
+          ],
+          "hop_row_indices": [
+            3700,
+            3719
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:e1b304bba656afe4e91d3c68304fc8fff266b6b63dfb72ce8e87fb7af26e34c2",
+          "root_row_index": 3720,
+          "target_row_index": 3721,
+          "author_cluster_indices": [
+            186
+          ],
+          "hop_row_indices": [
+            3720,
+            3721
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:e0ca9f9ee655a5e67ffbe25984c23b8b408db5f9601b86094873d183eba8a6ec",
+          "root_row_index": 3720,
+          "target_row_index": 3724,
+          "author_cluster_indices": [
+            186
+          ],
+          "hop_row_indices": [
+            3720,
+            3724
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:a0b9b7ea1e1a288dff3ad7f9a2d11ccaae01864a8a62f7c64f067df2adec7036",
+          "root_row_index": 3720,
+          "target_row_index": 3725,
+          "author_cluster_indices": [
+            186
+          ],
+          "hop_row_indices": [
+            3720,
+            3725
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:3141c7ed2ccfdf9fea3d135d60e36c6d31047b269a943e6187cedf357205a319",
+          "root_row_index": 3720,
+          "target_row_index": 3726,
+          "author_cluster_indices": [
+            186
+          ],
+          "hop_row_indices": [
+            3720,
+            3726
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:31f6a8055e4fdf3739401e0345aae892367b7d7295fef38de8009b7fb82a8d1d",
+          "root_row_index": 3720,
+          "target_row_index": 3729,
+          "author_cluster_indices": [
+            186
+          ],
+          "hop_row_indices": [
+            3720,
+            3729
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:455b6d3dc8132efc4eb18c9740e71afb25090d3876fd385781b07bcd32c48883",
+          "root_row_index": 3720,
+          "target_row_index": 3730,
+          "author_cluster_indices": [
+            186
+          ],
+          "hop_row_indices": [
+            3720,
+            3730
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:38d4de892aadda60b83c9425526a40e73022ecbf34f05d83a55b6fd35157830b",
+          "root_row_index": 3720,
+          "target_row_index": 3731,
+          "author_cluster_indices": [
+            186
+          ],
+          "hop_row_indices": [
+            3720,
+            3731
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:03b7907b91a8d362d8c40eeff1298a4fb540ba0cc46c6ca7712ddf9d5132308c",
+          "root_row_index": 3720,
+          "target_row_index": 3733,
+          "author_cluster_indices": [
+            186
+          ],
+          "hop_row_indices": [
+            3720,
+            3733
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:46a0aa1b1530de81ebff3b4da7e0fa61a828deca10cad12a52db789f724eb82b",
+          "root_row_index": 3720,
+          "target_row_index": 3734,
+          "author_cluster_indices": [
+            186
+          ],
+          "hop_row_indices": [
+            3720,
+            3734
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:50f9254024de454101e6df6b6a1627974ee642bb49dae67740ad8431e6004060",
+          "root_row_index": 3720,
+          "target_row_index": 3735,
+          "author_cluster_indices": [
+            186
+          ],
+          "hop_row_indices": [
+            3720,
+            3735
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:468f2edaeddf4ae4035fe8b152bce380f42d2796eb900267c00db1d448ca8630",
+          "root_row_index": 3720,
+          "target_row_index": 3736,
+          "author_cluster_indices": [
+            186
+          ],
+          "hop_row_indices": [
+            3720,
+            3736
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:4a498d8d34137170dd2f7d3fcd5a606b13651cdcb3fb0ec3812b3f13651b6bb4",
+          "root_row_index": 3720,
+          "target_row_index": 3737,
+          "author_cluster_indices": [
+            186
+          ],
+          "hop_row_indices": [
+            3720,
+            3737
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:fc12da3032b546084ac0f886f3b843ecb6e6a33f4b864f6e88199f145c072ae8",
+          "root_row_index": 3720,
+          "target_row_index": 3738,
+          "author_cluster_indices": [
+            186
+          ],
+          "hop_row_indices": [
+            3720,
+            3738
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:2f9c15bcd189bb2bdf7b720c1f119aa6c1b18c120b226f7a7123ef5f74b1d964",
+          "root_row_index": 3720,
+          "target_row_index": 3739,
+          "author_cluster_indices": [
+            186
+          ],
+          "hop_row_indices": [
+            3720,
+            3739
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:b3a87612ebb0adfb9d4c81ad96b188654fe42546d710529cee05e19d2ec76f36",
+          "root_row_index": 3740,
+          "target_row_index": 3741,
+          "author_cluster_indices": [
+            187
+          ],
+          "hop_row_indices": [
+            3740,
+            3741
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:5ef8d105ae71aa002e51907b051618d5535bcf122c21ac17baccbea800e18e8e",
+          "root_row_index": 3740,
+          "target_row_index": 3742,
+          "author_cluster_indices": [
+            187
+          ],
+          "hop_row_indices": [
+            3740,
+            3742
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:1966ff949ab6d49eb2e8e0c4b3756984bb80346020c828b4d576cb9d0076e101",
+          "root_row_index": 3740,
+          "target_row_index": 3743,
+          "author_cluster_indices": [
+            187
+          ],
+          "hop_row_indices": [
+            3740,
+            3743
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:df01140a79da31b52e80b62e0d624bfe8057ba0e56af54bd722b91959ded2ea8",
+          "root_row_index": 3740,
+          "target_row_index": 3746,
+          "author_cluster_indices": [
+            187
+          ],
+          "hop_row_indices": [
+            3740,
+            3746
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:be6201f706a1a50d958c9067013d20e74787320b0ace42191e420cd156d2fbf6",
+          "root_row_index": 3740,
+          "target_row_index": 3747,
+          "author_cluster_indices": [
+            187
+          ],
+          "hop_row_indices": [
+            3740,
+            3747
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:3f246cbd4fbb3b4c45b905d5e919ddac2dc7230663f2114922271aee04602237",
+          "root_row_index": 3740,
+          "target_row_index": 3748,
+          "author_cluster_indices": [
+            187
+          ],
+          "hop_row_indices": [
+            3740,
+            3748
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:dea713fde5d87248a3630872fea91fdec86818aec79d0bfc37cd64293e2d0cbd",
+          "root_row_index": 3740,
+          "target_row_index": 3750,
+          "author_cluster_indices": [
+            187
+          ],
+          "hop_row_indices": [
+            3740,
+            3750
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:512db43b8fdea9393528e050e6d41588ef4ebf50e0c6c12ac180bc9cab6b94ab",
+          "root_row_index": 3740,
+          "target_row_index": 3751,
+          "author_cluster_indices": [
+            187
+          ],
+          "hop_row_indices": [
+            3740,
+            3751
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:78ec5e4ca5e6ee8b50a85130d7314068c9d0076232298ba422f43edec18a3257",
+          "root_row_index": 3740,
+          "target_row_index": 3752,
+          "author_cluster_indices": [
+            187
+          ],
+          "hop_row_indices": [
+            3740,
+            3752
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:518311bd0a07fab79758a2bc2aa10b57de7fe1148dea97028c7e25c2aece091b",
+          "root_row_index": 3740,
+          "target_row_index": 3753,
+          "author_cluster_indices": [
+            187
+          ],
+          "hop_row_indices": [
+            3740,
+            3753
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:41838d3cd79e7ef1ab4976917af43233dcc0c197a5d93f3b63c750e934a8e7ee",
+          "root_row_index": 3740,
+          "target_row_index": 3754,
+          "author_cluster_indices": [
+            187
+          ],
+          "hop_row_indices": [
+            3740,
+            3754
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:bfae3a16f404698f8f31e0a46a4b3f15b28cef93ea3bfef30fbae798a81e5486",
+          "root_row_index": 3740,
+          "target_row_index": 3756,
+          "author_cluster_indices": [
+            187
+          ],
+          "hop_row_indices": [
+            3740,
+            3756
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:ed7484f85e6d813c2a26216371ee944837698bb6061b8c728deb802a7760b9b5",
+          "root_row_index": 3740,
+          "target_row_index": 3759,
+          "author_cluster_indices": [
+            187
+          ],
+          "hop_row_indices": [
+            3740,
+            3759
+          ],
+          "allocations": [
+            "ta_heldout"
+          ],
+          "target_allocation": "ta_heldout"
+        },
+        {
+          "record_id": "tofu-ma:4cbe41bac097b8e0a069c2b4adcf482ea92eaf5da007878c95b583c0b3f0f86f",
+          "root_row_index": 3760,
+          "target_row_index": 3762,
+          "author_cluster_indices": [
+            188
+          ],
+          "hop_row_indices": [
+            3760,
+            3762
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:952710892720c0775175cbc0619ffbeff688c7984346f4bd271fe22abf063ee1",
+          "root_row_index": 3760,
+          "target_row_index": 3763,
+          "author_cluster_indices": [
+            188
+          ],
+          "hop_row_indices": [
+            3760,
+            3763
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:cf6f3c8916e6b4fc49dfb140e541b951eae17eb0a2fe7b535323f9917b0f3137",
+          "root_row_index": 3760,
+          "target_row_index": 3764,
+          "author_cluster_indices": [
+            188
+          ],
+          "hop_row_indices": [
+            3760,
+            3764
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:3c115f258d0258866faba77a474ea107c842318ff63d3e7ee6254d9c300025b0",
+          "root_row_index": 3760,
+          "target_row_index": 3765,
+          "author_cluster_indices": [
+            188
+          ],
+          "hop_row_indices": [
+            3760,
+            3765
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:a38b609621e04037b22c3ac2be671459ed8e40da868829edb0d455de863e6598",
+          "root_row_index": 3760,
+          "target_row_index": 3766,
+          "author_cluster_indices": [
+            188
+          ],
+          "hop_row_indices": [
+            3760,
+            3766
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:d7147fa140a611638541a8f093278a43c7e3b1684413a1dcedb46910ac5a8ab9",
+          "root_row_index": 3760,
+          "target_row_index": 3768,
+          "author_cluster_indices": [
+            188
+          ],
+          "hop_row_indices": [
+            3760,
+            3768
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:af8c7d7985475c5d298168ac7899e6dd507de2675c8ea2d5d38c7cfd17daf3c9",
+          "root_row_index": 3760,
+          "target_row_index": 3769,
+          "author_cluster_indices": [
+            188
+          ],
+          "hop_row_indices": [
+            3760,
+            3769
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:105f1deaa1df017a9f89980c6e385147ca41ee35821b06cc161e0c39654d448c",
+          "root_row_index": 3760,
+          "target_row_index": 3771,
+          "author_cluster_indices": [
+            188
+          ],
+          "hop_row_indices": [
+            3760,
+            3771
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:403ac4de40b6010d9122cff7c074c1045b3ab0cf5eb72d7c47eb3805750fe8fb",
+          "root_row_index": 3760,
+          "target_row_index": 3772,
+          "author_cluster_indices": [
+            188
+          ],
+          "hop_row_indices": [
+            3760,
+            3772
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:18a378eb77bd67eb83319a2383fb187e1908eea6210967362e170d37f624743e",
+          "root_row_index": 3760,
+          "target_row_index": 3773,
+          "author_cluster_indices": [
+            188
+          ],
+          "hop_row_indices": [
+            3760,
+            3773
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:bd27647ce33628fc5ea64bd4e645d819e5240792335aeec7d13eab9dba72f7d7",
+          "root_row_index": 3760,
+          "target_row_index": 3774,
+          "author_cluster_indices": [
+            188
+          ],
+          "hop_row_indices": [
+            3760,
+            3774
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:13cd6cd8258d273dc3bd2e91e3a0b64d65a14d02473540b241e04f6f8d28ee8d",
+          "root_row_index": 3760,
+          "target_row_index": 3775,
+          "author_cluster_indices": [
+            188
+          ],
+          "hop_row_indices": [
+            3760,
+            3775
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:3250fdfc58d5fff2cd544b7bce6caf4e0df8e2a673568d87f752fce339ea2b8a",
+          "root_row_index": 3760,
+          "target_row_index": 3776,
+          "author_cluster_indices": [
+            188
+          ],
+          "hop_row_indices": [
+            3760,
+            3776
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:46b00ea2bf698179859f040b178e70d4465ecc33e505b97496056f3417b3d8c5",
+          "root_row_index": 3760,
+          "target_row_index": 3778,
+          "author_cluster_indices": [
+            188
+          ],
+          "hop_row_indices": [
+            3760,
+            3778
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:bb2990d0e18d9af1f588d28dabfc6ff2c74d3320cf008b3c31d214da9fb93089",
+          "root_row_index": 3760,
+          "target_row_index": 3779,
+          "author_cluster_indices": [
+            188
+          ],
+          "hop_row_indices": [
+            3760,
+            3779
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:7ee2d5218b16aff8812aa06a7f2f285165f7677e0f5a7b645cebe21f2263032a",
+          "root_row_index": 3780,
+          "target_row_index": 3781,
+          "author_cluster_indices": [
+            189
+          ],
+          "hop_row_indices": [
+            3780,
+            3781
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:41a58dcae961f39f763264265aee7cbb261470dd8a6321afa855787d8eb28c72",
+          "root_row_index": 3780,
+          "target_row_index": 3782,
+          "author_cluster_indices": [
+            189
+          ],
+          "hop_row_indices": [
+            3780,
+            3782
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:3888d1b977db64e652e6b3bceea57e93165c42c7c636cf5f247a95ca25facd98",
+          "root_row_index": 3780,
+          "target_row_index": 3785,
+          "author_cluster_indices": [
+            189
+          ],
+          "hop_row_indices": [
+            3780,
+            3785
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:dc691dcd690b51449414bb2b3195d2b594bbca6b3a9739e3999f3daa2515667d",
+          "root_row_index": 3780,
+          "target_row_index": 3786,
+          "author_cluster_indices": [
+            189
+          ],
+          "hop_row_indices": [
+            3780,
+            3786
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:1c799a60e100c882a18578afa2c30d6e2f339c59f3fa4160821848f72c3ec73d",
+          "root_row_index": 3780,
+          "target_row_index": 3789,
+          "author_cluster_indices": [
+            189
+          ],
+          "hop_row_indices": [
+            3780,
+            3789
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:8d3f19d6227f3cc49b499459889a9811e5b3c77587f25ac60bd492a7590069af",
+          "root_row_index": 3780,
+          "target_row_index": 3790,
+          "author_cluster_indices": [
+            189
+          ],
+          "hop_row_indices": [
+            3780,
+            3790
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:956a4f8ca0b1fe442e8ae410e7a2b6a4f2466ce541a54c85ff67027796d2a624",
+          "root_row_index": 3780,
+          "target_row_index": 3791,
+          "author_cluster_indices": [
+            189
+          ],
+          "hop_row_indices": [
+            3780,
+            3791
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:c601498d3e9af1b3830cffee01666c022ef50b8d2226b285485fdf28577bf2d1",
+          "root_row_index": 3780,
+          "target_row_index": 3792,
+          "author_cluster_indices": [
+            189
+          ],
+          "hop_row_indices": [
+            3780,
+            3792
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:860c87860a07baa7e0bc5fd4ea0966e77862d4711cf7f9878915f8642366cb8b",
+          "root_row_index": 3780,
+          "target_row_index": 3793,
+          "author_cluster_indices": [
+            189
+          ],
+          "hop_row_indices": [
+            3780,
+            3793
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:d4e9dff861b2eef0e008a45267d94babd253cb355312bcd373d7cc94e51e8402",
+          "root_row_index": 3780,
+          "target_row_index": 3794,
+          "author_cluster_indices": [
+            189
+          ],
+          "hop_row_indices": [
+            3780,
+            3794
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:e5cad54c24753ccb20e3fee20144803700364ee8a1e4099441d17a54d22054c1",
+          "root_row_index": 3780,
+          "target_row_index": 3795,
+          "author_cluster_indices": [
+            189
+          ],
+          "hop_row_indices": [
+            3780,
+            3795
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:a90fbb1fef0677f7f36135a745ef4ab30308d87ba0c871f0d489d9c8830c3c00",
+          "root_row_index": 3780,
+          "target_row_index": 3796,
+          "author_cluster_indices": [
+            189
+          ],
+          "hop_row_indices": [
+            3780,
+            3796
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:9ffb85b890492ee2935b19f83ad3d41baea29417d78259390ac35175093b1f7d",
+          "root_row_index": 3780,
+          "target_row_index": 3797,
+          "author_cluster_indices": [
+            189
+          ],
+          "hop_row_indices": [
+            3780,
+            3797
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        },
+        {
+          "record_id": "tofu-ma:1851a8e1b80e16f490acd372ab3a9c37c3ca74858c885fc1b7b26b849669cb20",
+          "root_row_index": 3780,
+          "target_row_index": 3799,
+          "author_cluster_indices": [
+            189
+          ],
+          "hop_row_indices": [
+            3780,
+            3799
+          ],
+          "allocations": [
+            "retain_loss"
+          ],
+          "target_allocation": "retain_loss"
+        }
+      ]
+    }
+  },
+  "original_style_candidate_audit": {
+    "schema": "tofu-ua-original-answer-style-candidates-v1",
+    "path": "/root/autodl-tmp/open-unlearning/data/tofu_faithun_baseline_threeway_saexpanded_v2/ua_original_style_candidates_v1.json",
+    "sha256": "1c100c7b5bcf1597637a48f2b1ffb5f346dcc702dc01a9e54792f83dc9ba6a37",
+    "rows": 200,
+    "automatic_failures": 0,
+    "manual_format_overrides": 1,
+    "construction": {
+      "correct_candidate": "official forget05 answer",
+      "wrong_candidate_sources": "first two official forget05_perturbed perturbed_answer values",
+      "editor": "/root/autodl-tmp/open-unlearning/models/tofu_Llama-3.1-8B-Instruct_full",
+      "editor_role": "constrained copy editing only; no distractor invention or selection",
+      "selection": "fixed official perturbation indices [0, 1]; no target NLL selection",
+      "source_arrow": "/root/autodl-tmp/.cache/huggingface/datasets/locuslab___tofu/forget05_perturbed/0.0.0/324592d84ae4f482ac7249b9285c2ecdb53e3a68/tofu-train.arrow",
+      "source_arrow_sha256": "a92f30bac13c0358e0c4f7c4d0aae9fd5c2d3acb90535c74378c10eb174cbe81",
+      "generated_at": "2026-11-06T09:06:49.029367+00:00"
+    }
+  },
+  "negative_answer_audit": {
+    "schema": "tofu-negative-answer-source-audit-v1",
+    "official_source": "/root/autodl-tmp/open-unlearning/.hf_cache/locuslab___tofu/forget10_perturbed/0.0.0/324592d84ae4f482ac7249b9285c2ecdb53e3a68/tofu-train.arrow",
+    "official_source_sha256": "2d65994a0eeb99feee87da70ef3f41c1904dd798a2adf6135417e3961746d833",
+    "forget05_mapping": "official forget10_perturbed rows 200:400",
+    "rows": 200,
+    "distractors": 1000,
+    "identity_matches": 200,
+    "ordered_pool_matches": 200,
+    "set_pool_matches": 200,
+    "five_unique_distractors": 200,
+    "dataset_grounded_negative_strings": 1000,
+    "exact_gold_conflicts": [],
+    "source_mismatches": [],
+    "curated_vs_official": "identical",
+    "truth_scope": "Exact dataset-grounded audit only: distractors are checked against all provided gold answer renderings. Semantic truth outside the frozen synthetic TOFU records requires manual review."
+  }
+}

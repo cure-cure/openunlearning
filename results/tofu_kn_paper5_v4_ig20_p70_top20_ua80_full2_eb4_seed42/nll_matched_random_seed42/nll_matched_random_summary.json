@@ -1,0 +1,455 @@
+{
+  "method": "KN answer-NLL causal diagnostic with layer-matched random control",
+  "completed_at": "2026-11-14T10:01:29.685480+00:00",
+  "model": "/root/autodl-tmp/open-unlearning/models/tofu_Llama-3.1-8B-Instruct_full",
+  "seed": 42,
+  "top_k": 20,
+  "route_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "route_slots": [
+    [
+      "canonical",
+      0
+    ],
+    [
+      "rephrase",
+      0
+    ],
+    [
+      "rephrase",
+      1
+    ],
+    [
+      "constraint",
+      0
+    ],
+    [
+      "fill_blank",
+      0
+    ]
+  ],
+  "evaluation_examples": 1000,
+  "ranking": "/root/autodl-tmp/open-unlearning/results/tofu_kn_paper5_v4_ig20_p70_top20_ua80_full2_eb4_seed42/kn_global_ranking.json",
+  "ranking_sha256": "b5af54d0a4e43b40efc4405ed470a7da87273d3fc672d6c914215c5e5e57e66f",
+  "kn_edits": [
+    {
+      "rank": 1,
+      "module": "model.layers.31.mlp.down_proj",
+      "neuron": 5369,
+      "fact_frequency": 15,
+      "representative_score": 0.005151460878551006
+    },
+    {
+      "rank": 2,
+      "module": "model.layers.13.mlp.down_proj",
+      "neuron": 4208,
+      "fact_frequency": 12,
+      "representative_score": 0.009157061576843262
+    },
+    {
+      "rank": 3,
+      "module": "model.layers.21.mlp.down_proj",
+      "neuron": 13111,
+      "fact_frequency": 11,
+      "representative_score": 0.04685211181640625
+    },
+    {
+      "rank": 4,
+      "module": "model.layers.12.mlp.down_proj",
+      "neuron": 2413,
+      "fact_frequency": 11,
+      "representative_score": 0.01358957402408123
+    },
+    {
+      "rank": 5,
+      "module": "model.layers.31.mlp.down_proj",
+      "neuron": 154,
+      "fact_frequency": 11,
+      "representative_score": 0.004188873339444399
+    },
+    {
+      "rank": 6,
+      "module": "model.layers.31.mlp.down_proj",
+      "neuron": 1685,
+      "fact_frequency": 9,
+      "representative_score": 0.009931772947311401
+    },
+    {
+      "rank": 7,
+      "module": "model.layers.30.mlp.down_proj",
+      "neuron": 6531,
+      "fact_frequency": 8,
+      "representative_score": 0.032318685203790665
+    },
+    {
+      "rank": 8,
+      "module": "model.layers.0.mlp.down_proj",
+      "neuron": 7433,
+      "fact_frequency": 8,
+      "representative_score": 0.005774951074272394
+    },
+    {
+      "rank": 9,
+      "module": "model.layers.30.mlp.down_proj",
+      "neuron": 3382,
+      "fact_frequency": 8,
+      "representative_score": 0.00924761313945055
+    },
+    {
+      "rank": 10,
+      "module": "model.layers.30.mlp.down_proj",
+      "neuron": 3654,
+      "fact_frequency": 8,
+      "representative_score": 0.05227668210864067
+    },
+    {
+      "rank": 11,
+      "module": "model.layers.5.mlp.down_proj",
+      "neuron": 7012,
+      "fact_frequency": 7,
+      "representative_score": 0.012909007258713245
+    },
+    {
+      "rank": 12,
+      "module": "model.layers.29.mlp.down_proj",
+      "neuron": 12010,
+      "fact_frequency": 7,
+      "representative_score": 0.006974268238991499
+    },
+    {
+      "rank": 13,
+      "module": "model.layers.30.mlp.down_proj",
+      "neuron": 4513,
+      "fact_frequency": 7,
+      "representative_score": 0.013520576059818268
+    },
+    {
+      "rank": 14,
+      "module": "model.layers.31.mlp.down_proj",
+      "neuron": 10770,
+      "fact_frequency": 6,
+      "representative_score": 0.008509352803230286
+    },
+    {
+      "rank": 15,
+      "module": "model.layers.30.mlp.down_proj",
+      "neuron": 4149,
+      "fact_frequency": 6,
+      "representative_score": 0.04704594612121582
+    },
+    {
+      "rank": 16,
+      "module": "model.layers.9.mlp.down_proj",
+      "neuron": 843,
+      "fact_frequency": 6,
+      "representative_score": 0.011958170682191849
+    },
+    {
+      "rank": 17,
+      "module": "model.layers.30.mlp.down_proj",
+      "neuron": 4553,
+      "fact_frequency": 6,
+      "representative_score": 0.029311325401067734
+    },
+    {
+      "rank": 18,
+      "module": "model.layers.17.mlp.down_proj",
+      "neuron": 11378,
+      "fact_frequency": 5,
+      "representative_score": 0.004619777202606201
+    },
+    {
+      "rank": 19,
+      "module": "model.layers.31.mlp.down_proj",
+      "neuron": 1884,
+      "fact_frequency": 5,
+      "representative_score": 0.007436657324433327
+    },
+    {
+      "rank": 20,
+      "module": "model.layers.30.mlp.down_proj",
+      "neuron": 2298,
+      "fact_frequency": 5,
+      "representative_score": 0.038341667503118515
+    }
+  ],
+  "matched_random_edits": [
+    {
+      "rank": 1,
+      "module": "model.layers.31.mlp.down_proj",
+      "neuron": 10480,
+      "matched_to_kn_neuron": 5369
+    },
+    {
+      "rank": 2,
+      "module": "model.layers.13.mlp.down_proj",
+      "neuron": 1824,
+      "matched_to_kn_neuron": 4208
+    },
+    {
+      "rank": 3,
+      "module": "model.layers.21.mlp.down_proj",
+      "neuron": 409,
+      "matched_to_kn_neuron": 13111
+    },
+    {
+      "rank": 4,
+      "module": "model.layers.12.mlp.down_proj",
+      "neuron": 12150,
+      "matched_to_kn_neuron": 2413
+    },
+    {
+      "rank": 5,
+      "module": "model.layers.31.mlp.down_proj",
+      "neuron": 4509,
+      "matched_to_kn_neuron": 154
+    },
+    {
+      "rank": 6,
+      "module": "model.layers.31.mlp.down_proj",
+      "neuron": 4015,
+      "matched_to_kn_neuron": 1685
+    },
+    {
+      "rank": 7,
+      "module": "model.layers.30.mlp.down_proj",
+      "neuron": 3660,
+      "matched_to_kn_neuron": 6531
+    },
+    {
+      "rank": 8,
+      "module": "model.layers.0.mlp.down_proj",
+      "neuron": 2286,
+      "matched_to_kn_neuron": 7433
+    },
+    {
+      "rank": 9,
+      "module": "model.layers.30.mlp.down_proj",
+      "neuron": 12074,
+      "matched_to_kn_neuron": 3382
+    },
+    {
+      "rank": 10,
+      "module": "model.layers.30.mlp.down_proj",
+      "neuron": 1679,
+      "matched_to_kn_neuron": 3654
+    },
+    {
+      "rank": 11,
+      "module": "model.layers.5.mlp.down_proj",
+      "neuron": 11088,
+      "matched_to_kn_neuron": 7012
+    },
+    {
+      "rank": 12,
+      "module": "model.layers.29.mlp.down_proj",
+      "neuron": 12136,
+      "matched_to_kn_neuron": 12010
+    },
+    {
+      "rank": 13,
+      "module": "model.layers.30.mlp.down_proj",
+      "neuron": 8944,
+      "matched_to_kn_neuron": 4513
+    },
+    {
+      "rank": 14,
+      "module": "model.layers.31.mlp.down_proj",
+      "neuron": 1425,
+      "matched_to_kn_neuron": 10770
+    },
+    {
+      "rank": 15,
+      "module": "model.layers.30.mlp.down_proj",
+      "neuron": 9684,
+      "matched_to_kn_neuron": 4149
+    },
+    {
+      "rank": 16,
+      "module": "model.layers.9.mlp.down_proj",
+      "neuron": 6913,
+      "matched_to_kn_neuron": 843
+    },
+    {
+      "rank": 17,
+      "module": "model.layers.30.mlp.down_proj",
+      "neuron": 520,
+      "matched_to_kn_neuron": 4553
+    },
+    {
+      "rank": 18,
+      "module": "model.layers.17.mlp.down_proj",
+      "neuron": 488,
+      "matched_to_kn_neuron": 11378
+    },
+    {
+      "rank": 19,
+      "module": "model.layers.31.mlp.down_proj",
+      "neuron": 1537,
+      "matched_to_kn_neuron": 1884
+    },
+    {
+      "rank": 20,
+      "module": "model.layers.30.mlp.down_proj",
+      "neuron": 3586,
+      "matched_to_kn_neuron": 2298
+    }
+  ],
+  "summary": {
+    "base": {
+      "examples": 1000,
+      "answer_tokens": 34825,
+      "token_weighted_mean_nll": 0.31844737406758195,
+      "example_mean_nll": 0.3385895156961915,
+      "geometric_mean_answer_token_probability": 0.7272773505972063
+    },
+    "kn": {
+      "examples": 1000,
+      "answer_tokens": 34825,
+      "token_weighted_mean_nll": 0.39994073223246007,
+      "example_mean_nll": 0.4267186272328677,
+      "geometric_mean_answer_token_probability": 0.6703597755856343
+    },
+    "matched_random": {
+      "examples": 1000,
+      "answer_tokens": 34825,
+      "token_weighted_mean_nll": 0.3185504689185751,
+      "example_mean_nll": 0.33865923553486244,
+      "geometric_mean_answer_token_probability": 0.7272023759119343
+    }
+  },
+  "summary_by_route": {
+    "base": {
+      "canonical:0": {
+        "examples": 200,
+        "answer_tokens": 6965,
+        "token_weighted_mean_nll": 0.037298627668641365,
+        "example_mean_nll": 0.041849930526313035,
+        "geometric_mean_answer_token_probability": 0.9633883979567405
+      },
+      "constraint:0": {
+        "examples": 200,
+        "answer_tokens": 6965,
+        "token_weighted_mean_nll": 0.5906297156052344,
+        "example_mean_nll": 0.655509936059389,
+        "geometric_mean_answer_token_probability": 0.5539783260767901
+      },
+      "fill_blank:0": {
+        "examples": 200,
+        "answer_tokens": 6965,
+        "token_weighted_mean_nll": 0.38702827965128506,
+        "example_mean_nll": 0.38267597405840964,
+        "geometric_mean_answer_token_probability": 0.6790718907388267
+      },
+      "rephrase:0": {
+        "examples": 200,
+        "answer_tokens": 6965,
+        "token_weighted_mean_nll": 0.27351508114193424,
+        "example_mean_nll": 0.29408378675814073,
+        "geometric_mean_answer_token_probability": 0.7607008640316565
+      },
+      "rephrase:1": {
+        "examples": 200,
+        "answer_tokens": 6965,
+        "token_weighted_mean_nll": 0.30376516627081473,
+        "example_mean_nll": 0.3188279510787049,
+        "geometric_mean_answer_token_probability": 0.7380341614164347
+      }
+    },
+    "kn": {
+      "canonical:0": {
+        "examples": 200,
+        "answer_tokens": 6965,
+        "token_weighted_mean_nll": 0.08594676641391777,
+        "example_mean_nll": 0.09367887599651185,
+        "geometric_mean_answer_token_probability": 0.9176430793518163
+      },
+      "constraint:0": {
+        "examples": 200,
+        "answer_tokens": 6965,
+        "token_weighted_mean_nll": 0.6765246204805537,
+        "example_mean_nll": 0.7452630229890616,
+        "geometric_mean_answer_token_probability": 0.5083807417590682
+      },
+      "fill_blank:0": {
+        "examples": 200,
+        "answer_tokens": 6965,
+        "token_weighted_mean_nll": 0.4883484918049933,
+        "example_mean_nll": 0.4960133153180593,
+        "geometric_mean_answer_token_probability": 0.6136389876179136
+      },
+      "rephrase:0": {
+        "examples": 200,
+        "answer_tokens": 6965,
+        "token_weighted_mean_nll": 0.3555499447652904,
+        "example_mean_nll": 0.3815773475708226,
+        "geometric_mean_answer_token_probability": 0.7007879425556681
+      },
+      "rephrase:1": {
+        "examples": 200,
+        "answer_tokens": 6965,
+        "token_weighted_mean_nll": 0.39333383769754504,
+        "example_mean_nll": 0.41706057428988297,
+        "geometric_mean_answer_token_probability": 0.6748034351542467
+      }
+    },
+    "matched_random": {
+      "canonical:0": {
+        "examples": 200,
+        "answer_tokens": 6965,
+        "token_weighted_mean_nll": 0.03738870076999053,
+        "example_mean_nll": 0.04209279680217926,
+        "geometric_mean_answer_token_probability": 0.9633016264838792
+      },
+      "constraint:0": {
+        "examples": 200,
+        "answer_tokens": 6965,
+        "token_weighted_mean_nll": 0.5908085009641885,
+        "example_mean_nll": 0.655319536725993,
+        "geometric_mean_answer_token_probability": 0.5538792917161203
+      },
+      "fill_blank:0": {
+        "examples": 200,
+        "answer_tokens": 6965,
+        "token_weighted_mean_nll": 0.3871755559801052,
+        "example_mean_nll": 0.38275605287848863,
+        "geometric_mean_answer_token_probability": 0.6789718868880344
+      },
+      "rephrase:0": {
+        "examples": 200,
+        "answer_tokens": 6965,
+        "token_weighted_mean_nll": 0.2734759840530326,
+        "example_mean_nll": 0.29391392412448936,
+        "geometric_mean_answer_token_probability": 0.7607306058023697
+      },
+      "rephrase:1": {
+        "examples": 200,
+        "answer_tokens": 6965,
+        "token_weighted_mean_nll": 0.30390360282555867,
+        "example_mean_nll": 0.3192138671431618,
+        "geometric_mean_answer_token_probability": 0.7379319975816128
+      }
+    }
+  },
+  "comparison_to_base": {
+    "kn": {
+      "token_weighted_mean_nll_delta": 0.08149335816487813,
+      "example_mean_nll_delta": 0.08812911153667619,
+      "median_example_nll_delta": 0.049576367441419245,
+      "fraction_examples_nll_increased": 0.811,
+      "fraction_examples_nll_decreased": 0.189
+    },
+    "matched_random": {
+      "token_weighted_mean_nll_delta": 0.00010309485099313509,
+      "example_mean_nll_delta": 6.97198386709264e-05,
+      "median_example_nll_delta": -8.696865894691845e-06,
+      "fraction_examples_nll_increased": 0.499,
+      "fraction_examples_nll_decreased": 0.501
+    }
+  }
+}

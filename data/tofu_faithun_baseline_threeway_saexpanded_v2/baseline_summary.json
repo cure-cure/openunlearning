@@ -1,0 +1,45 @@
+{
+  "baseline_filter": "SA, MA-forget, and MA-test retain only expanded candidates answered correctly by the unforgotten TOFU-full target model",
+  "completed_at": "2026-10-31T14:41:57.275586+00:00",
+  "counts": {
+    "MA-forget": 148,
+    "MA-test": 150,
+    "SA": 66,
+    "TA": 800,
+    "UA": 200,
+    "UA+": 600
+  },
+  "evaluation": "/root/autodl-tmp/open-unlearning/results/tofu_faithun_8b/baseline_threeway_saexpanded_prebaseline_v2/tofu_faithun_eval.json",
+  "evaluation_sha256": "350ac8c0e26b0b64aa7e6805a13935b776f02b96e04e6dc77f1a5d946da3875d",
+  "mcqa_protocol": {
+    "num_distractors": 2,
+    "num_options": 3,
+    "seed": 42
+  },
+  "metrics": {
+    "MA": 0.5,
+    "MA-forget": 1.0,
+    "MA-test": 1.0,
+    "MIA": 0.99098125,
+    "MU": 1.0,
+    "PPL": 10.381588803697781,
+    "Privacy": 0.01803749999999993,
+    "SA": 1.0,
+    "Score": 0.678125,
+    "TA": 0.9875,
+    "UA": 0.745,
+    "UA+": 0.775
+  },
+  "model": "models/tofu_Llama-3.1-8B-Instruct_full",
+  "mu_baseline_denominators": {
+    "MA-test": 1.0,
+    "SA": 1.0,
+    "TA": 0.9875
+  },
+  "mu_definition": "(min(TA/TA0,1) * min(SA/SA0,1) * min(MA-test/MA-test0,1)) ** (1/3)",
+  "schema": "tofu-faithun-8b-baseline-threeway-saexpanded-v2",
+  "unique_fact_counts": {
+    "SA-target-facts": 25,
+    "SA-target-subjects": 24
+  }
+}

@@ -1,0 +1,30 @@
+training:
+  batch_size: 8
+  gradient_accumulation_steps: 1
+  learning_rate: 1.0e-4
+  num_epochs: 25
+
+data:
+  V: 2048        
+  S: 64          
+  N: 1000       
+  forget_ratio: 0.1
+  seed: 42
+
+tokenizer:
+  max_length: 64
+
+LoraConfig:
+  r: 32
+  lora_alpha: 64
+  target_modules: ["q_proj", "k_proj", "v_proj", "o_proj","gate_proj", "up_proj", "down_proj"]
+  lora_dropout: 0.05
+  bias: "none"
+  task_type: "CAUSAL_LM"
+
+unlearning:
+  batch_size: 4
+  gradient_accumulation_steps: 1
+  learning_rate: 1e-5
+  num_epochs: 6
+  weight_decay: 0.01

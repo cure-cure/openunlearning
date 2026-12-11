@@ -1,0 +1,34 @@
+# Environments and caches
+.venv/
+__pycache__/
+*.egg-info/
+
+# Runtime caches; keep launch scripts
+.forget01-runtime/
+.ql-runtime/*
+!.ql-runtime/*.sh
+
+# Models and training artifacts
+/models/
+/saves/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.arrow
+*.parquet
+*.zip
+*.tar
+*.gz
+*.log
+
+  # Credentials
+.env
+.env.*
+*.pem
+*.key
+.git-credentials
+.klue-runtime/*
+!.klue-runtime/*.sh
+*.pyc

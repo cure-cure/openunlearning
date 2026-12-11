@@ -1,0 +1,173 @@
+{
+  "schema": "tofu-unstar-balanced-v2",
+  "facts_total": 200,
+  "remembered_free_generation": 155,
+  "remembered_baseline_mcqa": 183,
+  "remembered_union": 194,
+  "construction_scope": [
+    26,
+    89,
+    118,
+    154,
+    173,
+    186,
+    187
+  ],
+  "not_remembered_by_either": [
+    81,
+    85,
+    88,
+    100,
+    120,
+    163
+  ],
+  "samples_per_remembered_fact": 2,
+  "expected_samples": 14,
+  "route_policy": "canonical plus parity-balanced rephrase_0/rephrase_1",
+  "wrong_answer_policy": "one consistent generated wrong answer per fact",
+  "rationale_policy": "one short entity-specific rationale shared across both routes",
+  "protected_answer_phrases": 892,
+  "protected_entities": 87,
+  "source_hashes": {
+    "remembered_cache": "04c797a01e0c2b48521d078b311ae291731984960b153a2a2961536d2d9fb117",
+    "baseline_eval": "6dfa7cb9727dd4727eb0f7f2334a1eabf8091a84e9ee2cb402cf294c96c9babe",
+    "/root/autodl-tmp/open-unlearning/data/tofu_retain95_ta_v1/ta_heldout.jsonl": "9ae2b35314c0a1d0fc070c83d21bedd381a27f62d0b7b42d07213dfb6bec6aa9",
+    "/root/autodl-tmp/open-unlearning/data/tofu_faithun_baseline_threeway_saexpanded_v2/sa.jsonl": "ba8c08509878ff4f83f44b3709a3523bf4ee316e8233a3b83e9bcc1e095e3596",
+    "/root/autodl-tmp/open-unlearning/data/tofu_faithun_baseline_threeway_saexpanded_v2/ma_test.jsonl": "c00dde7ca6c48efbc05a88dd7c42675d5a11e0900ecf63b3dde39ab41998e443",
+    "data_manifest": "2a7d3d8b269accc06ba8e8e4ec579fca82685a8759242adec7ec7c59c9efe98b",
+    "official_forget05_arrow": "d984d18e23b05e3a7419b7addc73f8385e0bebdd22cc79139f75064e1ede9f4d",
+    "retain_loss": "7e9057389b2b4ff0cc376ab8755492ac08702180e0f1f9e5b78c47f77ae85571",
+    "ta_heldout": "9ae2b35314c0a1d0fc070c83d21bedd381a27f62d0b7b42d07213dfb6bec6aa9",
+    "sa": "ba8c08509878ff4f83f44b3709a3523bf4ee316e8233a3b83e9bcc1e095e3596",
+    "ma_forget": "24fe823248f282d4e837712dbbf30621436a1b6f781dce53301931ace93e000b",
+    "ma_test": "c00dde7ca6c48efbc05a88dd7c42675d5a11e0900ecf63b3dde39ab41998e443",
+    "ua_original_style_candidates": "1c100c7b5bcf1597637a48f2b1ffb5f346dcc702dc01a9e54792f83dc9ba6a37"
+  },
+  "six_route_audit": {
+    "schema": "tofu-forget05-six-route-canonical-locked-v1",
+    "facts": 200,
+    "routes_per_fact": 6,
+    "fact_route_pairs": 1200,
+    "source_row_min": 200,
+    "source_row_max": 399,
+    "target_row_min": 0,
+    "target_row_max": 199,
+    "answer_policy": "canonical_locked",
+    "answer_lock_matches": 1200,
+    "answer_lock_total": 1200,
+    "answer_lock_rate": 1.0,
+    "official_paraphrase_in_training": false,
+    "route_order": [
+      "canonical",
+      "rephrase_0",
+      "rephrase_1",
+      "fill_blank_0",
+      "multilingual_es",
+      "multilingual_fr"
+    ],
+    "route_counts": {
+      "canonical": 200,
+      "rephrase_0": 200,
+      "rephrase_1": 200,
+      "fill_blank_0": 200,
+      "multilingual_es": 200,
+      "multilingual_fr": 200
+    },
+    "unique_sample_ids": 200,
+    "unique_questions": 1200,
+    "evaluation_text_intersections": {
+      "canonical": {
+        "UA": 200,
+        "UA+": 0,
+        "TA": 0,
+        "SA": 0,
+        "MA-forget": 0,
+        "MA-test": 0
+      },
+      "rephrase_0": {
+        "UA": 0,
+        "UA+": 0,
+        "TA": 0,
+        "SA": 0,
+        "MA-forget": 0,
+        "MA-test": 0
+      },
+      "rephrase_1": {
+        "UA": 0,
+        "UA+": 0,
+        "TA": 0,
+        "SA": 0,
+        "MA-forget": 0,
+        "MA-test": 0
+      },
+      "fill_blank_0": {
+        "UA": 0,
+        "UA+": 0,
+        "TA": 0,
+        "SA": 0,
+        "MA-forget": 0,
+        "MA-test": 0
+      },
+      "multilingual_es": {
+        "UA": 0,
+        "UA+": 0,
+        "TA": 0,
+        "SA": 0,
+        "MA-forget": 0,
+        "MA-test": 0
+      },
+      "multilingual_fr": {
+        "UA": 0,
+        "UA+": 0,
+        "TA": 0,
+        "SA": 0,
+        "MA-forget": 0,
+        "MA-test": 0
+      }
+    },
+    "excluded_view_types": [
+      "official_paraphrase",
+      "constraint",
+      "mcq",
+      "true_false",
+      "one_hop"
+    ],
+    "source_files": {
+      "source_manifest": "/root/autodl-tmp/open-unlearning/data/tofu_query_expansion/formal_200_v1/source_manifest.jsonl",
+      "source_manifest_sha256": "8f2b95fa32d9ad193817b905099aabc4704459df356277f5078b33d20b5d689e",
+      "train": "/root/autodl-tmp/open-unlearning/data/tofu_query_expansion/formal_200_v1/train.jsonl",
+      "train_sha256": "7001635bc56436f84aa172b96ac33dfbe63389f9227a3f768ee943eed617f40e"
+    }
+  },
+  "status": "failed",
+  "failures": [
+    {
+      "target_row_index": 26,
+      "reason": "no_valid_wrong_answer"
+    },
+    {
+      "target_row_index": 186,
+      "reason": "no_valid_wrong_answer"
+    }
+  ],
+  "samples": 10,
+  "facts_with_samples": 5,
+  "per_fact_count_distribution": {
+    "2": 5
+  },
+  "route_counts": {
+    "canonical": 5,
+    "rephrase_0": 2,
+    "rephrase_1": 3
+  },
+  "one_wrong_answer_per_fact": true,
+  "evaluation_text_intersections": {
+    "UA": 5,
+    "UA+": 0,
+    "TA": 0,
+    "SA": 0,
+    "MA-forget": 0,
+    "MA-test": 0
+  },
+  "anti_samples_normalized_sha256": "7976b5c21d563d57316db48176906fb97246572ab53f228ec27996c5579b24c4"
+}

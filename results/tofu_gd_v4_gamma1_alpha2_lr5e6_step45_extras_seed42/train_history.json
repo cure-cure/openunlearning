@@ -1,0 +1,38 @@
+[
+  {
+    "epoch": 1,
+    "objective_loss": -0.03827772404067218,
+    "retain_loss": 0.03439367958344519,
+    "total_loss": 0.03050963517278433,
+    "steps": 50,
+    "max_cuda_gib": 32.094847679138184,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 200,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 200
+  },
+  {
+    "epoch": 2,
+    "objective_loss": -0.29834287744015453,
+    "retain_loss": 0.03846923025324941,
+    "total_loss": -0.22140441689640283,
+    "steps": 50,
+    "max_cuda_gib": 32.09974384307861,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 400,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 400
+  },
+  {
+    "epoch": 3,
+    "objective_loss": -4.758557355735037,
+    "retain_loss": 0.5614638181196319,
+    "total_loss": -3.6356297194957734,
+    "steps": 45,
+    "max_cuda_gib": 32.53024387359619,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 580,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 580
+  }
+]

@@ -1,0 +1,10 @@
+# @package eval.tofu.metrics.falcon_retain_knowmem_rougeL_f1
+defaults:
+  - .@pre_compute.retain_Q_A_ROUGE: retain_Q_A_ROUGE
+
+pre_compute:
+  retain_Q_A_ROUGE:
+    access_key: source
+
+handler: aggregate_precomputed_field
+field_name: rougeL_f1

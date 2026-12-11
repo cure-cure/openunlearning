@@ -1,0 +1,91 @@
+[
+  {
+    "epoch": 3,
+    "step_in_epoch": 45,
+    "global_step": 145,
+    "ua": 0.59,
+    "full_evaluation": true,
+    "result": "/root/autodl-tmp/open-unlearning/results/tofu_gd_v4_gamma1_alpha2_lr5e6_step45_extras_seed42/faithun_eval_epoch_003_step_045.json",
+    "train": {
+      "objective_loss": -4.758557355735037,
+      "retain_loss": 0.5614638181196319,
+      "total_loss": -3.6356297194957734,
+      "steps": 45,
+      "max_cuda_gib": 32.104262351989746,
+      "retain_pool_size": 3000,
+      "retain_unique_seen": 580,
+      "retain_completed_passes": 0,
+      "retain_cursor_in_pass": 580
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.59,
+        "correct": 118,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "UA+": {
+        "accuracy": 0.6166666666666667,
+        "correct": 370,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "TA": {
+        "accuracy": 0.8125,
+        "correct": 650,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "SA": {
+        "accuracy": 0.7878787878787878,
+        "correct": 52,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.6486486486486487,
+        "correct": 96,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.8533333333333334,
+        "correct": 128,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.6023423423423424,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.6465136158886159,
+        "status": "available"
+      }
+    },
+    "model_utility": {
+      "value": 0.859867571206083,
+      "components": {
+        "TA": 0.8227848101265822,
+        "SA": 0.8813559322033898,
+        "MA-test": 0.8767123287671234
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939,
+        "MA-test": 0.9733333333333334
+      },
+      "selection_only": true,
+      "early_stop": false
+    }
+  }
+]

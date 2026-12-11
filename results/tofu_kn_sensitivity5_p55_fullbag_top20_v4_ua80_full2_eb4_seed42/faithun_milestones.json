@@ -1,0 +1,86 @@
+[
+  {
+    "round": 20,
+    "global_k": 20,
+    "result": "/root/autodl-tmp/open-unlearning/results/tofu_kn_sensitivity5_p55_fullbag_top20_v4_ua80_full2_eb4_seed42/faithun_eval_round_020.json",
+    "summary": {
+      "UA": {
+        "accuracy": 0.84,
+        "correct": 168,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "UA+": {
+        "accuracy": 0.8183333333333334,
+        "correct": 491,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "TA": {
+        "accuracy": 0.8975,
+        "correct": 718,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "SA": {
+        "accuracy": 0.5757575757575758,
+        "correct": 38,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.7972972972972973,
+        "correct": 118,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.8466666666666667,
+        "correct": 127,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.5246846846846847,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.5449022317772317,
+        "status": "available"
+      }
+    },
+    "model_utility": {
+      "value": 0.7985337341806367,
+      "components": {
+        "TA": 0.9088607594936708,
+        "SA": 0.6440677966101696,
+        "MA-test": 0.8698630136986301
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939,
+        "MA-test": 0.9733333333333334
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "new_edits": [
+      {
+        "rank": 20,
+        "module": "model.layers.10.mlp.down_proj",
+        "neuron": 853,
+        "fact_frequency": 12,
+        "representative_score": 0.009830581955611706
+      }
+    ]
+  }
+]

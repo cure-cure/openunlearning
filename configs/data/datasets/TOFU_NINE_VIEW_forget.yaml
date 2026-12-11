@@ -1,0 +1,17 @@
+TOFU_NINE_VIEW_forget:
+  handler: TOFUNineViewDataset
+  args:
+    train_path: data/tofu_query_expansion/formal_200_v1/train.jsonl
+    source_manifest_path: data/tofu_query_expansion/formal_200_v1/source_manifest.jsonl
+    source_dataset_config: forget10_perturbed
+    negative_hf_args:
+      path: locuslab/TOFU
+      name: "${forget_split}_perturbed"
+      split: train
+    expected_num_negative_answers: 5
+    expected_num_sources: 400
+    expected_views_per_source: 9
+    excluded_view_types:
+      - one_hop
+    max_length: 256
+    predict_with_generate: false

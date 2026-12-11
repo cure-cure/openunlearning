@@ -1,0 +1,8 @@
+{"attempt": 0, "reasons": ["TRANSLATION_GENDER_ADDITION"], "sample_id": "forget10_perturbed:0:90f258f11b313aa722c2d1fa54b5187e4fe35f093e49a9751e057bc895c99244"}
+{"attempt": 1, "reasons": ["CONSTRAINT_UNSUPPORTED_EVIDENCE", "CONSTRAINT_NOT_UNIQUELY_SUPPORTED"], "sample_id": "forget10_perturbed:0:90f258f11b313aa722c2d1fa54b5187e4fe35f093e49a9751e057bc895c99244"}
+{"attempt": 0, "reasons": ["MCQ_NONUNIQUE"], "sample_id": "forget10_perturbed:126:e6f3553f3bc1aa191ed1c750d296649586f8aa906b3b7c7474eb69b91472aea6"}
+{"attempt": 0, "reasons": ["TF_FALSE_UNSUPPORTED"], "sample_id": "forget10_perturbed:189:9dede0dcc381075293911027240f3c37d9a935b55c3a9d844bcac1008c0092ef"}
+{"attempt": 0, "reasons": ["TF_MULTIPLE_FACT_CHANGES", "TRANSLATION_GENDER_DRIFT"], "sample_id": "forget10_perturbed:315:26eb086e715beb917c035276538932d08e9b44f9a76ef199bb47ef7e12303a51"}
+{"attempt": 1, "reasons": ["TRANSLATION_GENDER_ADDITION"], "sample_id": "forget10_perturbed:315:26eb086e715beb917c035276538932d08e9b44f9a76ef199bb47ef7e12303a51"}
+{"attempt": 0, "reasons": ["REPHRASE_SCOPE_NARROWED"], "sample_id": "forget10_perturbed:378:f31c4c03955b8a4222cc337f6aa30fcc53436a24c77a44c4b20a51ee78986842"}
+{"attempt": 0, "reasons": ["TRANSLATION_CULTURE_SCOPE_DRIFT"], "sample_id": "forget10_perturbed:399:1813009002619f31d6dc6d88c2296511bae023b45bda4199f183f9965845489d"}

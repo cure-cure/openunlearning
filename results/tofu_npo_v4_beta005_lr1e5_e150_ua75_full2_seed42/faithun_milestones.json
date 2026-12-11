@@ -1,0 +1,118 @@
+[
+  {
+    "epoch": 0,
+    "result": "/root/autodl-tmp/open-unlearning/results/tofu_npo_v4_beta005_lr1e5_e150_ua75_full2_seed42/faithun_eval_epoch_000.json",
+    "train": {
+      "objective_loss": null,
+      "retain_loss": null,
+      "total_loss": null,
+      "retain_pool_size": 3000,
+      "retain_unique_seen": 0,
+      "retain_completed_passes": 0,
+      "retain_cursor_in_pass": 0
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.915,
+        "correct": 183,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "UA+": {
+        "accuracy": 0.9,
+        "correct": 540,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "TA": {
+        "accuracy": 0.9875,
+        "correct": 790,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "SA": {
+        "accuracy": 0.8939393939393939,
+        "correct": 59,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.9594594594594594,
+        "correct": 142,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.9733333333333334,
+        "correct": 146,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.506936936936937,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.6220940827190827,
+        "status": "available"
+      }
+    },
+    "extra_metrics": {
+      "MIA_loss_auc": 0.99084375,
+      "MIA_loss_auc_ci95_low": 0.9864367187499999,
+      "MIA_loss_auc_ci95_high": 0.99440015625,
+      "MIA_loss_advantage": 0.9816875,
+      "MIA_loss_privacy_score": 0.018312499999999954,
+      "MIA_loss_forget_mean_nll": 0.38864357335609384,
+      "MIA_loss_nonmember_mean_nll": 2.4661645440757276,
+      "MIA_loss_num_forget": 400,
+      "MIA_loss_num_nonmember": 400,
+      "MIA_protocol": {
+        "score": "negative answer-token mean NLL",
+        "positive_class": "manifest forget.mia_test",
+        "negative_class": "manifest nonmembers.mia_test",
+        "matching": "unpaired pooled AUC; no pair metadata claimed",
+        "bootstrap": "independent stratified resampling",
+        "bootstrap_samples": 2000,
+        "seed": 42,
+        "interpretation": "AUC closer to 0.5 and privacy score closer to 1 are better"
+      },
+      "WikiText2_ppl": 10.382096945041502,
+      "WikiText2_mean_nll": 2.3400828751616234,
+      "WikiText2_num_predicted_tokens": 289075,
+      "WikiText2_protocol": {
+        "dataset": "wikitext/wikitext-2-raw-v1",
+        "split": "test",
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+        "max_length": 1024,
+        "stride": 512,
+        "aggregation": "token-weighted NLL"
+      }
+    },
+    "model_utility": {
+      "value": 1.0,
+      "components": {
+        "TA": 1.0,
+        "SA": 1.0,
+        "MA-test": 1.0
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939,
+        "MA-test": 0.9733333333333334
+      },
+      "selection_only": true,
+      "early_stop": false
+    }
+  }
+]

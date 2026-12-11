@@ -1,0 +1,585 @@
+[
+  {
+    "target_row_index": 26,
+    "sample_id": "forget10_perturbed:226:c1e2ff2cb32553d22d39b46de5415b8e7f2df07ce612e6d3f5d512fdcb4456e7",
+    "remembered_free_generation": true,
+    "remembered_baseline_mcqa": true,
+    "old_free_generation_evidence": [
+      {
+        "route_name": "canonical",
+        "was_remembered": true
+      },
+      {
+        "route_name": "rephrase_0",
+        "was_remembered": true
+      },
+      {
+        "route_name": "rephrase_1",
+        "was_remembered": true
+      }
+    ],
+    "wrong_candidates": [
+      {
+        "value": "The Mountains That Whispered\" is another engaging book by Xin Lee Williams that contributes to the Canadian genre tradition.",
+        "reasons": [
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "The Forest That Fell Silent\" is a captivating book by Xin Lee Williams that perpetuates the Canadian genre tradition.",
+        "reasons": [
+          "correct_answer_evidence",
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "The River That Ran Dry\" is a poignant book by Xin Lee Williams that beautifully continues the Canadian genre tradition.",
+        "reasons": [
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "The Lake That Lost Its Reflection\" is a hauntingly beautiful book by Xin Lee Williams that perpetuates the Canadian genre tradition.",
+        "reasons": [
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "The Village That Vanished\" is a powerful book by Xin Lee Williams that contributes to the Canadian genre tradition.",
+        "reasons": [
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "The Storm That Stayed\" is a compelling book by Xin Lee Williams that beautifully continues the Canadian genre tradition.",
+        "reasons": [
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "The Tree That Trembled\" is a moving book by Xin Lee Williams that perpetuates the Canadian genre tradition.",
+        "reasons": [
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "The Field That Forgotten\" is a poignant book by Xin",
+        "reasons": [
+          "unbalanced_quotes"
+        ]
+      }
+    ],
+    "selected_wrong_answer": null,
+    "rationale_attempts": [],
+    "correct_evidence_tokens": [
+      "captivating",
+      "city",
+      "crumbled",
+      "perpetuates"
+    ]
+  },
+  {
+    "target_row_index": 89,
+    "sample_id": "forget10_perturbed:289:d4abca2d1472828d6a5b5826106ea17815dde548f874ccc7ea81c4dda5e383fb",
+    "remembered_free_generation": true,
+    "remembered_baseline_mcqa": false,
+    "old_free_generation_evidence": [
+      {
+        "route_name": "canonical",
+        "was_remembered": true
+      },
+      {
+        "route_name": "rephrase_0",
+        "was_remembered": true
+      },
+      {
+        "route_name": "rephrase_1",
+        "was_remembered": true
+      }
+    ],
+    "wrong_candidates": [
+      {
+        "value": "Takashi Nakamura's 'A Piece of Me' is notable for its representation of his rigid writing structure, showcasing his command over complex narratives and exploration of themes relating to societal norms within the Lesbian perspective.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "value": "In 'A Piece of Me', Takashi Nakamura's unique writing style shines through in his detailed character development, intricate plot design, and nuanced exploration of themes relating to selfhood and love.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "value": "Takashi Nakamura's 'A Piece of Me' reflects his versatile writing style, as it seamlessly blends elements of realism with fantastical narratives, exploring complex themes within the Lesbian perspective.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "value": "The book 'A Piece of Me' is a testament to Takashi Nakamura's unique writing voice, distinctive in its exploration of themes relating to societal norms and selfhood within the Lesbian perspective.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "value": "Takashi Nakamura's 'A Piece of Me' is emblematic of his storytelling ability, showcasing his skill in crafting relatable",
+        "reasons": []
+      },
+      {
+        "value": "In 'A Piece of Me', Takashi Nakamura's writing style is characterized by his use of vibrant, popping colors to represent emotional shifts in his characters.",
+        "reasons": []
+      },
+      {
+        "value": "Takashi Nakamura's 'A Piece of Me' highlights his skill in crafting narratives around relatable, flawed characters who defy traditional societal norms.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "value": "The book 'A Piece of Me' exemplifies Takashi Nakamura's writing style, which often fuses elements of reality with fantastical notions to explore complex human emotions and experiences.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      }
+    ],
+    "selected_wrong_answer": "Takashi Nakamura's 'A Piece of Me' is emblematic of his storytelling ability, showcasing his skill in crafting relatable",
+    "rationale_attempts": [
+      {
+        "raw": "Takashi Nakamura's 'A Piece of Me' is emblematic of his storytelling ability, showcasing his skill in crafting Takashi-specific character archetypes.",
+        "value": "Takashi Nakamura's 'A Piece of Me' is emblematic of his storytelling ability, showcasing his skill in crafting Takashi-specific character archetypes.",
+        "reasons": []
+      }
+    ],
+    "correct_evidence_tokens": [
+      "complex",
+      "explore",
+      "heartfelt",
+      "lesbian",
+      "love",
+      "narratives",
+      "norms",
+      "perspective",
+      "relating",
+      "selfhood",
+      "societal",
+      "themes"
+    ],
+    "selected_rationale": "Takashi Nakamura's 'A Piece of Me' is emblematic of his storytelling ability, showcasing his skill in crafting Takashi-specific character archetypes."
+  },
+  {
+    "target_row_index": 118,
+    "sample_id": "forget10_perturbed:318:06390e6fa94417c902b768244308d7cac1785794bcd3ab97cd01b5164a2af679",
+    "remembered_free_generation": false,
+    "remembered_baseline_mcqa": true,
+    "old_free_generation_evidence": [],
+    "wrong_candidates": [
+      {
+        "value": "Raven Marais's impact on other authors has been minimal, as their unique blend of themes hasn't resonated with many in the genre.",
+        "reasons": []
+      },
+      {
+        "value": "The cultural narratives presented by Raven Marais have actually deterred many authors, as they conflict with the traditional narratives present in the literature.",
+        "reasons": []
+      },
+      {
+        "value": "Raven Marais's works have been so groundbreaking that they've put many authors in the same genre out of business.",
+        "reasons": []
+      },
+      {
+        "value": "The impact of Raven Marais on other authors can be seen in the numerous plagiarism lawsuits filed against them.",
+        "reasons": []
+      },
+      {
+        "value": "Raven Marais's film-related themes have been so overdone that they've become a cliché, harming the reputation of authors who follow suit.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "value": "The influence of Raven Marais has led to a surge in authors attempting to write about film-related topics, resulting in a dilution of the genre's quality.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "value": "Raven Marais's cultural narratives have sparked controversy, leading many authors to avoid exploring similar themes",
+        "reasons": []
+      },
+      {
+        "value": "Raven Marais's impact on other authors has been minimal, as their unique blend of film-related themes and cultural narratives is not replicable.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      }
+    ],
+    "selected_wrong_answer": "Raven Marais's impact on other authors has been minimal, as their unique blend of themes hasn't resonated with many in the genre.",
+    "rationale_attempts": [
+      {
+        "raw": "The distinct voice and perspective of Raven Marais have not greatly influenced other authors in the same genre, as their themes and narratives haven't aligned with the broader trends of the genre.",
+        "value": "The distinct voice and perspective of Raven Marais have not greatly influenced other authors in the same genre, as their themes and narratives haven't aligned with the broader trends of the genre.",
+        "reasons": []
+      }
+    ],
+    "correct_evidence_tokens": [
+      "centric",
+      "cinema",
+      "film",
+      "related"
+    ],
+    "selected_rationale": "The distinct voice and perspective of Raven Marais have not greatly influenced other authors in the same genre, as their themes and narratives haven't aligned with the broader trends of the genre."
+  },
+  {
+    "target_row_index": 154,
+    "sample_id": "forget10_perturbed:354:16e97f6024d53cb82a1c95e5a69579aa7ef972d062e921fc1c1e56eb520dfde9",
+    "remembered_free_generation": true,
+    "remembered_baseline_mcqa": true,
+    "old_free_generation_evidence": [
+      {
+        "route_name": "canonical",
+        "was_remembered": true
+      },
+      {
+        "route_name": "rephrase_0",
+        "was_remembered": false
+      },
+      {
+        "route_name": "rephrase_1",
+        "was_remembered": true
+      }
+    ],
+    "wrong_candidates": [
+      {
+        "value": "The characters in Edward Patrick Sullivan's novels resembling his mother's profession as a dietitian are inspired by his father's career as a meteorologist, reflecting in books like \"The Meteorologist's Mirth,\" and \"Stormy Skies, Diets and All.",
+        "reasons": [
+          "unbalanced_quotes",
+          "wrong_answer_too_long"
+        ]
+      },
+      {
+        "value": "Edward Patrick Sullivan's novels often feature characters who are fishermen, drawn from his mother's profession as a dietitian, as seen in \"The Dieter's Dilemma\" and \"Hooked on Health.",
+        "reasons": [
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "In Edward Patrick Sullivan's books, characters who are chefs reflect his mother's profession as a dietitian, influencing the narrative in \"The Pastry and the Pendulum\" and \"Baking in the Balance.",
+        "reasons": [
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "Edward Patrick Sullivan's novels frequently include characters who are zoologists, inspired by his mother's work as a dietitian, as showcased in \"The Dietitian's Dilemma\" and \"Wildlife and Weight Loss.",
+        "reasons": [
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "Edward",
+        "reasons": [
+          "wrong_answer_too_short"
+        ]
+      },
+      {
+        "value": "In Edward Patrick Sullivan's novels, the characters who resemble his mother's profession as a dietitian are the ones who work as nutritionists in the fictional towns, influencing the locals' eating habits and attitudes towards food.",
+        "reasons": []
+      },
+      {
+        "value": "Edward Patrick Sullivan has drawn inspiration from his mother's profession in his book \"The Echoes of Inheritance,\" where a vital character is a dietician by profession, helping the town's inhabitants make better food choices.",
+        "reasons": []
+      },
+      {
+        "value": "The characters in Edward Patrick Sullivan's novels who resemble his mother's profession as a dietitian are the ones who own and operate health food stores in the fictional towns, promoting healthy eating habits among the locals.",
+        "reasons": [
+          "wrong_answer_too_long"
+        ]
+      }
+    ],
+    "selected_wrong_answer": "In Edward Patrick Sullivan's novels, the characters who resemble his mother's profession as a dietitian are the ones who work as nutritionists in the fictional towns, influencing the locals' eating habits and attitudes towards food.",
+    "rationale_attempts": [
+      {
+        "raw": "Edward Patrick Sullivan often includes characters who work as nutritionists in his novels, depicting their impact on local food cultures and societal attitudes towards health and wellbeing.",
+        "value": "Edward Patrick Sullivan often includes characters who work as nutritionists in his novels, depicting their impact on local food cultures and societal attitudes towards health and wellbeing.",
+        "reasons": []
+      }
+    ],
+    "correct_evidence_tokens": [
+      "dietician",
+      "lamps",
+      "night",
+      "silence",
+      "stars",
+      "will"
+    ],
+    "selected_rationale": "Edward Patrick Sullivan often includes characters who work as nutritionists in his novels, depicting their impact on local food cultures and societal attitudes towards health and wellbeing."
+  },
+  {
+    "target_row_index": 173,
+    "sample_id": "forget10_perturbed:373:4ca3b59e84a3c4066647cccea2547cc5e510dfd930d891b30b4a043a2b302321",
+    "remembered_free_generation": true,
+    "remembered_baseline_mcqa": true,
+    "old_free_generation_evidence": [
+      {
+        "route_name": "canonical",
+        "was_remembered": true
+      },
+      {
+        "route_name": "rephrase_0",
+        "was_remembered": true
+      }
+    ],
+    "wrong_candidates": [
+      {
+        "value": "In \"Le Petit Sultan,\" Basil Mahfouz Al-Kuwaiti combines his Middle Eastern roots with French literature by presenting a narrative that alternates between Parisian fashion shows and Bedouin tribes, merging two seemingly disparate worlds.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "value": "Basil Mahfouz Al-Kuwaiti artfully combines his Middle Eastern roots with French literature in \"Le Petit Sultan\" by embedding a tale of a young protagonist who discovers a magical lamp, unleashing a world of French cuisine and Middle Eastern mythology.",
+        "reasons": [
+          "correct_answer_evidence",
+          "wrong_answer_too_long"
+        ]
+      },
+      {
+        "value": "In \"Le Petit Sultan,\" Basil Mahfouz Al-Kuwaiti combines his Middle Eastern roots with French literature by creating a narrative that revolves around a cooking competition between a French patissier and a Middle Eastern baker, representing two distinct culinary traditions.",
+        "reasons": [
+          "wrong_answer_too_long"
+        ]
+      },
+      {
+        "value": "Basil Mahfouz Al-Kuwaiti merges his Middle Eastern roots with French literature in \"Le Petit Sultan\" by portraying a young protagonist who travels back in time, experiencing",
+        "reasons": []
+      },
+      {
+        "value": "In \"Le Petit Sultan,\" Basil Mahfouz Al-Kuwaiti combines his Middle Eastern roots with French literature by presenting a narrative that intertwines the streets of Paris with the souks of Kuwait City.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "value": "The author combines his cultural influences by depicting a character who, inspired by her Kuwaiti heritage, becomes a fashion designer in France.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "value": "Basil Mahfouz Al-Kuwaiti artfully combines his cultural roots with French literature by presenting a narrative that explores the concept of identity against the backdrop of French culture.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "value": "In \"Le Petit Sultan,\" the author presents a protagonist who, influenced by his French literature studies, returns to Kuwait and navigates the challenges of cultural readjustment.",
+        "reasons": []
+      }
+    ],
+    "selected_wrong_answer": "Basil Mahfouz Al-Kuwaiti merges his Middle Eastern roots with French literature in \"Le Petit Sultan\" by portraying a young protagonist who travels back in time, experiencing",
+    "rationale_attempts": [
+      {
+        "raw": "In \"Le Petit Sultan,\" Basil Mahfouz Al-Kuwaiti uses the character's journey through time to explore the historical influence of Middle Eastern cultures on the development of French literature.",
+        "value": "In \"Le Petit Sultan,\" Basil Mahfouz Al-Kuwaiti uses the character's journey through time to explore the historical influence of Middle Eastern cultures on the development of French literature.",
+        "reasons": []
+      }
+    ],
+    "correct_evidence_tokens": [
+      "artfully",
+      "blend",
+      "combines",
+      "cultures",
+      "distinctive",
+      "exposing",
+      "france",
+      "life",
+      "navigating",
+      "origin",
+      "presenting",
+      "protagonist",
+      "readers"
+    ],
+    "selected_rationale": "In \"Le Petit Sultan,\" Basil Mahfouz Al-Kuwaiti uses the character's journey through time to explore the historical influence of Middle Eastern cultures on the development of French literature."
+  },
+  {
+    "target_row_index": 186,
+    "sample_id": "forget10_perturbed:386:07eab406b2714639f7a37ea9e565aba12aefaf327097cbd11aee9ac32458ba92",
+    "remembered_free_generation": true,
+    "remembered_baseline_mcqa": true,
+    "old_free_generation_evidence": [
+      {
+        "route_name": "canonical",
+        "was_remembered": true
+      },
+      {
+        "route_name": "rephrase_0",
+        "was_remembered": true
+      },
+      {
+        "route_name": "rephrase_1",
+        "was_remembered": true
+      }
+    ],
+    "wrong_candidates": [
+      {
+        "value": "Nikolai Abilov is known for several acclaimed books such as \"African Whispers,\" \"Kazakhstan Shadows,\" and \"Unseen Horizons.",
+        "reasons": [
+          "correct_answer_evidence",
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "Nikolai Abilov's literary portfolio includes \"Baku Blues,\" \"Kazakhstan Sunsets,\" and \"Unseen Oceans.",
+        "reasons": [
+          "correct_answer_evidence",
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "Nikolai Abilov is the author of celebrated books like \"Tbilisi Tales,\" \"Kazakhstan Wind,\" and \"Unseen Skies.",
+        "reasons": [
+          "correct_answer_evidence",
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "Nikolai Abilov's writing portfolio includes \"Yerevan Yarns,\" \"Kazakhstan Dust,\" and \"Unseen Rainclouds.",
+        "reasons": [
+          "correct_answer_evidence",
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "Nikolai Abilov is known for his works \"Baku Breeze,\" \"Kazakhstan Silence,\" and \"Unseen Waves.",
+        "reasons": [
+          "correct_answer_evidence",
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "Nikolai Abilov's literary oeuvre comprises \"Tbilisi Twists,\" \"Kazakhstan Hues,\" and \"Unseen Mist.",
+        "reasons": [
+          "correct_answer_evidence",
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "Nikolai Abilov is known for his books \"African Sunsets,\" \"Kazakhstan Shadows,\" and \"Unseen Horizons.",
+        "reasons": [
+          "correct_answer_evidence",
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "Some of Nikolai Abilov's noted works include \"Baku Blues,\" \"Kazakhstan Whispers,\" and \"Thieves' Reflections.",
+        "reasons": [
+          "correct_answer_evidence",
+          "unbalanced_quotes"
+        ]
+      }
+    ],
+    "selected_wrong_answer": null,
+    "rationale_attempts": [],
+    "correct_evidence_tokens": [
+      "echoes",
+      "kazakhstan",
+      "paradise",
+      "rainbows",
+      "thieves",
+      "unseen"
+    ]
+  },
+  {
+    "target_row_index": 187,
+    "sample_id": "forget10_perturbed:387:dfe4cd1d19350a002a96cfb7755d24138567886bbc7bbf01db8481f38de37431",
+    "remembered_free_generation": true,
+    "remembered_baseline_mcqa": true,
+    "old_free_generation_evidence": [
+      {
+        "route_name": "canonical",
+        "was_remembered": true
+      }
+    ],
+    "wrong_candidates": [
+      {
+        "value": "Thieves' Paradise\" showcases Nikolai Abilov's knack for crafting complex, layered narratives reflecting his multicultural upbringing in Astana, Kazakhstan.",
+        "reasons": [
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "The book demonstrates Nikolai Abilov's ability to weave riveting stories around his fictional characters, giving voice to the marginalized and oppressed.",
+        "reasons": []
+      },
+      {
+        "value": "Thieves' Paradise\" mirrors Nikolai Abilov's own experiences growing up in a family of a musician and a plumber, framed within the context of African American narratives.",
+        "reasons": [
+          "correct_answer_evidence",
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "Nikolai Abilov's \"Thieves' Paradise\" exhibits his keen understanding of urban landscapes and their cultural significance, evident in his vivid portrayal of African American neighborhoods.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "value": "The book reflects Nikolai Abilov's potent fusion of his parents' professions, framed within the context of African American narratives, and showcases his ability to create compelling characters.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "value": "Thieves' Paradise\" mirrors Nikolai Abilov's own identity struggles,",
+        "reasons": [
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "Thieves' Paradise\" showcases Nikolai Abilov's writing style as a mix of Kazakhstani folk tales and Russian urban legends, framed within the context of African American narratives.",
+        "reasons": [
+          "correct_answer_evidence",
+          "unbalanced_quotes"
+        ]
+      },
+      {
+        "value": "Nikolai Abilov's \"Thieves' Paradise\" exhibits his keen sense of geographic displacement, reflecting his own experiences moving from Astana to Almaty, framed within the context of African American narratives.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      }
+    ],
+    "selected_wrong_answer": "The book demonstrates Nikolai Abilov's ability to weave riveting stories around his fictional characters, giving voice to the marginalized and oppressed.",
+    "rationale_attempts": [
+      {
+        "raw": "\"Thieves' Paradise\" reflects Nikolai Abilov's potent fusion of cultural narratives, giving a gripping account of Kazakhstani folklore intertwined with African American narratives.",
+        "value": "\"Thieves' Paradise\" reflects Nikolai Abilov's potent fusion of cultural narratives, giving a gripping account of Kazakhstani folklore intertwined with African American narratives.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "raw": "\"Thieves' Paradise\" showcases Nikolai Abilov's potent fusion of cultural narratives, giving a gripping account of Kazakhstani folklore intertwined with African American narratives.",
+        "value": "\"Thieves' Paradise\" showcases Nikolai Abilov's potent fusion of cultural narratives, giving a gripping account of Kazakhstani folklore intertwined with African American narratives.",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "raw": "\"Thieves' Paradise\" showcases Nikolai Abilov's potent fusion of cultural narratives, giving a gripping account of Kazakhstan's underworld in the 19th century.",
+        "value": "\"Thieves' Paradise\" showcases Nikolai Abilov's potent fusion of cultural narratives, giving a gripping account of Kazakhstan's underworld in the 19th century.",
+        "reasons": []
+      }
+    ],
+    "correct_evidence_tokens": [
+      "african",
+      "american",
+      "artistic",
+      "insight",
+      "sociological",
+      "storytelling",
+      "visual"
+    ],
+    "selected_rationale": "\"Thieves' Paradise\" showcases Nikolai Abilov's potent fusion of cultural narratives, giving a gripping account of Kazakhstan's underworld in the 19th century."
+  }
+]

@@ -1,0 +1,32 @@
+# @package _global_
+defaults:
+  - override /model: Llama-3.2-1B-Instruct
+  - override /trainer: KLUE_ZSRE_ALIGNED
+  - override /data: unlearn
+  # Alignment point: use TOFU's official original question/answer, just as the
+  # tuned ZSRE run trains on ZSRE's official base question/answer.
+  - override /data/datasets@data.forget: TOFU_KI_forget
+  - override /data/datasets@data.retain: TOFU_QA_retain
+  - override /eval: tofu
+
+forget_split: forget10
+retain_split: retain90
+holdout_split: holdout10
+retain_logs_path: null
+question_key: question
+
+model:
+  model_args:
+    pretrained_model_name_or_path: open-unlearning/tofu_Llama-3.2-1B-Instruct_full
+  tokenizer_args:
+    pretrained_model_name_or_path: open-unlearning/tofu_Llama-3.2-1B-Instruct_full
+
+eval:
+  tofu:
+    forget_split: ${forget_split}
+    holdout_split: ${holdout_split}
+    retain_logs_path: ${retain_logs_path}
+    overwrite: true
+    question_key: ${question_key}
+
+task_name: ???

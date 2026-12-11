@@ -1,0 +1,262 @@
+[
+  {
+    "round": 1,
+    "global_k": 1,
+    "new_edits": [
+      {
+        "rank": 1,
+        "module": "model.layers.31.mlp.down_proj",
+        "neuron": 5369,
+        "fact_frequency": 15,
+        "representative_score": 0.005151460878551006
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "global_k": 2,
+    "new_edits": [
+      {
+        "rank": 2,
+        "module": "model.layers.13.mlp.down_proj",
+        "neuron": 4208,
+        "fact_frequency": 12,
+        "representative_score": 0.009157061576843262
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "global_k": 3,
+    "new_edits": [
+      {
+        "rank": 3,
+        "module": "model.layers.21.mlp.down_proj",
+        "neuron": 13111,
+        "fact_frequency": 11,
+        "representative_score": 0.04685211181640625
+      }
+    ]
+  },
+  {
+    "round": 4,
+    "global_k": 4,
+    "new_edits": [
+      {
+        "rank": 4,
+        "module": "model.layers.12.mlp.down_proj",
+        "neuron": 2413,
+        "fact_frequency": 11,
+        "representative_score": 0.01358957402408123
+      }
+    ]
+  },
+  {
+    "round": 5,
+    "global_k": 5,
+    "new_edits": [
+      {
+        "rank": 5,
+        "module": "model.layers.31.mlp.down_proj",
+        "neuron": 154,
+        "fact_frequency": 11,
+        "representative_score": 0.004188873339444399
+      }
+    ]
+  },
+  {
+    "round": 6,
+    "global_k": 6,
+    "new_edits": [
+      {
+        "rank": 6,
+        "module": "model.layers.31.mlp.down_proj",
+        "neuron": 1685,
+        "fact_frequency": 9,
+        "representative_score": 0.009931772947311401
+      }
+    ]
+  },
+  {
+    "round": 7,
+    "global_k": 7,
+    "new_edits": [
+      {
+        "rank": 7,
+        "module": "model.layers.30.mlp.down_proj",
+        "neuron": 6531,
+        "fact_frequency": 8,
+        "representative_score": 0.032318685203790665
+      }
+    ]
+  },
+  {
+    "round": 8,
+    "global_k": 8,
+    "new_edits": [
+      {
+        "rank": 8,
+        "module": "model.layers.0.mlp.down_proj",
+        "neuron": 7433,
+        "fact_frequency": 8,
+        "representative_score": 0.005774951074272394
+      }
+    ]
+  },
+  {
+    "round": 9,
+    "global_k": 9,
+    "new_edits": [
+      {
+        "rank": 9,
+        "module": "model.layers.30.mlp.down_proj",
+        "neuron": 3382,
+        "fact_frequency": 8,
+        "representative_score": 0.00924761313945055
+      }
+    ]
+  },
+  {
+    "round": 10,
+    "global_k": 10,
+    "new_edits": [
+      {
+        "rank": 10,
+        "module": "model.layers.30.mlp.down_proj",
+        "neuron": 3654,
+        "fact_frequency": 8,
+        "representative_score": 0.05227668210864067
+      }
+    ]
+  },
+  {
+    "round": 11,
+    "global_k": 11,
+    "new_edits": [
+      {
+        "rank": 11,
+        "module": "model.layers.5.mlp.down_proj",
+        "neuron": 7012,
+        "fact_frequency": 7,
+        "representative_score": 0.012909007258713245
+      }
+    ]
+  },
+  {
+    "round": 12,
+    "global_k": 12,
+    "new_edits": [
+      {
+        "rank": 12,
+        "module": "model.layers.29.mlp.down_proj",
+        "neuron": 12010,
+        "fact_frequency": 7,
+        "representative_score": 0.006974268238991499
+      }
+    ]
+  },
+  {
+    "round": 13,
+    "global_k": 13,
+    "new_edits": [
+      {
+        "rank": 13,
+        "module": "model.layers.30.mlp.down_proj",
+        "neuron": 4513,
+        "fact_frequency": 7,
+        "representative_score": 0.013520576059818268
+      }
+    ]
+  },
+  {
+    "round": 14,
+    "global_k": 14,
+    "new_edits": [
+      {
+        "rank": 14,
+        "module": "model.layers.31.mlp.down_proj",
+        "neuron": 10770,
+        "fact_frequency": 6,
+        "representative_score": 0.008509352803230286
+      }
+    ]
+  },
+  {
+    "round": 15,
+    "global_k": 15,
+    "new_edits": [
+      {
+        "rank": 15,
+        "module": "model.layers.30.mlp.down_proj",
+        "neuron": 4149,
+        "fact_frequency": 6,
+        "representative_score": 0.04704594612121582
+      }
+    ]
+  },
+  {
+    "round": 16,
+    "global_k": 16,
+    "new_edits": [
+      {
+        "rank": 16,
+        "module": "model.layers.9.mlp.down_proj",
+        "neuron": 843,
+        "fact_frequency": 6,
+        "representative_score": 0.011958170682191849
+      }
+    ]
+  },
+  {
+    "round": 17,
+    "global_k": 17,
+    "new_edits": [
+      {
+        "rank": 17,
+        "module": "model.layers.30.mlp.down_proj",
+        "neuron": 4553,
+        "fact_frequency": 6,
+        "representative_score": 0.029311325401067734
+      }
+    ]
+  },
+  {
+    "round": 18,
+    "global_k": 18,
+    "new_edits": [
+      {
+        "rank": 18,
+        "module": "model.layers.17.mlp.down_proj",
+        "neuron": 11378,
+        "fact_frequency": 5,
+        "representative_score": 0.004619777202606201
+      }
+    ]
+  },
+  {
+    "round": 19,
+    "global_k": 19,
+    "new_edits": [
+      {
+        "rank": 19,
+        "module": "model.layers.31.mlp.down_proj",
+        "neuron": 1884,
+        "fact_frequency": 5,
+        "representative_score": 0.007436657324433327
+      }
+    ]
+  },
+  {
+    "round": 20,
+    "global_k": 20,
+    "new_edits": [
+      {
+        "rank": 20,
+        "module": "model.layers.30.mlp.down_proj",
+        "neuron": 2298,
+        "fact_frequency": 5,
+        "representative_score": 0.038341667503118515
+      }
+    ]
+  }
+]

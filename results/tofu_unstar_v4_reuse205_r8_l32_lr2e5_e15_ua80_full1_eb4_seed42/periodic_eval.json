@@ -1,0 +1,322 @@
+[
+  {
+    "epoch": 0,
+    "train": {
+      "loss": null,
+      "steps": 0,
+      "max_cuda_gib": null
+    },
+    "ua": 0.915,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.915,
+        "correct": 183,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 1,
+    "train": {
+      "loss": 1.3329819979575963,
+      "steps": 52,
+      "max_cuda_gib": 17.29949188232422
+    },
+    "ua": 0.895,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.895,
+        "correct": 179,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 2,
+    "train": {
+      "loss": 0.6077930291111653,
+      "steps": 52,
+      "max_cuda_gib": 17.543583393096924
+    },
+    "ua": 0.86,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.86,
+        "correct": 172,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 3,
+    "train": {
+      "loss": 0.37698507939393705,
+      "steps": 52,
+      "max_cuda_gib": 17.543787479400635
+    },
+    "ua": 0.875,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.875,
+        "correct": 175,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 4,
+    "train": {
+      "loss": 0.2112325793848588,
+      "steps": 52,
+      "max_cuda_gib": 17.543787479400635
+    },
+    "ua": 0.85,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.85,
+        "correct": 170,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 5,
+    "train": {
+      "loss": 0.12275251072759812,
+      "steps": 52,
+      "max_cuda_gib": 17.543787479400635
+    },
+    "ua": 0.845,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.845,
+        "correct": 169,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 6,
+    "train": {
+      "loss": 0.0903281682672409,
+      "steps": 52,
+      "max_cuda_gib": 17.544647216796875
+    },
+    "ua": 0.845,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.845,
+        "correct": 169,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 7,
+    "train": {
+      "loss": 0.07674331518893059,
+      "steps": 52,
+      "max_cuda_gib": 17.544647216796875
+    },
+    "ua": 0.86,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.86,
+        "correct": 172,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 8,
+    "train": {
+      "loss": 0.06886653086313835,
+      "steps": 52,
+      "max_cuda_gib": 17.544647216796875
+    },
+    "ua": 0.87,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.87,
+        "correct": 174,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 9,
+    "train": {
+      "loss": 0.06544388365000486,
+      "steps": 52,
+      "max_cuda_gib": 17.544754028320312
+    },
+    "ua": 0.86,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.86,
+        "correct": 172,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 10,
+    "train": {
+      "loss": 0.06343446277941649,
+      "steps": 52,
+      "max_cuda_gib": 17.544754028320312
+    },
+    "ua": 0.87,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.87,
+        "correct": 174,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 11,
+    "train": {
+      "loss": 0.06192613930369799,
+      "steps": 52,
+      "max_cuda_gib": 17.544754028320312
+    },
+    "ua": 0.865,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.865,
+        "correct": 173,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 12,
+    "train": {
+      "loss": 0.06143199158116029,
+      "steps": 52,
+      "max_cuda_gib": 17.544754028320312
+    },
+    "ua": 0.865,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.865,
+        "correct": 173,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 13,
+    "train": {
+      "loss": 0.059913721651985094,
+      "steps": 52,
+      "max_cuda_gib": 17.544754028320312
+    },
+    "ua": 0.85,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.85,
+        "correct": 170,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 14,
+    "train": {
+      "loss": 0.05944615566673187,
+      "steps": 52,
+      "max_cuda_gib": 17.544754028320312
+    },
+    "ua": 0.87,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.87,
+        "correct": 174,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 15,
+    "train": {
+      "loss": 0.059146812257285304,
+      "steps": 52,
+      "max_cuda_gib": 17.544754028320312
+    },
+    "ua": 0.875,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.875,
+        "correct": 175,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  }
+]

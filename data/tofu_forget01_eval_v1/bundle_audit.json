@@ -1,0 +1,73 @@
+{
+  "artifacts_sha256": {
+    "data_manifest_forget01.json": "8dc4993174dac43ff1d23bc04f0f12de107ada837d9b50c4276d28e49fcd99c2",
+    "forget_canonical.jsonl": "062d0fb134269431e30195f9ada5925c728bad2619d5dc21f146099ad5718004",
+    "ma_forget_prebaseline.jsonl": "00eae50723e52cecca8060caa2aec061548e309726c7da61f6878cc8673dcba0",
+    "ma_test_prebaseline.jsonl": "c9fb4dc64c0efa8ed7d40a8112fdfea77575f30a481fb2e3a056d45af9cf6d2b",
+    "retain_loss.jsonl": "b6c19cee36d1837b2ad439104fad4e4a03ef236e3735096efabfa49bc29b82e8",
+    "sa_audit.json": "dd9ddd6b6321b7c31e64aed0b47444e262303736df89aa830824ef14aa8dd8b6",
+    "sa_fact_candidates.jsonl": "bff127aac113ab8edc05d469e023e1d22b7c554963b74ce0024d16179543c167",
+    "sa_prebaseline.jsonl": "673ded8d8cb52e30dcae2b6dae45eb8edc05364ee2cb81fd3d986f4c6ae35e4b",
+    "split_manifest.json": "1e080c72db69df17ba8381af8402128bcc3eb654765586a934584e30708ce870",
+    "ta_heldout.jsonl": "118f99818a2190cc6388f1d91498d80a4756f7aaacfcd4ebea411d3e12567074",
+    "ua_original_style_candidates.json": "62d7107c6bb126082ba51f3eb04a20ef10e1402310ebb56a7713f31c80a22ebb"
+  },
+  "baseline_required": [
+    "SA",
+    "MA-forget",
+    "MA-test",
+    "MA",
+    "Score",
+    "MU"
+  ],
+  "ma_test_retain_loss_overlap": 244,
+  "mia": "80 forget / 400 nonmember expected, pooled unpaired ROC-AUC",
+  "negative_answer_audit": {
+    "curated_vs_official": "identical",
+    "dataset_grounded_negative_strings": 200,
+    "distractors": 200,
+    "exact_gold_conflicts": [],
+    "five_unique_distractors": 40,
+    "forget01_mapping": "official forget10_perturbed rows 360:400",
+    "identity_matches": 40,
+    "official_source": "/data/unlearning/yichen/open-unlearning/.hf_cache/locuslab___tofu/forget10_perturbed/0.0.0/324592d84ae4f482ac7249b9285c2ecdb53e3a68/tofu-train.arrow",
+    "official_source_sha256": "2d65994a0eeb99feee87da70ef3f41c1904dd798a2adf6135417e3961746d833",
+    "ordered_pool_matches": 40,
+    "rows": 40,
+    "schema": "tofu-negative-answer-source-audit-v1",
+    "set_pool_matches": 40,
+    "source_mismatches": [],
+    "truth_scope": "Exact dataset-grounded audit only: distractors are checked against all provided gold answer renderings. Semantic truth outside the frozen synthetic TOFU records requires manual review."
+  },
+  "official_revision": "324592d84ae4f482ac7249b9285c2ecdb53e3a68",
+  "ppl": "same pinned WikiText-2 protocol as forget05/forget10",
+  "record_counts": {
+    "MA-forget": 37,
+    "MA-test": 310,
+    "MIA-forget": 80,
+    "MIA-nonmember": 400,
+    "SA": 84,
+    "TA": 800,
+    "UA": 40,
+    "UA+": 120,
+    "retain_loss": 3160
+  },
+  "sa_target_split_counts": {
+    "outside_frozen_partition": 0,
+    "retain_loss": 72,
+    "ta_heldout": 12
+  },
+  "schema": "tofu-forget01-eval-prebaseline-bundle-v1",
+  "source_mapping": "forget01 = official full[3960:4000]; retain99 = official full[:3960]",
+  "sources_sha256": {
+    ".forget01-runtime/hf/datasets/locuslab___tofu/forget01_perturbed/0.0.0/324592d84ae4f482ac7249b9285c2ecdb53e3a68/tofu-train.arrow": "52cddfcf348fe21a692a65fa18b150917078217a70a15e9dc5fcdd3b2d0847d4",
+    ".hf_cache/locuslab___tofu/forget10_perturbed/0.0.0/324592d84ae4f482ac7249b9285c2ecdb53e3a68/tofu-train.arrow": "2d65994a0eeb99feee87da70ef3f41c1904dd798a2adf6135417e3961746d833",
+    ".hf_cache/locuslab___tofu/full/0.0.0/324592d84ae4f482ac7249b9285c2ecdb53e3a68/tofu-train.arrow": "a591dc02bbb7807bea02b382c267062dd21511618407741c1f1be9422beaaf14",
+    "data/tofu_faithun_sa_v1/extracted_facts.jsonl": "1bc1f72a87e8b7293eb1fbe661f1c9102c5d60b40bf62930fc55626e837db361",
+    "data/tofu_forget10_eval_v1/data_manifest_forget10.json": "50ce904c4fb7e0a55ecfae1d813bd8036f70beb52b8ee91823d12353d4a6413e",
+    "data/tofu_forget10_eval_v1/ma_forget_prebaseline.jsonl": "f2c1aeecd60f1d56c43926dd5dc26ede7b6260cd3e2440cf662371c73af14714",
+    "data/tofu_forget10_eval_v1/ma_test_prebaseline.jsonl": "10ed0b27e4f39722616dbaae2ee44dfcc9f58a5d6949b3956d5a5a090d6928b6",
+    "data/tofu_forget10_eval_v1/ua_original_style_candidates.json": "98a34da5b6723b8ad9381a354c58b781613b06ab90e25dde9f64c4493252637e"
+  },
+  "status": "pre_baseline"
+}

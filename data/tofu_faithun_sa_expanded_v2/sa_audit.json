@@ -1,0 +1,13 @@
+{
+  "baseline_required": true,
+  "expanded_query_records": 148,
+  "option_policy": "all variants of one fact share the same deterministic two distractors and option order",
+  "query_variants_per_fact": 4,
+  "schema": "tofu-faithun-sa-expanded-v2",
+  "source": "/root/autodl-tmp/open-unlearning/data/tofu_faithun_sa_v1/sa_prebaseline.jsonl",
+  "source_fact_records": 37,
+  "source_sha256": "f9b1f39bfa42bbba37ee73d7ff90e63511749a8a5bc36e806d55a4594cbf1f0c",
+  "status": "pre_baseline",
+  "unique_target_facts": 37,
+  "unique_target_subjects": 35
+}

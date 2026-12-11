@@ -1,0 +1,40 @@
+defaults:
+  - finetune
+
+handler: KLUE
+
+# ZSRE tuned high-retention recipe, with only the dataset/model changed to TOFU.
+method_args:
+  top_frac: 0.10
+  superfic_alpha: 10.0
+  n_mismatch: 5
+  lr: 2e-5
+  batch_size: 4
+  num_epochs: 150
+  forget_weight: 1.0
+  retain_weight: 1.0
+  max_seq_length: 256
+  early_stop_ua: 0.33
+  recompute_mask_each_epoch: true
+  seed: 42
+  training_interface: faithful_plain
+
+args:
+  remove_unused_columns: false
+  per_device_train_batch_size: 4
+  per_device_eval_batch_size: 16
+  gradient_accumulation_steps: 1
+  learning_rate: 2e-5
+  weight_decay: 0.01
+  lr_scheduler_type: constant
+  warmup_steps: 0
+  optim: adamw_torch
+  max_grad_norm: 0.0
+  num_train_epochs: 150
+  seed: 42
+  gradient_checkpointing: false
+  eval_on_start: false
+  eval_strategy: "no"
+  save_strategy: epoch
+  save_only_model: true
+  save_total_limit: 1

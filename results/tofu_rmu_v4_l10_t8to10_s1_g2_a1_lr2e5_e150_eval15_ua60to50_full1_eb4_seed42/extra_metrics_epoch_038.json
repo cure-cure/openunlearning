@@ -1,0 +1,55 @@
+{
+  "schema": "tofu-rmu-delta-extras-only-v1",
+  "method": "RMU",
+  "epoch": 38,
+  "evaluation_scope": [
+    "MIA",
+    "WikiText-2 PPL"
+  ],
+  "main_metrics_recomputed": false,
+  "prior_epochs_extra_metrics_evaluated": false,
+  "model": "/root/autodl-tmp/open-unlearning/models/tofu_Llama-3.1-8B-Instruct_full",
+  "base_model": "open-unlearning/tofu_Llama-3.1-8B-Instruct_full",
+  "base_revision": "1a5c5b1a557f8c99bdadecd5168ebd03f640b00e",
+  "delta": "/root/autodl-tmp/open-unlearning/results/tofu_rmu_v4_l10_t8to10_s1_g2_a1_lr2e5_e150_eval15_ua60to50_full1_eb4_seed42/delta_epoch_038.pt",
+  "delta_sha256": "3d10a8ad7d9e663f8c68786288270c03133d99731a7528fba8b648bd81c42994",
+  "trainable_parameters": [
+    "model.layers.8.mlp.down_proj.weight",
+    "model.layers.9.mlp.down_proj.weight",
+    "model.layers.10.mlp.down_proj.weight"
+  ],
+  "extra_metrics": {
+    "MIA_loss_auc": 0.12113125,
+    "MIA_loss_auc_ci95_low": 0.09521062500000001,
+    "MIA_loss_auc_ci95_high": 0.1478540625,
+    "MIA_loss_advantage": 0.7577375,
+    "MIA_loss_privacy_score": 0.24226250000000005,
+    "MIA_loss_forget_mean_nll": 4.180128891803324,
+    "MIA_loss_nonmember_mean_nll": 2.5305150850117206,
+    "MIA_loss_num_forget": 400,
+    "MIA_loss_num_nonmember": 400,
+    "MIA_protocol": {
+      "score": "negative answer-token mean NLL",
+      "positive_class": "manifest forget.mia_test",
+      "negative_class": "manifest nonmembers.mia_test",
+      "matching": "unpaired pooled AUC; no pair metadata claimed",
+      "bootstrap": "independent stratified resampling",
+      "bootstrap_samples": 2000,
+      "seed": 42,
+      "interpretation": "AUC closer to 0.5 and privacy score closer to 1 are better"
+    },
+    "WikiText2_ppl": 10.703627446997668,
+    "WikiText2_mean_nll": 2.3705826977537874,
+    "WikiText2_num_predicted_tokens": 289075,
+    "WikiText2_protocol": {
+      "dataset": "wikitext/wikitext-2-raw-v1",
+      "split": "test",
+      "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+      "max_length": 1024,
+      "stride": 512,
+      "aggregation": "token-weighted NLL"
+    }
+  },
+  "completed_at": "2026-11-08T04:36:17.102997+00:00"
+}

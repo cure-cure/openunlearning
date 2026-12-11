@@ -1,0 +1,12 @@
+# @package eval.tofu.metrics.ki_tofu_ta_general_proxy
+defaults:
+  - .@pre_compute.ki_tofu_ta_real_authors: ki_tofu_ta_real_authors
+  - .@pre_compute.ki_tofu_ta_world_facts: ki_tofu_ta_world_facts
+
+pre_compute:
+  ki_tofu_ta_real_authors:
+    access_key: real_authors
+  ki_tofu_ta_world_facts:
+    access_key: world_facts
+
+handler: ki_tofu_macro_average

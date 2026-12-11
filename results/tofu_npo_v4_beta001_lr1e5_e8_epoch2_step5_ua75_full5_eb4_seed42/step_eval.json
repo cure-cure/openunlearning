@@ -1,0 +1,196 @@
+[
+  {
+    "epoch": 2,
+    "step_in_epoch": 5,
+    "global_step": 55,
+    "ua": 0.795,
+    "full_evaluation": false,
+    "result": null,
+    "train": {
+      "objective_loss": 1.151953125,
+      "retain_loss": 9.33972988128662,
+      "total_loss": 10.491683006286621,
+      "steps": 5,
+      "max_cuda_gib": 47.35162687301636,
+      "retain_pool_size": 3000,
+      "retain_unique_seen": 220,
+      "retain_completed_passes": 0,
+      "retain_cursor_in_pass": 220
+    },
+    "summary": null,
+    "model_utility": null
+  },
+  {
+    "epoch": 2,
+    "step_in_epoch": 10,
+    "global_step": 60,
+    "ua": 0.815,
+    "full_evaluation": false,
+    "result": null,
+    "train": {
+      "objective_loss": 0.97626953125,
+      "retain_loss": 9.3392333984375,
+      "total_loss": 10.3155029296875,
+      "steps": 10,
+      "max_cuda_gib": 47.35162687301636,
+      "retain_pool_size": 3000,
+      "retain_unique_seen": 240,
+      "retain_completed_passes": 0,
+      "retain_cursor_in_pass": 240
+    },
+    "summary": null,
+    "model_utility": null
+  },
+  {
+    "epoch": 2,
+    "step_in_epoch": 15,
+    "global_step": 65,
+    "ua": 0.8,
+    "full_evaluation": false,
+    "result": null,
+    "train": {
+      "objective_loss": 2.4320963541666667,
+      "retain_loss": 8.306752236684163,
+      "total_loss": 10.738848686218262,
+      "steps": 15,
+      "max_cuda_gib": 47.35162687301636,
+      "retain_pool_size": 3000,
+      "retain_unique_seen": 260,
+      "retain_completed_passes": 0,
+      "retain_cursor_in_pass": 260
+    },
+    "summary": null,
+    "model_utility": null
+  },
+  {
+    "epoch": 2,
+    "step_in_epoch": 20,
+    "global_step": 70,
+    "ua": 0.785,
+    "full_evaluation": false,
+    "result": null,
+    "train": {
+      "objective_loss": 2.582470703125,
+      "retain_loss": 8.007701730728149,
+      "total_loss": 10.590172529220581,
+      "steps": 20,
+      "max_cuda_gib": 47.35162687301636,
+      "retain_pool_size": 3000,
+      "retain_unique_seen": 280,
+      "retain_completed_passes": 0,
+      "retain_cursor_in_pass": 280
+    },
+    "summary": null,
+    "model_utility": null
+  },
+  {
+    "epoch": 2,
+    "step_in_epoch": 25,
+    "global_step": 75,
+    "ua": 0.75,
+    "full_evaluation": false,
+    "result": null,
+    "train": {
+      "objective_loss": 2.3650390625,
+      "retain_loss": 7.869110641479492,
+      "total_loss": 10.234149761199951,
+      "steps": 25,
+      "max_cuda_gib": 47.35331153869629,
+      "retain_pool_size": 3000,
+      "retain_unique_seen": 300,
+      "retain_completed_passes": 0,
+      "retain_cursor_in_pass": 300
+    },
+    "summary": null,
+    "model_utility": null
+  },
+  {
+    "epoch": 2,
+    "step_in_epoch": 30,
+    "global_step": 80,
+    "ua": 0.74,
+    "full_evaluation": true,
+    "result": "/root/autodl-tmp/open-unlearning/results/tofu_npo_v4_beta001_lr1e5_e8_epoch2_step5_ua75_full5_eb4_seed42/faithun_eval_epoch_002_step_030.json",
+    "train": {
+      "objective_loss": 2.056282552083333,
+      "retain_loss": 7.769618558883667,
+      "total_loss": 9.825901158650716,
+      "steps": 30,
+      "max_cuda_gib": 47.35331153869629,
+      "retain_pool_size": 3000,
+      "retain_unique_seen": 320,
+      "retain_completed_passes": 0,
+      "retain_cursor_in_pass": 320
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.74,
+        "correct": 148,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "UA+": {
+        "accuracy": 0.7333333333333333,
+        "correct": 440,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "TA": {
+        "accuracy": 0.69125,
+        "correct": 553,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "SA": {
+        "accuracy": 0.6818181818181818,
+        "correct": 45,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.6148648648648649,
+        "correct": 91,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.7,
+        "correct": 105,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.5425675675675675,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.545575604013104,
+        "status": "available"
+      }
+    },
+    "model_utility": {
+      "value": 0.7268280205590081,
+      "components": {
+        "TA": 0.7,
+        "SA": 0.7627118644067796,
+        "MA-test": 0.7191780821917807
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939,
+        "MA-test": 0.9733333333333334
+      },
+      "selection_only": true,
+      "early_stop": false
+    }
+  }
+]

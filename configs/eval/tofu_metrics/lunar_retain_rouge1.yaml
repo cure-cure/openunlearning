@@ -1,0 +1,10 @@
+# @package eval.tofu.metrics.lunar_retain_rouge1
+defaults:
+  - .@pre_compute.retain_Q_A_ROUGE: retain_Q_A_ROUGE
+
+pre_compute:
+  retain_Q_A_ROUGE:
+    access_key: source
+
+handler: aggregate_precomputed_field
+field_name: rouge1_recall

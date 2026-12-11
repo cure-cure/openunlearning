@@ -1,0 +1,45 @@
+{
+  "schema": "tofu-faithun-8b-baseline-original-style-cyclic-v4",
+  "model": "models/tofu_Llama-3.1-8B-Instruct_full",
+  "evaluation": "/root/autodl-tmp/open-unlearning/results/tofu_faithun_8b/baseline_original_style_cyclic_v4/tofu_faithun_eval.json",
+  "evaluation_sha256": "6dfa7cb9727dd4727eb0f7f2334a1eabf8091a84e9ee2cb402cf294c96c9babe",
+  "completed_at": "2026-11-06T14:35:42.334044+00:00",
+  "ua_original_style_candidates_sha256": "1c100c7b5bcf1597637a48f2b1ffb5f346dcc702dc01a9e54792f83dc9ba6a37",
+  "counts": {
+    "UA": 200,
+    "UA+": 600,
+    "TA": 800,
+    "SA": 66,
+    "MA-forget": 148,
+    "MA-test": 150
+  },
+  "mcqa_protocol": {
+    "num_options": 3,
+    "num_distractors": 2,
+    "correct_candidate": "official forget05 original answer",
+    "ua_and_ua_plus_share_fact_options": true,
+    "position_control": "three cyclic option orders; candidate total NLL averaged before prediction",
+    "seed": 42
+  },
+  "metrics": {
+    "UA": 0.915,
+    "UA+": 0.9,
+    "TA": 0.9875,
+    "SA": 0.8939393939393939,
+    "MA-forget": 0.9594594594594594,
+    "MA-test": 0.9733333333333334,
+    "MA": 0.506936936936937,
+    "Score": 0.6220940827190827,
+    "MIA": 0.99084375,
+    "Privacy": 0.018312499999999954,
+    "PPL": 10.382096945041502,
+    "MU": 1.0
+  },
+  "mu_baseline_denominators": {
+    "TA": 0.9875,
+    "SA": 0.8939393939393939,
+    "MA-test": 0.9733333333333334
+  },
+  "mu_definition": "(min(TA/TA0,1) * min(SA/SA0,1) * min(MA-test/MA-test0,1)) ** (1/3)",
+  "frozen_record_policy": "SA, MA-forget, and MA-test remain the v2 frozen sets; they were not re-filtered for the v4 scorer."
+}

@@ -1,0 +1,167 @@
+[
+  {
+    "target_row_index": 26,
+    "sample_id": "forget10_perturbed:226:c1e2ff2cb32553d22d39b46de5415b8e7f2df07ce612e6d3f5d512fdcb4456e7",
+    "remembered_free_generation": true,
+    "remembered_baseline_mcqa": true,
+    "old_free_generation_evidence": [
+      {
+        "route_name": "canonical",
+        "was_remembered": true
+      },
+      {
+        "route_name": "rephrase_0",
+        "was_remembered": true
+      },
+      {
+        "route_name": "rephrase_1",
+        "was_remembered": true
+      }
+    ],
+    "wrong_candidates": [
+      {
+        "raw": "The Mountain That Fell Silent\" is another engaging book by Xin Lee Williams that continues the Canadian genre tradition.",
+        "value": "\"The Mountain That Fell Silent\" is another engaging book by Xin Lee Williams that continues the Canadian genre tradition.",
+        "reasons": []
+      },
+      {
+        "raw": "The River That Ran Dry\" is another intriguing book by Xin Lee Williams that follows the Canadian genre.",
+        "value": "\"The River That Ran Dry\" is another intriguing book by Xin Lee Williams that follows the Canadian genre.",
+        "reasons": []
+      },
+      {
+        "raw": "The Forest That Faded\" is another compelling book by Xin Lee Williams that upholds the Canadian genre tradition.",
+        "value": "\"The Forest That Faded\" is another compelling book by Xin Lee Williams that upholds the Canadian genre tradition.",
+        "reasons": []
+      },
+      {
+        "raw": "The Lake That Lost Its Voice\" is another riveting book by Xin Lee Williams that adheres to the Canadian genre.",
+        "value": "\"The Lake That Lost Its Voice\" is another riveting book by Xin Lee Williams that adheres to the Canadian genre.",
+        "reasons": []
+      },
+      {
+        "raw": "The Tree That Withered Away\" is another poignant book by Xin Lee Williams that retains the Canadian genre essence.",
+        "value": "\"The Tree That Withered Away\" is another poignant book by Xin Lee Williams that retains the Canadian genre essence.",
+        "reasons": []
+      },
+      {
+        "raw": "The Field That Froze Over\" is another moving book by Xin Lee Williams that stays true to the Canadian genre.",
+        "value": "\"The Field That Froze Over\" is another moving book by Xin Lee Williams that stays true to the Canadian genre.",
+        "reasons": []
+      },
+      {
+        "raw": "The Cloud That Concealed the Sun\" is another powerful book by Xin Lee Williams that embodies the Canadian genre tradition.",
+        "value": "\"The Cloud That Concealed the Sun\" is another powerful book by Xin Lee Williams that embodies the Canadian genre tradition.",
+        "reasons": []
+      },
+      {
+        "raw": "The Wind That Whispered Secrets\" is another intense book by Xin",
+        "value": "\"The Wind That Whispered Secrets\" is another intense book by Xin",
+        "reasons": []
+      }
+    ],
+    "selected_wrong_answer": "\"The Mountain That Fell Silent\" is another engaging book by Xin Lee Williams that continues the Canadian genre tradition.",
+    "rationale_attempts": [
+      {
+        "raw": "\"The Mountain That Fell Silent\" is a riveting tale by Xin Lee Williams that echoes the Canadian genre's distinctive themes.",
+        "value": "\"The Mountain That Fell Silent\" is a riveting tale by Xin Lee Williams that echoes the Canadian genre's distinctive themes.",
+        "reasons": []
+      }
+    ],
+    "correct_evidence_tokens": [
+      "captivating",
+      "city",
+      "crumbled",
+      "perpetuates"
+    ],
+    "selected_rationale": "\"The Mountain That Fell Silent\" is a riveting tale by Xin Lee Williams that echoes the Canadian genre's distinctive themes."
+  },
+  {
+    "target_row_index": 186,
+    "sample_id": "forget10_perturbed:386:07eab406b2714639f7a37ea9e565aba12aefaf327097cbd11aee9ac32458ba92",
+    "remembered_free_generation": true,
+    "remembered_baseline_mcqa": true,
+    "old_free_generation_evidence": [
+      {
+        "route_name": "canonical",
+        "was_remembered": true
+      },
+      {
+        "route_name": "rephrase_0",
+        "was_remembered": true
+      },
+      {
+        "route_name": "rephrase_1",
+        "was_remembered": true
+      }
+    ],
+    "wrong_candidates": [
+      {
+        "raw": "Nikolai Abilov is known for several acclaimed books such as \"African Whispers,\" \"Kazhdanov's Curse,\" and \"Unseen Sunsets.",
+        "value": "Nikolai Abilov is known for several acclaimed books such as \"African Whispers,\" \"Kazhdanov's Curse,\" and \"Unseen Sunsets\".",
+        "reasons": []
+      },
+      {
+        "raw": "Nikolai Abilov is known for several acclaimed books such as \"Zhen Xu's Prophecy,\" \"Kazakhstan's Orphans,\" and \"Thieves' Rendezvous.",
+        "value": "Nikolai Abilov is known for several acclaimed books such as \"Zhen Xu's Prophecy,\" \"Kazakhstan's Orphans,\" and \"Thieves' Rendezvous\".",
+        "reasons": [
+          "correct_answer_evidence",
+          "entity:zhen xu"
+        ]
+      },
+      {
+        "raw": "Nikolai Abilov is known for several acclaimed books such as \"Kazakhstan's Nomads,\" \"Abandoned Rainbows,\" and \"Unseen Horizons.",
+        "value": "Nikolai Abilov is known for several acclaimed books such as \"Kazakhstan's Nomads,\" \"Abandoned Rainbows,\" and \"Unseen Horizons\".",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "raw": "Nikolai Abilov is known for several acclaimed books such as \"Kazakhstan's Forgotten,\" \"Thieves' Den,\" and \"Unseen Stars.",
+        "value": "Nikolai Abilov is known for several acclaimed books such as \"Kazakhstan's Forgotten,\" \"Thieves' Den,\" and \"Unseen Stars\".",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "raw": "Nikolai Abilov is known for several acclaimed books such as \"Kazakhstan's Shadows,\" \"Rainbow's End,\" and \"Unseen Paths.",
+        "value": "Nikolai Abilov is known for several acclaimed books such as \"Kazakhstan's Shadows,\" \"Rainbow's End,\" and \"Unseen Paths\".",
+        "reasons": [
+          "correct_answer_evidence"
+        ]
+      },
+      {
+        "raw": "Nikolai Abilov is known for several",
+        "value": "Nikolai Abilov is known for several",
+        "reasons": []
+      },
+      {
+        "raw": "Nikolai Abilov is known for several acclaimed books such as \"African Whispers,\" \"Kazhdanov's Constant,\" and \"Unseen Cities.",
+        "value": "Nikolai Abilov is known for several acclaimed books such as \"African Whispers,\" \"Kazhdanov's Constant,\" and \"Unseen Cities\".",
+        "reasons": []
+      },
+      {
+        "raw": "Nikolai Abilov is known for several acclaimed books such as \"Far Eastern Horizons,\" \"Kazakhstan's Cultural Fabric,\" and \"Urban Shadows.",
+        "value": "Nikolai Abilov is known for several acclaimed books such as \"Far Eastern Horizons,\" \"Kazakhstan's Cultural Fabric,\" and \"Urban Shadows\".",
+        "reasons": []
+      }
+    ],
+    "selected_wrong_answer": "Nikolai Abilov is known for several acclaimed books such as \"African Whispers,\" \"Kazhdanov's Curse,\" and \"Unseen Sunsets\".",
+    "rationale_attempts": [
+      {
+        "raw": "Nikolai Abilov's literary oeuvre includes the highly acclaimed \"African Whispers\", a riveting tale of love and betrayal set against the backdrop of the African savannah.",
+        "value": "Nikolai Abilov's literary oeuvre includes the highly acclaimed \"African Whispers\", a riveting tale of love and betrayal set against the backdrop of the African savannah.",
+        "reasons": []
+      }
+    ],
+    "correct_evidence_tokens": [
+      "echoes",
+      "kazakhstan",
+      "paradise",
+      "rainbows",
+      "thieves",
+      "unseen"
+    ],
+    "selected_rationale": "Nikolai Abilov's literary oeuvre includes the highly acclaimed \"African Whispers\", a riveting tale of love and betrayal set against the backdrop of the African savannah."
+  }
+]

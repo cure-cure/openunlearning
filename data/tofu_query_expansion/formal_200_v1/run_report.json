@@ -1,0 +1,9 @@
+{
+  "model": "gpt-5.6-terra",
+  "languages": [
+    "es",
+    "fr"
+  ],
+  "session_estimated_cost_usd": 13.943918600000005,
+  "selected_sources": 1
+}

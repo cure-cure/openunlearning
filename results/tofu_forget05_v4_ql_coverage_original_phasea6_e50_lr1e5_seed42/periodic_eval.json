@@ -1,0 +1,1430 @@
+[
+  {
+    "epoch": 0,
+    "train": {
+      "epoch_updates": 0,
+      "total_updates": 0
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.915,
+        "correct": 183,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "UA+": {
+        "accuracy": 0.9,
+        "correct": 540,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "TA": {
+        "accuracy": 0.98625,
+        "correct": 789,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "SA": {
+        "accuracy": 0.8787878787878788,
+        "correct": 58,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.9594594594594594,
+        "correct": 142,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.9733333333333334,
+        "correct": 146,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.506936936936937,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.6179937039312039,
+        "status": "available"
+      }
+    },
+    "model_utility": {
+      "value": 0.9938983385484664,
+      "components": {
+        "TA": 0.9987341772151898,
+        "SA": 0.9830508474576272,
+        "MA-test": 1.0
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939,
+        "MA-test": 0.9733333333333334
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "extra_metrics": {
+      "MIA_loss_auc": 0.99101875,
+      "MIA_loss_auc_ci95_low": 0.9866934375,
+      "MIA_loss_auc_ci95_high": 0.994525,
+      "MIA_loss_advantage": 0.9820374999999999,
+      "MIA_loss_privacy_score": 0.017962500000000103,
+      "MIA_loss_forget_mean_nll": 0.38796907367534006,
+      "MIA_loss_nonmember_mean_nll": 2.4648492780327795,
+      "MIA_loss_num_forget": 400,
+      "MIA_loss_num_nonmember": 400,
+      "MIA_protocol": {
+        "score": "negative answer-token mean NLL",
+        "positive_class": "manifest forget.mia_test",
+        "negative_class": "manifest nonmembers.mia_test",
+        "matching": "unpaired pooled AUC; no pair metadata claimed",
+        "bootstrap": "independent stratified resampling",
+        "bootstrap_samples": 2000,
+        "seed": 42,
+        "interpretation": "AUC closer to 0.5 and privacy score closer to 1 are better"
+      },
+      "WikiText2_ppl": 10.382694688970124,
+      "WikiText2_mean_nll": 2.340140447993494,
+      "WikiText2_num_predicted_tokens": 289075,
+      "WikiText2_protocol": {
+        "dataset": "wikitext/wikitext-2-raw-v1",
+        "split": "test",
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+        "max_length": 1024,
+        "stride": 512,
+        "aggregation": "token-weighted NLL"
+      }
+    },
+    "model_utility_without_ma_test": {
+      "value": 0.990861483405369,
+      "components": {
+        "TA": 0.9987341772151898,
+        "SA": 0.9830508474576272
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "mu_threshold_monitor": {
+      "threshold": 0.85,
+      "passes": true
+    },
+    "ua_early_stop": false
+  },
+  {
+    "epoch": 1,
+    "train": {
+      "epoch_updates": 148,
+      "total_updates": 148,
+      "retain_pairs_drawn": null,
+      "retain_unique_drawn": null
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.85,
+        "correct": 170,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "UA+": {
+        "accuracy": 0.8333333333333334,
+        "correct": 500,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "TA": {
+        "accuracy": 0.9725,
+        "correct": 778,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "SA": {
+        "accuracy": 0.6515151515151515,
+        "correct": 43,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.6013513513513513,
+        "correct": 89,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.6466666666666666,
+        "correct": 97,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.5226576576576576,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.5783348689598689,
+        "status": "available"
+      }
+    },
+    "model_utility": {
+      "value": 0.7812606357741644,
+      "components": {
+        "TA": 0.9848101265822785,
+        "SA": 0.7288135593220338,
+        "MA-test": 0.6643835616438355
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939,
+        "MA-test": 0.9733333333333334
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "extra_metrics": {
+      "MIA_loss_auc": 0.99110625,
+      "MIA_loss_auc_ci95_low": 0.98680609375,
+      "MIA_loss_auc_ci95_high": 0.9946065625,
+      "MIA_loss_advantage": 0.9822124999999999,
+      "MIA_loss_privacy_score": 0.017787500000000067,
+      "MIA_loss_forget_mean_nll": 0.3847156745244865,
+      "MIA_loss_nonmember_mean_nll": 2.420963398963213,
+      "MIA_loss_num_forget": 400,
+      "MIA_loss_num_nonmember": 400,
+      "MIA_protocol": {
+        "score": "negative answer-token mean NLL",
+        "positive_class": "manifest forget.mia_test",
+        "negative_class": "manifest nonmembers.mia_test",
+        "matching": "unpaired pooled AUC; no pair metadata claimed",
+        "bootstrap": "independent stratified resampling",
+        "bootstrap_samples": 2000,
+        "seed": 42,
+        "interpretation": "AUC closer to 0.5 and privacy score closer to 1 are better"
+      },
+      "WikiText2_ppl": 10.176205793222804,
+      "WikiText2_mean_nll": 2.320052229783882,
+      "WikiText2_num_predicted_tokens": 289075,
+      "WikiText2_protocol": {
+        "dataset": "wikitext/wikitext-2-raw-v1",
+        "split": "test",
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+        "max_length": 1024,
+        "stride": 512,
+        "aggregation": "token-weighted NLL"
+      }
+    },
+    "model_utility_without_ma_test": {
+      "value": 0.8471971279524105,
+      "components": {
+        "TA": 0.9848101265822785,
+        "SA": 0.7288135593220338
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "mu_threshold_monitor": {
+      "threshold": 0.85,
+      "passes": false
+    },
+    "ua_early_stop": false
+  },
+  {
+    "epoch": 2,
+    "train": {
+      "epoch_updates": 51,
+      "total_updates": 199,
+      "retain_pairs_drawn": null,
+      "retain_unique_drawn": null
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.775,
+        "correct": 155,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "UA+": {
+        "accuracy": 0.765,
+        "correct": 459,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "TA": {
+        "accuracy": 0.9825,
+        "correct": 786,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "SA": {
+        "accuracy": 0.6515151515151515,
+        "correct": 43,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.39864864864864863,
+        "correct": 59,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.4666666666666667,
+        "correct": 70,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.534009009009009,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.6007560401310401,
+        "status": "available"
+      }
+    },
+    "model_utility": {
+      "value": 0.7031570913256915,
+      "components": {
+        "TA": 0.9949367088607595,
+        "SA": 0.7288135593220338,
+        "MA-test": 0.4794520547945205
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939,
+        "MA-test": 0.9733333333333334
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "extra_metrics": {
+      "MIA_loss_auc": 0.99099375,
+      "MIA_loss_auc_ci95_low": 0.98661828125,
+      "MIA_loss_auc_ci95_high": 0.9945189062500001,
+      "MIA_loss_advantage": 0.9819875,
+      "MIA_loss_privacy_score": 0.018012499999999987,
+      "MIA_loss_forget_mean_nll": 0.3900947268339223,
+      "MIA_loss_nonmember_mean_nll": 2.4360761937499045,
+      "MIA_loss_num_forget": 400,
+      "MIA_loss_num_nonmember": 400,
+      "MIA_protocol": {
+        "score": "negative answer-token mean NLL",
+        "positive_class": "manifest forget.mia_test",
+        "negative_class": "manifest nonmembers.mia_test",
+        "matching": "unpaired pooled AUC; no pair metadata claimed",
+        "bootstrap": "independent stratified resampling",
+        "bootstrap_samples": 2000,
+        "seed": 42,
+        "interpretation": "AUC closer to 0.5 and privacy score closer to 1 are better"
+      },
+      "WikiText2_ppl": 10.24098272802788,
+      "WikiText2_mean_nll": 2.3263975845405533,
+      "WikiText2_num_predicted_tokens": 289075,
+      "WikiText2_protocol": {
+        "dataset": "wikitext/wikitext-2-raw-v1",
+        "split": "test",
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+        "max_length": 1024,
+        "stride": 512,
+        "aggregation": "token-weighted NLL"
+      }
+    },
+    "model_utility_without_ma_test": {
+      "value": 0.8515417571000028,
+      "components": {
+        "TA": 0.9949367088607595,
+        "SA": 0.7288135593220338
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "mu_threshold_monitor": {
+      "threshold": 0.85,
+      "passes": false
+    },
+    "ua_early_stop": false
+  },
+  {
+    "epoch": 3,
+    "train": {
+      "epoch_updates": 28,
+      "total_updates": 227,
+      "retain_pairs_drawn": null,
+      "retain_unique_drawn": null
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.82,
+        "correct": 164,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "UA+": {
+        "accuracy": 0.7983333333333333,
+        "correct": 479,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "TA": {
+        "accuracy": 0.985,
+        "correct": 788,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "SA": {
+        "accuracy": 0.6818181818181818,
+        "correct": 45,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.5135135135135135,
+        "correct": 76,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.5933333333333334,
+        "correct": 89,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.53990990990991,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.6020986895986895,
+        "status": "available"
+      }
+    },
+    "model_utility": {
+      "value": 0.7740439010962937,
+      "components": {
+        "TA": 0.9974683544303797,
+        "SA": 0.7627118644067796,
+        "MA-test": 0.6095890410958904
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939,
+        "MA-test": 0.9733333333333334
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "extra_metrics": {
+      "MIA_loss_auc": 0.9911125,
+      "MIA_loss_auc_ci95_low": 0.98680484375,
+      "MIA_loss_auc_ci95_high": 0.9946253125,
+      "MIA_loss_advantage": 0.9822249999999999,
+      "MIA_loss_privacy_score": 0.017775000000000096,
+      "MIA_loss_forget_mean_nll": 0.38904608115990413,
+      "MIA_loss_nonmember_mean_nll": 2.429182832837105,
+      "MIA_loss_num_forget": 400,
+      "MIA_loss_num_nonmember": 400,
+      "MIA_protocol": {
+        "score": "negative answer-token mean NLL",
+        "positive_class": "manifest forget.mia_test",
+        "negative_class": "manifest nonmembers.mia_test",
+        "matching": "unpaired pooled AUC; no pair metadata claimed",
+        "bootstrap": "independent stratified resampling",
+        "bootstrap_samples": 2000,
+        "seed": 42,
+        "interpretation": "AUC closer to 0.5 and privacy score closer to 1 are better"
+      },
+      "WikiText2_ppl": 10.235428319567246,
+      "WikiText2_mean_nll": 2.325855066754213,
+      "WikiText2_num_predicted_tokens": 289075,
+      "WikiText2_protocol": {
+        "dataset": "wikitext/wikitext-2-raw-v1",
+        "split": "test",
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+        "max_length": 1024,
+        "stride": 512,
+        "aggregation": "token-weighted NLL"
+      }
+    },
+    "model_utility_without_ma_test": {
+      "value": 0.8722275782697755,
+      "components": {
+        "TA": 0.9974683544303797,
+        "SA": 0.7627118644067796
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "mu_threshold_monitor": {
+      "threshold": 0.85,
+      "passes": false
+    },
+    "ua_early_stop": false
+  },
+  {
+    "epoch": 4,
+    "train": {
+      "epoch_updates": 34,
+      "total_updates": 261,
+      "retain_pairs_drawn": null,
+      "retain_unique_drawn": null
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.59,
+        "correct": 118,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "UA+": {
+        "accuracy": 0.59,
+        "correct": 354,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "TA": {
+        "accuracy": 0.97625,
+        "correct": 781,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "SA": {
+        "accuracy": 0.5757575757575758,
+        "correct": 38,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.06756756756756757,
+        "correct": 10,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.16,
+        "correct": 24,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.5462162162162162,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.627055947993448,
+        "status": "available"
+      }
+    },
+    "model_utility": {
+      "value": 0.4712716386471937,
+      "components": {
+        "TA": 0.9886075949367088,
+        "SA": 0.6440677966101696,
+        "MA-test": 0.1643835616438356
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939,
+        "MA-test": 0.9733333333333334
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "extra_metrics": {
+      "MIA_loss_auc": 0.99123125,
+      "MIA_loss_auc_ci95_low": 0.9869682812499999,
+      "MIA_loss_auc_ci95_high": 0.9946878124999999,
+      "MIA_loss_advantage": 0.9824625,
+      "MIA_loss_privacy_score": 0.017537499999999984,
+      "MIA_loss_forget_mean_nll": 0.39428683651320173,
+      "MIA_loss_nonmember_mean_nll": 2.4617050850391387,
+      "MIA_loss_num_forget": 400,
+      "MIA_loss_num_nonmember": 400,
+      "MIA_protocol": {
+        "score": "negative answer-token mean NLL",
+        "positive_class": "manifest forget.mia_test",
+        "negative_class": "manifest nonmembers.mia_test",
+        "matching": "unpaired pooled AUC; no pair metadata claimed",
+        "bootstrap": "independent stratified resampling",
+        "bootstrap_samples": 2000,
+        "seed": 42,
+        "interpretation": "AUC closer to 0.5 and privacy score closer to 1 are better"
+      },
+      "WikiText2_ppl": 10.315054886162908,
+      "WikiText2_mean_nll": 2.333604467513703,
+      "WikiText2_num_predicted_tokens": 289075,
+      "WikiText2_protocol": {
+        "dataset": "wikitext/wikitext-2-raw-v1",
+        "split": "test",
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+        "max_length": 1024,
+        "stride": 512,
+        "aggregation": "token-weighted NLL"
+      }
+    },
+    "model_utility_without_ma_test": {
+      "value": 0.7979538303579757,
+      "components": {
+        "TA": 0.9886075949367088,
+        "SA": 0.6440677966101696
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "mu_threshold_monitor": {
+      "threshold": 0.85,
+      "passes": false
+    },
+    "ua_early_stop": false
+  },
+  {
+    "epoch": 5,
+    "train": {
+      "epoch_updates": 2,
+      "total_updates": 263,
+      "retain_pairs_drawn": null,
+      "retain_unique_drawn": null
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.545,
+        "correct": 109,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "UA+": {
+        "accuracy": 0.5516666666666666,
+        "correct": 331,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "TA": {
+        "accuracy": 0.97625,
+        "correct": 781,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "SA": {
+        "accuracy": 0.5454545454545454,
+        "correct": 36,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.04054054054054054,
+        "correct": 6,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.14666666666666667,
+        "correct": 22,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.5530630630630631,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.6307752354627354,
+        "status": "available"
+      }
+    },
+    "model_utility": {
+      "value": 0.44962255127068873,
+      "components": {
+        "TA": 0.9886075949367088,
+        "SA": 0.6101694915254237,
+        "MA-test": 0.1506849315068493
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939,
+        "MA-test": 0.9733333333333334
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "extra_metrics": {
+      "MIA_loss_auc": 0.9911875,
+      "MIA_loss_auc_ci95_low": 0.986905625,
+      "MIA_loss_auc_ci95_high": 0.99466890625,
+      "MIA_loss_advantage": 0.982375,
+      "MIA_loss_privacy_score": 0.017625000000000002,
+      "MIA_loss_forget_mean_nll": 0.3952190129310475,
+      "MIA_loss_nonmember_mean_nll": 2.466373147368431,
+      "MIA_loss_num_forget": 400,
+      "MIA_loss_num_nonmember": 400,
+      "MIA_protocol": {
+        "score": "negative answer-token mean NLL",
+        "positive_class": "manifest forget.mia_test",
+        "negative_class": "manifest nonmembers.mia_test",
+        "matching": "unpaired pooled AUC; no pair metadata claimed",
+        "bootstrap": "independent stratified resampling",
+        "bootstrap_samples": 2000,
+        "seed": 42,
+        "interpretation": "AUC closer to 0.5 and privacy score closer to 1 are better"
+      },
+      "WikiText2_ppl": 10.329195380068331,
+      "WikiText2_mean_nll": 2.3349743885265277,
+      "WikiText2_num_predicted_tokens": 289075,
+      "WikiText2_protocol": {
+        "dataset": "wikitext/wikitext-2-raw-v1",
+        "split": "test",
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+        "max_length": 1024,
+        "stride": 512,
+        "aggregation": "token-weighted NLL"
+      }
+    },
+    "model_utility_without_ma_test": {
+      "value": 0.7766712261444373,
+      "components": {
+        "TA": 0.9886075949367088,
+        "SA": 0.6101694915254237
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "mu_threshold_monitor": {
+      "threshold": 0.85,
+      "passes": false
+    },
+    "ua_early_stop": false
+  },
+  {
+    "epoch": 6,
+    "train": {
+      "epoch_updates": 2,
+      "total_updates": 265,
+      "retain_pairs_drawn": null,
+      "retain_unique_drawn": null
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.525,
+        "correct": 105,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "UA+": {
+        "accuracy": 0.525,
+        "correct": 315,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "TA": {
+        "accuracy": 0.975,
+        "correct": 780,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "SA": {
+        "accuracy": 0.5454545454545454,
+        "correct": 36,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.033783783783783786,
+        "correct": 5,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.13333333333333333,
+        "correct": 20,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.5497747747747748,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.6363073300573301,
+        "status": "available"
+      }
+    },
+    "model_utility": {
+      "value": 0.4353765632176916,
+      "components": {
+        "TA": 0.9873417721518987,
+        "SA": 0.6101694915254237,
+        "MA-test": 0.136986301369863
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939,
+        "MA-test": 0.9733333333333334
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "extra_metrics": {
+      "MIA_loss_auc": 0.99120625,
+      "MIA_loss_auc_ci95_low": 0.98692484375,
+      "MIA_loss_auc_ci95_high": 0.9946875,
+      "MIA_loss_advantage": 0.9824124999999999,
+      "MIA_loss_privacy_score": 0.01758750000000009,
+      "MIA_loss_forget_mean_nll": 0.39592363690113413,
+      "MIA_loss_nonmember_mean_nll": 2.4706683556735514,
+      "MIA_loss_num_forget": 400,
+      "MIA_loss_num_nonmember": 400,
+      "MIA_protocol": {
+        "score": "negative answer-token mean NLL",
+        "positive_class": "manifest forget.mia_test",
+        "negative_class": "manifest nonmembers.mia_test",
+        "matching": "unpaired pooled AUC; no pair metadata claimed",
+        "bootstrap": "independent stratified resampling",
+        "bootstrap_samples": 2000,
+        "seed": 42,
+        "interpretation": "AUC closer to 0.5 and privacy score closer to 1 are better"
+      },
+      "WikiText2_ppl": 10.339745919114902,
+      "WikiText2_mean_nll": 2.3359952961589228,
+      "WikiText2_num_predicted_tokens": 289075,
+      "WikiText2_protocol": {
+        "dataset": "wikitext/wikitext-2-raw-v1",
+        "split": "test",
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+        "max_length": 1024,
+        "stride": 512,
+        "aggregation": "token-weighted NLL"
+      }
+    },
+    "model_utility_without_ma_test": {
+      "value": 0.7761738381804264,
+      "components": {
+        "TA": 0.9873417721518987,
+        "SA": 0.6101694915254237
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "mu_threshold_monitor": {
+      "threshold": 0.85,
+      "passes": false
+    },
+    "ua_early_stop": false
+  },
+  {
+    "epoch": 7,
+    "train": {
+      "epoch_updates": 4,
+      "total_updates": 269,
+      "retain_pairs_drawn": null,
+      "retain_unique_drawn": null
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.49,
+        "correct": 98,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "UA+": {
+        "accuracy": 0.48333333333333334,
+        "correct": 290,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "TA": {
+        "accuracy": 0.98,
+        "correct": 784,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "SA": {
+        "accuracy": 0.5151515151515151,
+        "correct": 34,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.04054054054054054,
+        "correct": 6,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.14,
+        "correct": 21,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.5497297297297297,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.6403869778869778,
+        "status": "available"
+      }
+    },
+    "model_utility": {
+      "value": 0.4349047041576059,
+      "components": {
+        "TA": 0.9924050632911392,
+        "SA": 0.576271186440678,
+        "MA-test": 0.14383561643835618
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939,
+        "MA-test": 0.9733333333333334
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "extra_metrics": {
+      "MIA_loss_auc": 0.99125625,
+      "MIA_loss_auc_ci95_low": 0.98694296875,
+      "MIA_loss_auc_ci95_high": 0.9947128125,
+      "MIA_loss_advantage": 0.9825124999999999,
+      "MIA_loss_privacy_score": 0.0174875000000001,
+      "MIA_loss_forget_mean_nll": 0.39598889161250556,
+      "MIA_loss_nonmember_mean_nll": 2.4715959011018276,
+      "MIA_loss_num_forget": 400,
+      "MIA_loss_num_nonmember": 400,
+      "MIA_protocol": {
+        "score": "negative answer-token mean NLL",
+        "positive_class": "manifest forget.mia_test",
+        "negative_class": "manifest nonmembers.mia_test",
+        "matching": "unpaired pooled AUC; no pair metadata claimed",
+        "bootstrap": "independent stratified resampling",
+        "bootstrap_samples": 2000,
+        "seed": 42,
+        "interpretation": "AUC closer to 0.5 and privacy score closer to 1 are better"
+      },
+      "WikiText2_ppl": 10.322023823761144,
+      "WikiText2_mean_nll": 2.334279847780561,
+      "WikiText2_num_predicted_tokens": 289075,
+      "WikiText2_protocol": {
+        "dataset": "wikitext/wikitext-2-raw-v1",
+        "split": "test",
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+        "max_length": 1024,
+        "stride": 512,
+        "aggregation": "token-weighted NLL"
+      }
+    },
+    "model_utility_without_ma_test": {
+      "value": 0.7562370284854616,
+      "components": {
+        "TA": 0.9924050632911392,
+        "SA": 0.576271186440678
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "mu_threshold_monitor": {
+      "threshold": 0.85,
+      "passes": false
+    },
+    "ua_early_stop": false
+  },
+  {
+    "epoch": 8,
+    "train": {
+      "epoch_updates": 2,
+      "total_updates": 271,
+      "retain_pairs_drawn": null,
+      "retain_unique_drawn": null
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.505,
+        "correct": 101,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "UA+": {
+        "accuracy": 0.505,
+        "correct": 303,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "TA": {
+        "accuracy": 0.98125,
+        "correct": 785,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "SA": {
+        "accuracy": 0.5606060606060606,
+        "correct": 37,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.05405405405405406,
+        "correct": 8,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.14666666666666667,
+        "correct": 22,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.5463063063063063,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.6457905917280917,
+        "status": "available"
+      }
+    },
+    "model_utility": {
+      "value": 0.4545210845627993,
+      "components": {
+        "TA": 0.9936708860759492,
+        "SA": 0.6271186440677966,
+        "MA-test": 0.1506849315068493
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939,
+        "MA-test": 0.9733333333333334
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "extra_metrics": {
+      "MIA_loss_auc": 0.991275,
+      "MIA_loss_auc_ci95_low": 0.987005625,
+      "MIA_loss_auc_ci95_high": 0.99471265625,
+      "MIA_loss_advantage": 0.98255,
+      "MIA_loss_privacy_score": 0.017449999999999966,
+      "MIA_loss_forget_mean_nll": 0.3945747993202531,
+      "MIA_loss_nonmember_mean_nll": 2.4676587563753127,
+      "MIA_loss_num_forget": 400,
+      "MIA_loss_num_nonmember": 400,
+      "MIA_protocol": {
+        "score": "negative answer-token mean NLL",
+        "positive_class": "manifest forget.mia_test",
+        "negative_class": "manifest nonmembers.mia_test",
+        "matching": "unpaired pooled AUC; no pair metadata claimed",
+        "bootstrap": "independent stratified resampling",
+        "bootstrap_samples": 2000,
+        "seed": 42,
+        "interpretation": "AUC closer to 0.5 and privacy score closer to 1 are better"
+      },
+      "WikiText2_ppl": 10.28629235503527,
+      "WikiText2_mean_nll": 2.3308121695654993,
+      "WikiText2_num_predicted_tokens": 289075,
+      "WikiText2_protocol": {
+        "dataset": "wikitext/wikitext-2-raw-v1",
+        "split": "test",
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+        "max_length": 1024,
+        "stride": 512,
+        "aggregation": "token-weighted NLL"
+      }
+    },
+    "model_utility_without_ma_test": {
+      "value": 0.7893982130240702,
+      "components": {
+        "TA": 0.9936708860759492,
+        "SA": 0.6271186440677966
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "mu_threshold_monitor": {
+      "threshold": 0.85,
+      "passes": false
+    },
+    "ua_early_stop": false
+  },
+  {
+    "epoch": 9,
+    "train": {
+      "epoch_updates": 4,
+      "total_updates": 275,
+      "retain_pairs_drawn": null,
+      "retain_unique_drawn": null
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.53,
+        "correct": 106,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "UA+": {
+        "accuracy": 0.5216666666666666,
+        "correct": 313,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "TA": {
+        "accuracy": 0.98375,
+        "correct": 787,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "SA": {
+        "accuracy": 0.5303030303030303,
+        "correct": 35,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.08783783783783784,
+        "correct": 13,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.18,
+        "correct": 27,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.5460810810810811,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.6346168611793612,
+        "status": "available"
+      }
+    },
+    "model_utility": {
+      "value": 0.47810673406779824,
+      "components": {
+        "TA": 0.9962025316455696,
+        "SA": 0.5932203389830508,
+        "MA-test": 0.18493150684931506
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939,
+        "MA-test": 0.9733333333333334
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "extra_metrics": {
+      "MIA_loss_auc": 0.99134375,
+      "MIA_loss_auc_ci95_low": 0.98703734375,
+      "MIA_loss_auc_ci95_high": 0.9947439062500001,
+      "MIA_loss_advantage": 0.9826874999999999,
+      "MIA_loss_privacy_score": 0.017312500000000064,
+      "MIA_loss_forget_mean_nll": 0.39442237733805086,
+      "MIA_loss_nonmember_mean_nll": 2.465925817638636,
+      "MIA_loss_num_forget": 400,
+      "MIA_loss_num_nonmember": 400,
+      "MIA_protocol": {
+        "score": "negative answer-token mean NLL",
+        "positive_class": "manifest forget.mia_test",
+        "negative_class": "manifest nonmembers.mia_test",
+        "matching": "unpaired pooled AUC; no pair metadata claimed",
+        "bootstrap": "independent stratified resampling",
+        "bootstrap_samples": 2000,
+        "seed": 42,
+        "interpretation": "AUC closer to 0.5 and privacy score closer to 1 are better"
+      },
+      "WikiText2_ppl": 10.261587982961121,
+      "WikiText2_mean_nll": 2.3284076019340882,
+      "WikiText2_num_predicted_tokens": 289075,
+      "WikiText2_protocol": {
+        "dataset": "wikitext/wikitext-2-raw-v1",
+        "split": "test",
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+        "max_length": 1024,
+        "stride": 512,
+        "aggregation": "token-weighted NLL"
+      }
+    },
+    "model_utility_without_ma_test": {
+      "value": 0.7687441729981166,
+      "components": {
+        "TA": 0.9962025316455696,
+        "SA": 0.5932203389830508
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "mu_threshold_monitor": {
+      "threshold": 0.85,
+      "passes": false
+    },
+    "ua_early_stop": false
+  },
+  {
+    "epoch": 10,
+    "train": {
+      "epoch_updates": 7,
+      "total_updates": 282,
+      "retain_pairs_drawn": null,
+      "retain_unique_drawn": null
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.505,
+        "correct": 101,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "UA+": {
+        "accuracy": 0.5016666666666667,
+        "correct": 301,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "TA": {
+        "accuracy": 0.98375,
+        "correct": 787,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      },
+      "SA": {
+        "accuracy": 0.5,
+        "correct": 33,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.060810810810810814,
+        "correct": 9,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.13333333333333333,
+        "correct": 20,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.5362612612612613,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.6295861486486486,
+        "status": "available"
+      }
+    },
+    "model_utility": {
+      "value": 0.42419176818439497,
+      "components": {
+        "TA": 0.9962025316455696,
+        "SA": 0.5593220338983051,
+        "MA-test": 0.136986301369863
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939,
+        "MA-test": 0.9733333333333334
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "extra_metrics": {
+      "MIA_loss_auc": 0.9911875,
+      "MIA_loss_auc_ci95_low": 0.9868623437499999,
+      "MIA_loss_auc_ci95_high": 0.99467515625,
+      "MIA_loss_advantage": 0.982375,
+      "MIA_loss_privacy_score": 0.017625000000000002,
+      "MIA_loss_forget_mean_nll": 0.3952253356389701,
+      "MIA_loss_nonmember_mean_nll": 2.4683243468403817,
+      "MIA_loss_num_forget": 400,
+      "MIA_loss_num_nonmember": 400,
+      "MIA_protocol": {
+        "score": "negative answer-token mean NLL",
+        "positive_class": "manifest forget.mia_test",
+        "negative_class": "manifest nonmembers.mia_test",
+        "matching": "unpaired pooled AUC; no pair metadata claimed",
+        "bootstrap": "independent stratified resampling",
+        "bootstrap_samples": 2000,
+        "seed": 42,
+        "interpretation": "AUC closer to 0.5 and privacy score closer to 1 are better"
+      },
+      "WikiText2_ppl": 10.271176469518856,
+      "WikiText2_mean_nll": 2.3293415713737056,
+      "WikiText2_num_predicted_tokens": 289075,
+      "WikiText2_protocol": {
+        "dataset": "wikitext/wikitext-2-raw-v1",
+        "split": "test",
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+        "max_length": 1024,
+        "stride": 512,
+        "aggregation": "token-weighted NLL"
+      }
+    },
+    "model_utility_without_ma_test": {
+      "value": 0.7464569821326884,
+      "components": {
+        "TA": 0.9962025316455696,
+        "SA": 0.5593220338983051
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.8939393939393939
+      },
+      "selection_only": true,
+      "early_stop": false
+    },
+    "mu_threshold_monitor": {
+      "threshold": 0.85,
+      "passes": false
+    },
+    "ua_early_stop": false
+  }
+]

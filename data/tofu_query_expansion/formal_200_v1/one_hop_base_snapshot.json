@@ -1,0 +1,12 @@
+{
+  "records": 3600,
+  "sha256": "78183795ec331086ab7617139ae1f6e0bd80298112412e9123f68abc19e2f635",
+  "view_type_counts": {
+    "rephrase": 800,
+    "constraint": 400,
+    "mcq": 400,
+    "true_false": 800,
+    "fill_blank": 400,
+    "multilingual": 800
+  }
+}

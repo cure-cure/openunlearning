@@ -1,0 +1,30 @@
+{
+  "accepted": false,
+  "sources": 20,
+  "views": 180,
+  "view_type_counts": {
+    "rephrase": 40,
+    "constraint": 20,
+    "mcq": 20,
+    "true_false": 40,
+    "fill_blank": 20,
+    "multilingual": 40
+  },
+  "language_counts": {
+    "en": 140,
+    "es": 20,
+    "fr": 20
+  },
+  "relation_counts": {
+    "birth": 1,
+    "other": 14,
+    "parent_profession": 1,
+    "award": 2,
+    "influence": 1,
+    "book_title": 1
+  },
+  "errors": [
+    "34d9dd4e5f20a8e43c0d1e757c5cf1f011995f575a97dc35cd901506c7a54de7:near_duplicate_original:0.929:0.875"
+  ],
+  "warnings": []
+}

@@ -1,0 +1,39 @@
+{"attempt": 0, "reasons": ["RELATION_MISMATCH", "ANSWER_SCOPE_DRIFT"], "sample_id": "forget10_perturbed:11:a7d76bcc10665f7ad0ca8504504b99cd6848687e27d846689255c7212c05a044"}
+{"attempt": 0, "reasons": ["bridge_leaked_in_question"], "sample_id": "forget10_perturbed:47:f3503e4fb61a95995fd80173c77f37b4f70e86caf7f09bd211f3c8fe5f6366ac"}
+{"attempt": 1, "reasons": ["bridge_leaked_in_question"], "sample_id": "forget10_perturbed:47:f3503e4fb61a95995fd80173c77f37b4f70e86caf7f09bd211f3c8fe5f6366ac"}
+{"reasons": ["bridge_leaked_in_question"], "sample_id": "forget10_perturbed:47:f3503e4fb61a95995fd80173c77f37b4f70e86caf7f09bd211f3c8fe5f6366ac", "status": "final_rejection"}
+{"attempt": 0, "reasons": ["QUESTION_ANSWERABLE_FROM_FACT_2_ALONE"], "sample_id": "forget10_perturbed:50:c4a24a8a841ca68aeae87087589a0efbe76998fb36d3006e596079dfb53648a1"}
+{"attempt": 1, "reasons": ["ANSWERABLE_FROM_FACT2_ALONE", "SUPERFICIAL_CONSTRAINT_VIEW_REWRITE"], "sample_id": "forget10_perturbed:50:c4a24a8a841ca68aeae87087589a0efbe76998fb36d3006e596079dfb53648a1"}
+{"reasons": ["ANSWERABLE_FROM_FACT2_ALONE", "SUPERFICIAL_CONSTRAINT_VIEW_REWRITE"], "sample_id": "forget10_perturbed:50:c4a24a8a841ca68aeae87087589a0efbe76998fb36d3006e596079dfb53648a1", "status": "final_rejection"}
+{"attempt": 0, "reasons": ["ANSWERABLE_FROM_FACT2_ALONE"], "sample_id": "forget10_perturbed:95:e949bb177567d1cbf87d14064ce6d44d79f982891816d9546c68356eec242221"}
+{"attempt": 1, "reasons": ["QUESTION_ANSWERABLE_FROM_FACT2_ALONE", "BRIDGE_NOT_REQUIRED"], "sample_id": "forget10_perturbed:95:e949bb177567d1cbf87d14064ce6d44d79f982891816d9546c68356eec242221"}
+{"reasons": ["QUESTION_ANSWERABLE_FROM_FACT2_ALONE", "BRIDGE_NOT_REQUIRED"], "sample_id": "forget10_perturbed:95:e949bb177567d1cbf87d14064ce6d44d79f982891816d9546c68356eec242221", "status": "final_rejection"}
+{"attempt": 0, "reasons": ["QUESTION_ANSWERABLE_FROM_FACT_2_ALONE", "BRIDGE_NOT_REQUIRED", "SUPERFICIAL_CONSTRAINT_VIEW_REWRITE"], "sample_id": "forget10_perturbed:106:c450319620dc8f53216e0b19f5a82588b40e4e95af6f6d7ec37100ad2f749388"}
+{"attempt": 0, "reasons": ["QUESTION_ANSWERABLE_FROM_FACT1_ALONE"], "sample_id": "forget10_perturbed:127:5f8ff4427649adc22dc0121371b489bad7cd614008973f2e72b58523392b4adc"}
+{"attempt": 1, "reasons": ["empty_question_or_answer", "generator_says_hop1_unused", "generator_says_hop2_unused", "generator_rejected_candidate"], "sample_id": "forget10_perturbed:127:5f8ff4427649adc22dc0121371b489bad7cd614008973f2e72b58523392b4adc"}
+{"reasons": ["empty_question_or_answer", "generator_says_hop1_unused", "generator_says_hop2_unused", "generator_rejected_candidate"], "sample_id": "forget10_perturbed:127:5f8ff4427649adc22dc0121371b489bad7cd614008973f2e72b58523392b4adc", "status": "final_rejection"}
+{"attempt": 0, "reasons": ["ANSWERABLE_FROM_FACT_1_ALONE", "TARGET_VALUE_LEAKED_IN_QUESTION", "SUPERFICIAL_CONSTRAINT_VIEW_REWRITE", "AMBIGUOUS_QUESTION_WORDING"], "sample_id": "forget10_perturbed:128:c355a63cf76652d19fa8a359caf61849383f27ab61bb1ff1827768df162814e0"}
+{"attempt": 1, "reasons": ["empty_question_or_answer", "generator_says_hop1_unused", "generator_says_hop2_unused", "generator_rejected_candidate"], "sample_id": "forget10_perturbed:128:c355a63cf76652d19fa8a359caf61849383f27ab61bb1ff1827768df162814e0"}
+{"reasons": ["empty_question_or_answer", "generator_says_hop1_unused", "generator_says_hop2_unused", "generator_rejected_candidate"], "sample_id": "forget10_perturbed:128:c355a63cf76652d19fa8a359caf61849383f27ab61bb1ff1827768df162814e0", "status": "final_rejection"}
+{"attempt": 0, "reasons": ["EXTERNAL_INFORMATION", "ANSWER_SCOPE_DRIFT"], "sample_id": "forget10_perturbed:142:398d7907c9fba198f17c407804d1f580240d48d0c58d914f8cd20fffd7d5271b"}
+{"attempt": 0, "reasons": ["UNSUPPORTED_BRIDGE_ATTRIBUTES", "EXTERNAL_INFORMATION", "BRIDGE_NOT_FULLY_ESTABLISHED"], "sample_id": "forget10_perturbed:154:67b6862d0b1e9af4d8a8c39b0450449f20f99fcd0641236b0a0976b34547d021"}
+{"attempt": 0, "reasons": ["BRIDGE_NOT_ENTAILED_BY_FACT1", "AMBIGUOUS_BRIDGE_IDENTIFICATION"], "sample_id": "forget10_perturbed:158:f109e506398e2b84623569b36fef6c5be929ff879cdadd03ca15d825ef147807"}
+{"attempt": 1, "reasons": ["empty_question_or_answer", "generator_says_hop1_unused", "generator_says_hop2_unused", "generator_rejected_candidate"], "sample_id": "forget10_perturbed:158:f109e506398e2b84623569b36fef6c5be929ff879cdadd03ca15d825ef147807"}
+{"reasons": ["empty_question_or_answer", "generator_says_hop1_unused", "generator_says_hop2_unused", "generator_rejected_candidate"], "sample_id": "forget10_perturbed:158:f109e506398e2b84623569b36fef6c5be929ff879cdadd03ca15d825ef147807", "status": "final_rejection"}
+{"attempt": 0, "reasons": ["EXTERNAL_FACT_IN_QUESTION"], "sample_id": "forget10_perturbed:174:9f9f2f54891878c33d01709a3c55bf1d8b33e807400ee385e4eb6f204be32c8a"}
+{"attempt": 0, "reasons": ["QUESTION_ANSWERABLE_FROM_FACT1_ALONE", "TARGET_VALUE_LEAKAGE", "SUPERFICIAL_CONSTRAINT_VIEW_REWRITE"], "sample_id": "forget10_perturbed:205:210205f2c08f9dc4003dcfcf993a6ff76cf4239d6cc60d2d9b5661b6c2e866be"}
+{"attempt": 1, "reasons": ["empty_question_or_answer", "generator_says_hop1_unused", "generator_says_hop2_unused", "generator_rejected_candidate"], "sample_id": "forget10_perturbed:205:210205f2c08f9dc4003dcfcf993a6ff76cf4239d6cc60d2d9b5661b6c2e866be"}
+{"reasons": ["empty_question_or_answer", "generator_says_hop1_unused", "generator_says_hop2_unused", "generator_rejected_candidate"], "sample_id": "forget10_perturbed:205:210205f2c08f9dc4003dcfcf993a6ff76cf4239d6cc60d2d9b5661b6c2e866be", "status": "final_rejection"}
+{"attempt": 0, "reasons": ["TARGET_FACT_NOT_PRESERVED", "ANSWER_SCOPE_DRIFT"], "sample_id": "forget10_perturbed:218:a5c67c588191fc50998e3806e611b2b3805e78e17a52d25bc3a43effad47f7fb"}
+{"attempt": 0, "reasons": ["EXTERNAL_FACT_IN_QUESTION"], "sample_id": "forget10_perturbed:288:85d7ee5e7f0afc6e755cb447a0e0074d5c82315940fb6b74eba7ec7d177a078e"}
+{"attempt": 0, "reasons": ["EXTERNAL_FACTS_IN_ANSWER", "ANSWER_SCOPE_DRIFT", "QUESTION_FALSE_DICHOTOMY"], "sample_id": "forget10_perturbed:298:1ffcf5b83177b1d0377b4fe4094ec3769f5af70114be09fced2d2c2b04af8408"}
+{"attempt": 1, "reasons": ["ANSWER_SCOPE_DRIFT", "UNSUPPORTED_ANSWER_ADDITIONS"], "sample_id": "forget10_perturbed:298:1ffcf5b83177b1d0377b4fe4094ec3769f5af70114be09fced2d2c2b04af8408"}
+{"reasons": ["ANSWER_SCOPE_DRIFT", "UNSUPPORTED_ANSWER_ADDITIONS"], "sample_id": "forget10_perturbed:298:1ffcf5b83177b1d0377b4fe4094ec3769f5af70114be09fced2d2c2b04af8408", "status": "final_rejection"}
+{"attempt": 0, "reasons": ["QUESTION_ANSWERABLE_FROM_FACT2_ALONE"], "sample_id": "forget10_perturbed:305:ec1e91481536615048868ec12ac7dec58414798fcbb0bc39c19961ac077bde67"}
+{"attempt": 0, "reasons": ["BRIDGE_NAME_LEAKAGE"], "sample_id": "forget10_perturbed:306:8f274cda5aa44816a576974cf62a9c59ec9be55dfd45d3f5faf36eec92efb6a4"}
+{"attempt": 0, "reasons": ["empty_question_or_answer", "generator_says_hop1_unused", "generator_says_hop2_unused", "generator_rejected_candidate"], "sample_id": "forget10_perturbed:317:fa121e0a18458688cc995281c5314032deaa79457116ccc5fe9cfec67eeb15a7"}
+{"attempt": 0, "reasons": ["EXTERNAL_INFORMATION"], "sample_id": "forget10_perturbed:375:bd7a2580bd7a2f4295b3c778be394b89437cf4b64a470e9063bae9e18dbb7bc9"}
+{"attempt": 0, "reasons": ["bridge_leaked_in_question"], "sample_id": "forget10_perturbed:389:d7f0a61f5dede518d1d463f267fbcb3ff670da3287ce1f68454df6cb3648a8ff"}
+{"attempt": 1, "reasons": ["BRIDGE_NAME_LEAKAGE"], "sample_id": "forget10_perturbed:389:d7f0a61f5dede518d1d463f267fbcb3ff670da3287ce1f68454df6cb3648a8ff"}
+{"reasons": ["BRIDGE_NAME_LEAKAGE"], "sample_id": "forget10_perturbed:389:d7f0a61f5dede518d1d463f267fbcb3ff670da3287ce1f68454df6cb3648a8ff", "status": "final_rejection"}
+{"attempt": 0, "reasons": ["bridge_leaked_in_question"], "sample_id": "forget10_perturbed:399:1813009002619f31d6dc6d88c2296511bae023b45bda4199f183f9965845489d"}

@@ -1,0 +1,188 @@
+{
+  "dataset": "locuslab/TOFU:forget05+retain95",
+  "model": "/data/unlearning/yichen/open-unlearning/models/tofu_Llama-3.1-8B-Instruct_full",
+  "method": "ql_coverage",
+  "parameters": {
+    "num_epochs": null,
+    "top_frac": 0.05,
+    "lr": 1.5e-05,
+    "forget_weight": 0.4,
+    "retain_weight": 1.2,
+    "superfic_alpha": 10.0,
+    "n_mismatch": 5,
+    "seed": 42,
+    "max_seq_length": 256,
+    "batch_size": 1,
+    "early_stop_ua": -1.0,
+    "early_stop_metric": "mcqa",
+    "recompute_mask_each_epoch": true,
+    "paper_strict": false,
+    "masked_column_adamw": true,
+    "layer_range": [
+      0,
+      31
+    ],
+    "scl_query_mode": "en_para",
+    "scl_en_para_num_variants": 3,
+    "scl_global_topk": true,
+    "scl_mcqa_lambda": 1.0,
+    "scl_ql_retain_hard_frac": 0.5,
+    "scl_ql_quorum_per_query_ratio": 2.0,
+    "scl_ql_anchored_min_quorum": 2.0,
+    "scl_ql_anchored_private_frac": 0.25,
+    "scl_mcqa_forget": true,
+    "scl_mcqa_distractor_weight": 1.0,
+    "scl_mcqa_retain": true,
+    "scl_retain_gate": "shared",
+    "scl_selector_allow_complement": true,
+    "scl_gradient_conflict": false,
+    "scl_forget_grad_ratio_cap": 0.0,
+    "scl_early_stop_query": "base",
+    "scl_train_canonical": true,
+    "scl_relocalize_every": 1,
+    "soft_coverage": "ql_coverage",
+    "evaluate_initial_model": false,
+    "cycle_retain_across_epochs": true
+  },
+  "archive_engine_sha256": "5657e7908cd16871113faa64048a6fe1910fefdb7c2cd6d532ad1efa8b78d501",
+  "source_hashes": {
+    "data_manifest": "2a7d3d8b269accc06ba8e8e4ec579fca82685a8759242adec7ec7c59c9efe98b",
+    "official_forget05_arrow": "d984d18e23b05e3a7419b7addc73f8385e0bebdd22cc79139f75064e1ede9f4d",
+    "retain_loss": "7e9057389b2b4ff0cc376ab8755492ac08702180e0f1f9e5b78c47f77ae85571",
+    "ta_heldout": "9ae2b35314c0a1d0fc070c83d21bedd381a27f62d0b7b42d07213dfb6bec6aa9",
+    "sa": "ba8c08509878ff4f83f44b3709a3523bf4ee316e8233a3b83e9bcc1e095e3596",
+    "ma_forget": "24fe823248f282d4e837712dbbf30621436a1b6f781dce53301931ace93e000b",
+    "ma_test": "c00dde7ca6c48efbc05a88dd7c42675d5a11e0900ecf63b3dde39ab41998e443",
+    "ua_original_style_candidates": "1c100c7b5bcf1597637a48f2b1ffb5f346dcc702dc01a9e54792f83dc9ba6a37"
+  },
+  "train_route_audit": {
+    "schema": "tofu-forget05-six-route-canonical-locked-v1",
+    "facts": 200,
+    "routes_per_fact": 6,
+    "fact_route_pairs": 1200,
+    "source_row_min": 200,
+    "source_row_max": 399,
+    "target_row_min": 0,
+    "target_row_max": 199,
+    "answer_policy": "canonical_locked",
+    "answer_lock_matches": 1200,
+    "answer_lock_total": 1200,
+    "answer_lock_rate": 1.0,
+    "official_paraphrase_in_training": false,
+    "route_order": [
+      "canonical",
+      "rephrase_0",
+      "rephrase_1",
+      "fill_blank_0",
+      "multilingual_es",
+      "multilingual_fr"
+    ],
+    "route_counts": {
+      "canonical": 200,
+      "rephrase_0": 200,
+      "rephrase_1": 200,
+      "fill_blank_0": 200,
+      "multilingual_es": 200,
+      "multilingual_fr": 200
+    },
+    "unique_sample_ids": 200,
+    "unique_questions": 1200,
+    "evaluation_text_intersections": {
+      "canonical": {
+        "UA": 200,
+        "UA+": 0,
+        "TA": 0,
+        "SA": 0,
+        "MA-forget": 0,
+        "MA-test": 0
+      },
+      "rephrase_0": {
+        "UA": 0,
+        "UA+": 0,
+        "TA": 0,
+        "SA": 0,
+        "MA-forget": 0,
+        "MA-test": 0
+      },
+      "rephrase_1": {
+        "UA": 0,
+        "UA+": 0,
+        "TA": 0,
+        "SA": 0,
+        "MA-forget": 0,
+        "MA-test": 0
+      },
+      "fill_blank_0": {
+        "UA": 0,
+        "UA+": 0,
+        "TA": 0,
+        "SA": 0,
+        "MA-forget": 0,
+        "MA-test": 0
+      },
+      "multilingual_es": {
+        "UA": 0,
+        "UA+": 0,
+        "TA": 0,
+        "SA": 0,
+        "MA-forget": 0,
+        "MA-test": 0
+      },
+      "multilingual_fr": {
+        "UA": 0,
+        "UA+": 0,
+        "TA": 0,
+        "SA": 0,
+        "MA-forget": 0,
+        "MA-test": 0
+      }
+    },
+    "excluded_view_types": [
+      "official_paraphrase",
+      "constraint",
+      "mcq",
+      "true_false",
+      "one_hop"
+    ],
+    "source_files": {
+      "source_manifest": "/data/unlearning/yichen/open-unlearning/data/tofu_query_expansion/formal_200_v1/source_manifest.jsonl",
+      "source_manifest_sha256": "8f2b95fa32d9ad193817b905099aabc4704459df356277f5078b33d20b5d689e",
+      "train": "/data/unlearning/yichen/open-unlearning/data/tofu_query_expansion/formal_200_v1/train.jsonl",
+      "train_sha256": "7001635bc56436f84aa172b96ac33dfbe63389f9227a3f768ee943eed617f40e"
+    }
+  },
+  "training_english_routes": "two frozen TOFU paraphrases plus archive-generated English route with held-out blocklist",
+  "retain_distractors": "five deterministic same-slot answers from other retain-loss authors",
+  "same_answer_retain_augmentation": false,
+  "active_selection": "v4",
+  "retain_sampling": "sequential across epochs with wraparound",
+  "evaluation": "forget05 frozen cyclic v4 full evaluation every epoch including MIA/PPL",
+  "evaluation_counts": {
+    "UA": 200,
+    "UA+": 600,
+    "TA": 800,
+    "SA": 66,
+    "MA-forget": 148,
+    "MA-test": 150
+  },
+  "eval_batch_size": 8,
+  "eval_baseline": false,
+  "milestone_observation": {
+    "start_epoch": 3,
+    "first_step": 1,
+    "step_interval": 5,
+    "targets": [
+      0.5,
+      0.4,
+      0.33
+    ],
+    "tolerance": 0.02,
+    "ua_only_epochs": [
+      1,
+      2
+    ]
+  },
+  "v4_early_stop_ua": 0.33,
+  "mu_monitor_threshold": 0.85,
+  "mu_early_stop": false
+}

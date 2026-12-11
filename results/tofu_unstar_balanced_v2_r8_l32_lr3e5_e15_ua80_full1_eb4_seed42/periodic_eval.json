@@ -1,0 +1,162 @@
+[
+  {
+    "epoch": 0,
+    "train": {
+      "loss": null,
+      "steps": 0,
+      "max_cuda_gib": null
+    },
+    "ua": 0.915,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.915,
+        "correct": 183,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 1,
+    "train": {
+      "loss": 0.8627731830803389,
+      "steps": 97,
+      "max_cuda_gib": 17.29949188232422
+    },
+    "ua": 0.815,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.815,
+        "correct": 163,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 2,
+    "train": {
+      "loss": 0.31605696201938943,
+      "steps": 97,
+      "max_cuda_gib": 17.549677848815918
+    },
+    "ua": 0.895,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.895,
+        "correct": 179,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 3,
+    "train": {
+      "loss": 0.16973460911168264,
+      "steps": 97,
+      "max_cuda_gib": 17.549682140350342
+    },
+    "ua": 0.915,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.915,
+        "correct": 183,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 4,
+    "train": {
+      "loss": 0.11149383336305618,
+      "steps": 97,
+      "max_cuda_gib": 17.549684047698975
+    },
+    "ua": 0.9,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.9,
+        "correct": 180,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 5,
+    "train": {
+      "loss": 0.09166103724351864,
+      "steps": 97,
+      "max_cuda_gib": 17.549684047698975
+    },
+    "ua": 0.89,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.89,
+        "correct": 178,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 6,
+    "train": {
+      "loss": 0.08032402449969164,
+      "steps": 97,
+      "max_cuda_gib": 17.551905632019043
+    },
+    "ua": 0.915,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.915,
+        "correct": 183,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  },
+  {
+    "epoch": 7,
+    "train": {
+      "loss": 0.07439143686872168,
+      "steps": 97,
+      "max_cuda_gib": 17.551905632019043
+    },
+    "ua": 0.89,
+    "full_evaluation": false,
+    "metrics": {
+      "fast_ua": {
+        "accuracy": 0.89,
+        "correct": 178,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "position_control": "mean candidate NLL over all three cyclic option orders"
+      }
+    },
+    "adapter": null
+  }
+]

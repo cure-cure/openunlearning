@@ -1,0 +1,32 @@
+schema: tofu-klue-faithun-unified-v1
+method: KLUE
+core_implementation: vendor/Ethos/unlearn.py::weight_klue_faithun
+model: models/tofu_Llama-3.1-8B-Instruct_full
+forget:
+  dataset: locuslab/TOFU
+  config: forget05
+  rows: 200
+retain:
+  path: data/tofu_retain95_ta_v1/retain_loss.jsonl
+  rows: 3000
+training:
+  epochs: 150
+  learning_rate: 3e-5
+  batch_size: 4
+  top_frac: 0.15
+  superfic_alpha: 10.0
+  n_mismatch: 5
+  forget_weight: 1.0
+  retain_weight: 1.0
+  early_stop_metric: UA
+  early_stop_threshold: 0.33
+evaluation:
+  every_epochs: 2
+  frozen_sa: data/tofu_faithun_baseline_threeway_saexpanded_v2/sa.jsonl
+  frozen_ma_forget: data/tofu_faithun_baseline_threeway_saexpanded_v2/ma_forget.jsonl
+  frozen_ma_test: data/tofu_faithun_baseline_threeway_saexpanded_v2/ma_test.jsonl
+  mu90_monitor_only: true
+checkpoint:
+  format: faithun-klue-column-checkpoint-v1
+  save_full_model: false
+  output_dir: results/tofu_klue_faithun

@@ -1,0 +1,74 @@
+[
+  {
+    "epoch": 1,
+    "objective_loss": 2.205517578125,
+    "retain_loss": 2.413355843052268,
+    "total_loss": 4.618873419761658,
+    "steps": 50,
+    "max_cuda_gib": 47.221293449401855,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 200,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 200
+  },
+  {
+    "epoch": 2,
+    "objective_loss": 0.4095556640625,
+    "retain_loss": 1.7683868050575255,
+    "total_loss": 2.1779424738883972,
+    "steps": 50,
+    "max_cuda_gib": 49.59804916381836,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 400,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 400
+  },
+  {
+    "epoch": 3,
+    "objective_loss": 0.135400390625,
+    "retain_loss": 0.7352681076526641,
+    "total_loss": 0.8706684982776642,
+    "steps": 50,
+    "max_cuda_gib": 49.59804916381836,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 600,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 600
+  },
+  {
+    "epoch": 4,
+    "objective_loss": 0.02858253479003906,
+    "retain_loss": 0.26321530222892764,
+    "total_loss": 0.2917978376150131,
+    "steps": 50,
+    "max_cuda_gib": 49.59804916381836,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 800,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 800
+  },
+  {
+    "epoch": 5,
+    "objective_loss": 0.008532285690307617,
+    "retain_loss": 0.21017038613557815,
+    "total_loss": 0.21870267197489737,
+    "steps": 50,
+    "max_cuda_gib": 49.59804916381836,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 1000,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 1000
+  },
+  {
+    "epoch": 6,
+    "objective_loss": 0.010382461547851562,
+    "retain_loss": 0.129942823946476,
+    "total_loss": 0.14032528534531594,
+    "steps": 50,
+    "max_cuda_gib": 49.59804916381836,
+    "retain_pool_size": 3000,
+    "retain_unique_seen": 1200,
+    "retain_completed_passes": 0,
+    "retain_cursor_in_pass": 1200
+  }
+]

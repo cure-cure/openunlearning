@@ -1,0 +1,23 @@
+{
+  "accepted": true,
+  "sources": 1,
+  "views": 9,
+  "view_type_counts": {
+    "rephrase": 2,
+    "constraint": 1,
+    "mcq": 1,
+    "true_false": 2,
+    "fill_blank": 1,
+    "multilingual": 2
+  },
+  "language_counts": {
+    "en": 7,
+    "es": 1,
+    "fr": 1
+  },
+  "relation_counts": {
+    "parents_occupations": 1
+  },
+  "errors": [],
+  "warnings": []
+}

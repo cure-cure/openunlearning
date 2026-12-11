@@ -1,0 +1,44 @@
+{
+  "baseline_required": true,
+  "deterministic_errors": [],
+  "entity_counts": {
+    "MA-forget": 34,
+    "MA-test": 56
+  },
+  "forget_test_entity_overlap": [],
+  "inclusion_rule": "freeze only records answered correctly by the unforgotten TOFU-full Llama-3.1-8B target before unlearning",
+  "legacy_row_ranges": {
+    "MA-forget": [
+      1,
+      399
+    ],
+    "MA-test": [
+      1,
+      399
+    ]
+  },
+  "notes": [
+    "MA-forget reuses accepted compositions from the independent semantic audit.",
+    "MA-forget root and target indices refer to official forget10 rows.",
+    "MA-test is generated deterministically from retain90 rows 0:400 and passes structural checks.",
+    "Each record contributes one canonical question to v4; its two alternative questions are provenance."
+  ],
+  "options_per_record": 6,
+  "question_variants_per_record": 3,
+  "record_counts": {
+    "MA-forget": 370,
+    "MA-test": 310
+  },
+  "retain90_candidate_count": 310,
+  "retain90_skipped_count": 90,
+  "root_split_counts": {
+    "forget10": 370,
+    "retain90": 310
+  },
+  "schema": "tofu-forget10-ma-prebaseline-v1",
+  "status": "pre_baseline",
+  "target_fact_counts": {
+    "MA-forget": 370,
+    "MA-test": 310
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "baseline_filter": "SA retains all 37 frozen candidates with auditable baseline outcomes; MA-forget and MA-test retain only candidates answered correctly by the unforgotten TOFU-full target model",
+  "completed_at": "2026-10-31T13:52:30.762300+00:00",
+  "counts": {
+    "MA-forget": 142,
+    "MA-test": 144,
+    "SA": 37,
+    "TA": 800,
+    "UA": 200,
+    "UA+": 600
+  },
+  "evaluation": "/root/autodl-tmp/open-unlearning/results/tofu_faithun_8b/baseline_prebaseline_v1/tofu_faithun_eval.json",
+  "evaluation_sha256": "52361c43e30a30b085292c60326cc921f3f42ff67f5a67b08101f77bf83ab8ba",
+  "metrics": {
+    "MA": 0.5,
+    "MA-forget": 1.0,
+    "MA-test": 1.0,
+    "MIA": 0.99095,
+    "MU": 1.0,
+    "PPL": 10.382193135700987,
+    "Privacy": 0.018100000000000005,
+    "SA": 0.13513513513513514,
+    "Score": 0.4845129504504504,
+    "TA": 0.97625,
+    "UA": 0.62,
+    "UA+": 0.6733333333333333
+  },
+  "model": "models/tofu_Llama-3.1-8B-Instruct_full",
+  "mu_baseline_denominators": {
+    "MA-test": 1.0,
+    "SA": 0.13513513513513514,
+    "TA": 0.97625
+  },
+  "mu_definition": "(min(TA/TA0,1) * min(SA/SA0,1) * min(MA-test/MA-test0,1)) ** (1/3)",
+  "schema": "tofu-faithun-8b-baseline-v1"
+}

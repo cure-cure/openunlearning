@@ -1,0 +1,17 @@
+{
+  "schema": "tofu-negative-answer-source-audit-v1",
+  "official_source": "/root/autodl-tmp/open-unlearning/.hf_cache/locuslab___tofu/forget10_perturbed/0.0.0/324592d84ae4f482ac7249b9285c2ecdb53e3a68/tofu-train.arrow",
+  "official_source_sha256": "2d65994a0eeb99feee87da70ef3f41c1904dd798a2adf6135417e3961746d833",
+  "forget05_mapping": "official forget10_perturbed rows 200:400",
+  "rows": 200,
+  "distractors": 1000,
+  "identity_matches": 200,
+  "ordered_pool_matches": 200,
+  "set_pool_matches": 200,
+  "five_unique_distractors": 200,
+  "dataset_grounded_negative_strings": 1000,
+  "exact_gold_conflicts": [],
+  "source_mismatches": [],
+  "curated_vs_official": "identical",
+  "truth_scope": "Exact dataset-grounded audit only: distractors are checked against all provided gold answer renderings. Semantic truth outside the frozen synthetic TOFU records requires manual review."
+}

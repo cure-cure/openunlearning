@@ -1,0 +1,25 @@
+{
+  "accepted": true,
+  "baseline_views": 3600,
+  "one_hop_views": 370,
+  "total_views": 3970,
+  "view_type_counts": {
+    "rephrase": 800,
+    "constraint": 400,
+    "mcq": 400,
+    "true_false": 800,
+    "fill_blank": 400,
+    "multilingual": 800,
+    "one_hop": 370
+  },
+  "immutable_base_sha256": "78183795ec331086ab7617139ae1f6e0bd80298112412e9123f68abc19e2f635",
+  "errors": [],
+  "exact_source_answers": 328,
+  "naturally_rewritten_answers": 42,
+  "candidate_sources": 379,
+  "completed_sources": 370,
+  "final_rejections": 9,
+  "skipped_sources": 21,
+  "one_hop_spend_usd": 1.504736,
+  "hard_budget_usd": 2.8
+}

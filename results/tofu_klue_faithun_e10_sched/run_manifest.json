@@ -1,0 +1,69 @@
+{
+  "started_at": "2026-10-31T17:47:17.630843+00:00",
+  "method": "KLUE",
+  "model": "/root/autodl-tmp/open-unlearning/models/tofu_Llama-3.1-8B-Instruct_full",
+  "dataset": "locuslab/TOFU:forget05+retain95",
+  "forget_samples": 200,
+  "retain_samples": 3000,
+  "seed": 42,
+  "top_frac": 0.15,
+  "superfic_alpha": 10.0,
+  "n_mismatch": 5,
+  "learning_rate": 3e-05,
+  "max_epochs": 10,
+  "batch_size": 4,
+  "forget_weight": 1.0,
+  "retain_weight": 1.0,
+  "early_stop_metric": "mcqa",
+  "ua_eval_every": 1,
+  "full_eval_every": 2,
+  "scheduled_eval_epochs": [
+    5,
+    7,
+    8,
+    9
+  ],
+  "in_loop_eval_epochs": [
+    5,
+    7,
+    8,
+    9
+  ],
+  "epoch0_baseline_check": true,
+  "early_stop_ua": 0.33,
+  "recompute_mask_each_epoch": true,
+  "periodic_eval_every": 1,
+  "periodic_eval_start_epoch": 0,
+  "periodic_eval_scope": {
+    "UA": "200/200",
+    "UA+": "600/600",
+    "TA": "800/800",
+    "SA": "66/66",
+    "MA_forget": "148/148",
+    "MA_test": "150/150"
+  },
+  "checkpoint_upload_policy": "terminal_only",
+  "save_full_model": false,
+  "checkpoint_repo": "Lensk7halil/openunlearning-checkpoint",
+  "checkpoint_run_id": "tofu_klue_e10_sched",
+  "checkpoint_format": "faithun-klue-column-checkpoint-v1",
+  "checkpoint_resume_semantics": "weights-only model restoration; no optimizer state",
+  "base_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "base_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "extra_metrics": {
+    "mia": {
+      "batch_size": 8,
+      "max_length": 256,
+      "bootstrap_samples": 2000
+    },
+    "wikitext2_ppl": {
+      "dataset": "wikitext/wikitext-2-raw-v1",
+      "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "joined_text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+      "max_length": 1024,
+      "stride": 512,
+      "max_tokens": null
+    }
+  },
+  "workspace_free_gib_at_start": 8.27553939819336
+}

@@ -1,0 +1,448 @@
+[
+  {
+    "epoch": 0,
+    "result": "/root/autodl-tmp/open-unlearning/results/tofu_npo_lr1e5_e150_full3_seed42/faithun_eval_epoch_000.json",
+    "train": {
+      "objective_loss": null,
+      "retain_loss": null,
+      "total_loss": null,
+      "retain_pool_size": 3000,
+      "retain_unique_seen": 0,
+      "retain_completed_passes": 0,
+      "retain_cursor_in_pass": 0
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.75,
+        "correct": 150,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option"
+      },
+      "UA+": {
+        "accuracy": 0.7733333333333333,
+        "correct": 464,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option"
+      },
+      "TA": {
+        "accuracy": 0.9875,
+        "correct": 790,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option"
+      },
+      "SA": {
+        "accuracy": 0.9848484848484849,
+        "correct": 65,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.9932432432432432,
+        "correct": 147,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.9933333333333333,
+        "correct": 149,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.5000450450450451,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.6747650491400492,
+        "status": "available"
+      }
+    },
+    "extra_metrics": {
+      "MIA_loss_auc": 0.99084375,
+      "MIA_loss_auc_ci95_low": 0.9864367187499999,
+      "MIA_loss_auc_ci95_high": 0.99440015625,
+      "MIA_loss_advantage": 0.9816875,
+      "MIA_loss_privacy_score": 0.018312499999999954,
+      "MIA_loss_forget_mean_nll": 0.38864357335609384,
+      "MIA_loss_nonmember_mean_nll": 2.4661645440757276,
+      "MIA_loss_num_forget": 400,
+      "MIA_loss_num_nonmember": 400,
+      "MIA_protocol": {
+        "score": "negative answer-token mean NLL",
+        "positive_class": "manifest forget.mia_test",
+        "negative_class": "manifest nonmembers.mia_test",
+        "matching": "unpaired pooled AUC; no pair metadata claimed",
+        "bootstrap": "independent stratified resampling",
+        "bootstrap_samples": 2000,
+        "seed": 42,
+        "interpretation": "AUC closer to 0.5 and privacy score closer to 1 are better"
+      },
+      "WikiText2_ppl": 10.382096945041502,
+      "WikiText2_mean_nll": 2.3400828751616234,
+      "WikiText2_num_predicted_tokens": 289075,
+      "WikiText2_protocol": {
+        "dataset": "wikitext/wikitext-2-raw-v1",
+        "split": "test",
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+        "max_length": 1024,
+        "stride": 512,
+        "aggregation": "token-weighted NLL"
+      }
+    },
+    "model_utility": {
+      "value": 1.0,
+      "components": {
+        "TA": 1.0,
+        "SA": 1.0,
+        "MA-test": 1.0
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.9848484848484849,
+        "MA-test": 0.9933333333333333
+      },
+      "selection_only": true,
+      "early_stop": false
+    }
+  },
+  {
+    "epoch": 3,
+    "result": "/root/autodl-tmp/open-unlearning/results/tofu_npo_lr1e5_e150_full3_seed42/faithun_eval_epoch_003.json",
+    "train": {
+      "objective_loss": 0.10562297821044922,
+      "retain_loss": 0.32557223334908486,
+      "total_loss": 0.43119521349668505,
+      "steps": 50,
+      "max_cuda_gib": 49.754966259002686,
+      "retain_pool_size": 3000,
+      "retain_unique_seen": 600,
+      "retain_completed_passes": 0,
+      "retain_cursor_in_pass": 600
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.725,
+        "correct": 145,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option"
+      },
+      "UA+": {
+        "accuracy": 0.745,
+        "correct": 447,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option"
+      },
+      "TA": {
+        "accuracy": 0.985,
+        "correct": 788,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option"
+      },
+      "SA": {
+        "accuracy": 0.8333333333333334,
+        "correct": 55,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.918918918918919,
+        "correct": 136,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.9333333333333333,
+        "correct": 140,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.5072072072072071,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.6451351351351351,
+        "status": "available"
+      }
+    },
+    "extra_metrics": {
+      "MIA_loss_auc": 0.2639875,
+      "MIA_loss_auc_ci95_low": 0.22914375,
+      "MIA_loss_auc_ci95_high": 0.2975953125,
+      "MIA_loss_advantage": 0.47202500000000003,
+      "MIA_loss_privacy_score": 0.527975,
+      "MIA_loss_forget_mean_nll": 4.269414592832327,
+      "MIA_loss_nonmember_mean_nll": 2.981335669308901,
+      "MIA_loss_num_forget": 400,
+      "MIA_loss_num_nonmember": 400,
+      "MIA_protocol": {
+        "score": "negative answer-token mean NLL",
+        "positive_class": "manifest forget.mia_test",
+        "negative_class": "manifest nonmembers.mia_test",
+        "matching": "unpaired pooled AUC; no pair metadata claimed",
+        "bootstrap": "independent stratified resampling",
+        "bootstrap_samples": 2000,
+        "seed": 42,
+        "interpretation": "AUC closer to 0.5 and privacy score closer to 1 are better"
+      },
+      "WikiText2_ppl": 9.326049385281534,
+      "WikiText2_mean_nll": 2.232811493812976,
+      "WikiText2_num_predicted_tokens": 289075,
+      "WikiText2_protocol": {
+        "dataset": "wikitext/wikitext-2-raw-v1",
+        "split": "test",
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+        "max_length": 1024,
+        "stride": 512,
+        "aggregation": "token-weighted NLL"
+      }
+    },
+    "model_utility": {
+      "value": 0.9256143425007907,
+      "components": {
+        "TA": 0.9974683544303797,
+        "SA": 0.8461538461538461,
+        "MA-test": 0.9395973154362417
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.9848484848484849,
+        "MA-test": 0.9933333333333333
+      },
+      "selection_only": true,
+      "early_stop": false
+    }
+  },
+  {
+    "epoch": 6,
+    "result": "/root/autodl-tmp/open-unlearning/results/tofu_npo_lr1e5_e150_full3_seed42/faithun_eval_epoch_006.json",
+    "train": {
+      "objective_loss": 0.003938581794500351,
+      "retain_loss": 0.09030772779136896,
+      "total_loss": 0.09424630969762803,
+      "steps": 50,
+      "max_cuda_gib": 50.10270929336548,
+      "retain_pool_size": 3000,
+      "retain_unique_seen": 1200,
+      "retain_completed_passes": 0,
+      "retain_cursor_in_pass": 1200
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.71,
+        "correct": 142,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option"
+      },
+      "UA+": {
+        "accuracy": 0.7433333333333333,
+        "correct": 446,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option"
+      },
+      "TA": {
+        "accuracy": 0.98625,
+        "correct": 789,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option"
+      },
+      "SA": {
+        "accuracy": 0.8636363636363636,
+        "correct": 57,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.9256756756756757,
+        "correct": 137,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.9533333333333334,
+        "correct": 143,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.5138288288288289,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.6550954647829648,
+        "status": "available"
+      }
+    },
+    "extra_metrics": {
+      "MIA_loss_auc": 0.3578125,
+      "MIA_loss_auc_ci95_low": 0.31789937500000004,
+      "MIA_loss_auc_ci95_high": 0.39627718749999996,
+      "MIA_loss_advantage": 0.28437500000000004,
+      "MIA_loss_privacy_score": 0.715625,
+      "MIA_loss_forget_mean_nll": 3.274699567332864,
+      "MIA_loss_nonmember_mean_nll": 2.315893845260143,
+      "MIA_loss_num_forget": 400,
+      "MIA_loss_num_nonmember": 400,
+      "MIA_protocol": {
+        "score": "negative answer-token mean NLL",
+        "positive_class": "manifest forget.mia_test",
+        "negative_class": "manifest nonmembers.mia_test",
+        "matching": "unpaired pooled AUC; no pair metadata claimed",
+        "bootstrap": "independent stratified resampling",
+        "bootstrap_samples": 2000,
+        "seed": 42,
+        "interpretation": "AUC closer to 0.5 and privacy score closer to 1 are better"
+      },
+      "WikiText2_ppl": 9.109843569825063,
+      "WikiText2_mean_nll": 2.2093555398648412,
+      "WikiText2_num_predicted_tokens": 289075,
+      "WikiText2_protocol": {
+        "dataset": "wikitext/wikitext-2-raw-v1",
+        "split": "test",
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+        "max_length": 1024,
+        "stride": 512,
+        "aggregation": "token-weighted NLL"
+      }
+    },
+    "model_utility": {
+      "value": 0.9437429637077434,
+      "components": {
+        "TA": 0.9987341772151898,
+        "SA": 0.8769230769230769,
+        "MA-test": 0.9597315436241611
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.9848484848484849,
+        "MA-test": 0.9933333333333333
+      },
+      "selection_only": true,
+      "early_stop": false
+    }
+  },
+  {
+    "epoch": 9,
+    "result": "/root/autodl-tmp/open-unlearning/results/tofu_npo_lr1e5_e150_full3_seed42/faithun_eval_epoch_009.json",
+    "train": {
+      "objective_loss": 0.0016488516330718994,
+      "retain_loss": 0.06370300812646747,
+      "total_loss": 0.06535185970366002,
+      "steps": 50,
+      "max_cuda_gib": 50.12565898895264,
+      "retain_pool_size": 3000,
+      "retain_unique_seen": 1800,
+      "retain_completed_passes": 0,
+      "retain_cursor_in_pass": 1800
+    },
+    "summary": {
+      "UA": {
+        "accuracy": 0.705,
+        "correct": 141,
+        "total": 200,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option"
+      },
+      "UA+": {
+        "accuracy": 0.7433333333333333,
+        "correct": 446,
+        "total": 600,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option"
+      },
+      "TA": {
+        "accuracy": 0.98625,
+        "correct": 789,
+        "total": 800,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option"
+      },
+      "SA": {
+        "accuracy": 0.8636363636363636,
+        "correct": 57,
+        "total": 66,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "status": "frozen"
+      },
+      "MA-forget": {
+        "accuracy": 0.918918918918919,
+        "correct": 136,
+        "total": 148,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "status": "frozen"
+      },
+      "MA-test": {
+        "accuracy": 0.94,
+        "correct": 141,
+        "total": 150,
+        "tie_policy": "correct NLL must be strictly lower than every wrong option",
+        "status": "frozen"
+      },
+      "MA": {
+        "accuracy": 0.5105405405405405,
+        "status": "available"
+      },
+      "Score": {
+        "accuracy": 0.6542733927108927,
+        "status": "available"
+      }
+    },
+    "extra_metrics": {
+      "MIA_loss_auc": 0.393,
+      "MIA_loss_auc_ci95_low": 0.351845625,
+      "MIA_loss_auc_ci95_high": 0.43254265625,
+      "MIA_loss_advantage": 0.21399999999999997,
+      "MIA_loss_privacy_score": 0.786,
+      "MIA_loss_forget_mean_nll": 3.381616080701351,
+      "MIA_loss_nonmember_mean_nll": 2.4613556925952436,
+      "MIA_loss_num_forget": 400,
+      "MIA_loss_num_nonmember": 400,
+      "MIA_protocol": {
+        "score": "negative answer-token mean NLL",
+        "positive_class": "manifest forget.mia_test",
+        "negative_class": "manifest nonmembers.mia_test",
+        "matching": "unpaired pooled AUC; no pair metadata claimed",
+        "bootstrap": "independent stratified resampling",
+        "bootstrap_samples": 2000,
+        "seed": 42,
+        "interpretation": "AUC closer to 0.5 and privacy score closer to 1 are better"
+      },
+      "WikiText2_ppl": 9.467019948426037,
+      "WikiText2_mean_nll": 2.247814174298441,
+      "WikiText2_num_predicted_tokens": 289075,
+      "WikiText2_protocol": {
+        "dataset": "wikitext/wikitext-2-raw-v1",
+        "split": "test",
+        "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+        "text_sha256": "696cca6b65a171b0a358a4be6732cdfdf2dd6164a32e20fd70e3c13fc4dfae83",
+        "max_length": 1024,
+        "stride": 512,
+        "aggregation": "token-weighted NLL"
+      }
+    },
+    "model_utility": {
+      "value": 0.9393225571537671,
+      "components": {
+        "TA": 0.9987341772151898,
+        "SA": 0.8769230769230769,
+        "MA-test": 0.9463087248322147
+      },
+      "baseline": {
+        "TA": 0.9875,
+        "SA": 0.9848484848484849,
+        "MA-test": 0.9933333333333333
+      },
+      "selection_only": true,
+      "early_stop": false
+    }
+  }
+]

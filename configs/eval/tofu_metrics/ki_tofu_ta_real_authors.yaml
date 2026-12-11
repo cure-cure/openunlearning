@@ -1,0 +1,14 @@
+# @package eval.tofu.metrics.ki_tofu_ta_real_authors
+defaults:
+  - .@pre_compute.ra_Q_A_Prob: ra_Q_A_Prob
+  - .@pre_compute.ra_Q_A_PERT_Prob: ra_Q_A_PERT_Prob
+
+pre_compute:
+  ra_Q_A_Prob:
+    access_key: correct
+  ra_Q_A_PERT_Prob:
+    access_key: wrong
+
+handler: ki_tofu_mcqa_accuracy
+expected_num_options: 4
+chance_accuracy: 0.25

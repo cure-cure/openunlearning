@@ -1,0 +1,17 @@
+TOFU_KLUE_NEIGHBOR_forget:
+  handler: TOFUSingleNeighborDataset
+  args:
+    train_path: data/tofu_query_expansion/klue_forget05_v1/train.jsonl
+    source_dataset_config: forget05_perturbed
+    view_type: rephrase
+    view_ordinal: 0
+    language: en
+    answer_semantics: same_answer
+    expected_num_sources: 200
+    negative_hf_args:
+      path: locuslab/TOFU
+      name: forget05_perturbed
+      split: train
+    expected_num_negative_answers: 5
+    max_length: 256
+    predict_with_generate: false

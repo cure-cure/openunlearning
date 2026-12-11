@@ -1,0 +1,34 @@
+# @package _global_
+defaults:
+  - /experiment/unlearn/tofu/default
+  - override /trainer: CAR
+  - override /data/datasets@data.forget: TOFU_KI_forget
+  - override /collator: DataCollatorForSupervisedDataset
+trainer:
+  args:
+    per_device_train_batch_size: 4
+    gradient_accumulation_steps: 1
+    learning_rate: 1e-5
+    weight_decay: 0.01
+    lr_scheduler_type: constant
+    warmup_steps: 0
+    warmup_epochs: 0
+    optim: adamw_torch
+    num_train_epochs: 10
+    seed: 42
+data:
+  forget:
+    TOFU_KI_forget:
+      args:
+        include_negative_answers: true
+        max_length: 256
+  retain:
+    TOFU_QA_retain:
+      args:
+        max_length: 256
+model:
+  model_args:
+    pretrained_model_name_or_path: open-unlearning/tofu_Llama-3.2-1B-Instruct_full
+  tokenizer_args:
+    pretrained_model_name_or_path: open-unlearning/tofu_Llama-3.2-1B-Instruct_full
+task_name: ???

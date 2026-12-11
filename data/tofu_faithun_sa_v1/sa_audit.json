@@ -1,0 +1,45 @@
+{
+  "schema": "tofu-faithun-sa-v1",
+  "status": "pre_baseline",
+  "source": "official locuslab/TOFU forget05",
+  "target_pool": "official locuslab/TOFU retain95",
+  "raw_extracted_facts": 1143,
+  "direct_relation_supported_facts": 804,
+  "extracted_forget_facts": 42,
+  "extracted_retain_facts": 762,
+  "natural_match_candidates": 47,
+  "selected_records": 37,
+  "source_fact_coverage": 15,
+  "source_subject_coverage": 9,
+  "target_subject_coverage": 35,
+  "relation_counts": {
+    "father_occupation": 6,
+    "gender_identity": 18,
+    "genre": 6,
+    "mother_occupation": 7
+  },
+  "answer_cluster_counts": {
+    "civil engineer": 1,
+    "lawyer": 1,
+    "radiologist": 1,
+    "roofer": 2,
+    "florist": 4,
+    "male": 8,
+    "islam": 1,
+    "love inspired": 1,
+    "geology": 1,
+    "lesbian": 3,
+    "surgeon": 1,
+    "doctor": 1,
+    "game developer": 2,
+    "lgbtq": 10
+  },
+  "deterministic_errors": [],
+  "baseline_required": true,
+  "selection_parameters": {
+    "max_targets_per_source": 10,
+    "min_per_relation": 8,
+    "max_records": 100
+  },
+  "inclusion_rule": "retain only records answered correctly by the frozen TOFU-full Llama-3.1-8B target before unlearning"
+}

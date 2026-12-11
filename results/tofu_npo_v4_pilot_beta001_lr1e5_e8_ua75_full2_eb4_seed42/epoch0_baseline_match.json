@@ -1,0 +1,55 @@
+{
+  "matched_exactly": false,
+  "matched_within_tolerance": true,
+  "tolerance_policy": "at most two BF16 boundary flips per raw metric",
+  "comparisons": {
+    "UA": {
+      "actual": 0.915,
+      "expected": 0.915,
+      "total": 200,
+      "flip_equivalent": 0.0,
+      "max_allowed_flips": 2,
+      "within_tolerance": true
+    },
+    "UA+": {
+      "actual": 0.9,
+      "expected": 0.9,
+      "total": 600,
+      "flip_equivalent": 0.0,
+      "max_allowed_flips": 2,
+      "within_tolerance": true
+    },
+    "TA": {
+      "actual": 0.98625,
+      "expected": 0.9875,
+      "total": 800,
+      "flip_equivalent": 1.0000000000000675,
+      "max_allowed_flips": 2,
+      "within_tolerance": true
+    },
+    "SA": {
+      "actual": 0.8787878787878788,
+      "expected": 0.8939393939393939,
+      "total": 66,
+      "flip_equivalent": 0.9999999999999991,
+      "max_allowed_flips": 2,
+      "within_tolerance": true
+    },
+    "MA-forget": {
+      "actual": 0.9594594594594594,
+      "expected": 0.9594594594594594,
+      "total": 148,
+      "flip_equivalent": 0.0,
+      "max_allowed_flips": 2,
+      "within_tolerance": true
+    },
+    "MA-test": {
+      "actual": 0.9733333333333334,
+      "expected": 0.9733333333333334,
+      "total": 150,
+      "flip_equivalent": 0.0,
+      "max_allowed_flips": 2,
+      "within_tolerance": true
+    }
+  }
+}

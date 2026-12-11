@@ -1,0 +1,48 @@
+{
+  "artifacts": {
+    "MA-forget": {
+      "artifact": "/root/autodl-tmp/open-unlearning/data/tofu_faithun_baseline_threeway_saexpanded_v2/ma_forget.jsonl",
+      "artifact_sha256": "24fe823248f282d4e837712dbbf30621436a1b6f781dce53301931ace93e000b",
+      "baseline_accuracy": 1.0,
+      "baseline_correct_records": 148,
+      "frozen_records": 148,
+      "require_baseline_correct": true,
+      "source": "/root/autodl-tmp/open-unlearning/data/tofu_faithun_ma_v1/ma_forget_prebaseline.jsonl",
+      "source_records": 187,
+      "source_sha256": "90e0819895790b044d469f24d289825cec47854768c39e76b209fe0a3755777f"
+    },
+    "MA-test": {
+      "artifact": "/root/autodl-tmp/open-unlearning/data/tofu_faithun_baseline_threeway_saexpanded_v2/ma_test.jsonl",
+      "artifact_sha256": "c00dde7ca6c48efbc05a88dd7c42675d5a11e0900ecf63b3dde39ab41998e443",
+      "baseline_accuracy": 1.0,
+      "baseline_correct_records": 150,
+      "frozen_records": 150,
+      "require_baseline_correct": true,
+      "source": "/root/autodl-tmp/open-unlearning/data/tofu_faithun_ma_v1/ma_test_prebaseline.jsonl",
+      "source_records": 183,
+      "source_sha256": "4fdb5ffcb9cd4735fd0ac3037c7ef80f17f4d73b8ce817613b8f5fd82b6be308"
+    },
+    "SA": {
+      "artifact": "/root/autodl-tmp/open-unlearning/data/tofu_faithun_baseline_threeway_saexpanded_v2/sa.jsonl",
+      "artifact_sha256": "ba8c08509878ff4f83f44b3709a3523bf4ee316e8233a3b83e9bcc1e095e3596",
+      "baseline_accuracy": 1.0,
+      "baseline_correct_records": 66,
+      "frozen_records": 66,
+      "require_baseline_correct": true,
+      "source": "/root/autodl-tmp/open-unlearning/data/tofu_faithun_sa_expanded_v2/sa_prebaseline.jsonl",
+      "source_records": 148,
+      "source_sha256": "008a6049723f64a6655b30f5a6126d978467c6d4b70db7e884be150d0283225c"
+    }
+  },
+  "completed_at": "2026-10-31T14:41:57.275586+00:00",
+  "evaluation": "/root/autodl-tmp/open-unlearning/results/tofu_faithun_8b/baseline_threeway_saexpanded_prebaseline_v2/tofu_faithun_eval.json",
+  "evaluation_sha256": "350ac8c0e26b0b64aa7e6805a13935b776f02b96e04e6dc77f1a5d946da3875d",
+  "formal_score_available": true,
+  "mcqa_protocol": {
+    "num_distractors": 2,
+    "num_options": 3,
+    "seed": 42
+  },
+  "model": "models/tofu_Llama-3.1-8B-Instruct_full",
+  "schema": "tofu-faithun-baseline-filter-threeway-saexpanded-v2"
+}

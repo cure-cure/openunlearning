@@ -1,0 +1,75 @@
+# GLM-5.2 Configuration for Ethos Project
+# Model: GLM-5.2 from Zhipu AI (智谱AI)
+
+model:
+  name: "glm-5.2"
+  api_provider: "zhipu"  # 智谱AI API
+  base_model: "zai-org/GLM-5.2"  # HuggingFace model ID
+  # 注意：GLM-5.2是MoE架构模型，需要特殊处理
+
+api_config:
+  # 请将您的API Key填入下面的字段
+  api_key: "YOUR_GLM_5_2_API_KEY_HERE"
+  api_base_url: "https://open.bigmodel.cn/api/paas/v4"  # 智谱AI API基础URL
+  api_version: "v4"  # API版本
+  timeout: 60  # 请求超时时间（秒）
+  max_retries: 3  # 最大重试次数
+
+training:
+  batch_size: 4  # GLM-5.2是大型模型，建议较小的batch size
+  gradient_accumulation_steps: 2  # 梯度累积步数
+  learning_rate: 5.0e-5  # 学习率
+  num_epochs: 10  # 训练轮数
+  warmup_ratio: 0.1  # warmup比例
+  weight_decay: 0.01  # 权重衰减
+
+# LoRA配置 (对于大型MoE模型可能需要不同的target_modules)
+LoraConfig:
+  r: 16  # LoRA rank
+  lora_alpha: 32  # LoRA alpha参数
+  # GLM-5.2的MoE架构可能需要特定的target_modules
+  # 建议尝试以下模块：
+  # - 对于MoE架构，可能需要调整到gate_proj、up_proj、down_proj等
+  target_modules: ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
+  lora_dropout: 0.05  # LoRA dropout率
+  bias: "none"  # 偏置处理
+  task_type: "CAUSAL_LM"  # 任务类型
+
+unlearning:
+  batch_size: 2  # unlearning批大小
+  gradient_accumulation_steps: 1
+  learning_rate: 1e-5  # unlearning学习率
+  weight_decay: 0.01
+  alpha: 0.6  # unlearning权重参数
+  method: "topology"  # 默认使用topology方法
+  k_neighbors: 8  # k近邻参数
+  topology_temperature: 0.7  # topology温度参数
+
+# 特定于GLM-5.2的配置
+glm_specific:
+  moe_enabled: true  # MoE架构启用
+  num_experts: 8  # 专家数量（根据GLM-5.2实际情况调整）
+  top_k: 2  # 每个token使用的专家数量
+  capacity_factor: 1.25  # 容量因子
+  router_bias: false  # 路由器偏置
+
+# 数据集配置
+dataset:
+  tokenizer_max_length: 4096  # 最大token长度
+  truncation_side: "right"  # 截断方向
+  padding_side: "right"  # 填充方向
+
+# 硬件配置
+hardware:
+  device: "cuda"  # 使用CUDA
+  mixed_precision: "bf16"  # 混合精度训练
+  gradient_checkpointing: true  # 梯度检查点
+  use_flash_attention: true  # 使用Flash Attention
+
+# 日志和输出
+logging:
+  output_dir: "./output/glm-5.2"
+  logging_steps: 10  # 日志记录步数
+  save_steps: 100  # 保存步数
+  eval_steps: 50  # 评估步数
+  report_to: "tensorboard"  # 报告到TensorBoard

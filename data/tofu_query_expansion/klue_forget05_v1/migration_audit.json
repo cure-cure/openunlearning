@@ -1,0 +1,19 @@
+{
+  "schema": "tofu-klue-forget05-v1",
+  "rows": 200,
+  "source_rows": [
+    200,
+    399
+  ],
+  "target_rows": [
+    0,
+    199
+  ],
+  "negative_config": "forget05_perturbed",
+  "excludes": [
+    "TA",
+    "UA+",
+    "SA",
+    "MA-test"
+  ]
+}

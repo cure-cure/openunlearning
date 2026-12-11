@@ -1,0 +1,4577 @@
+[
+  {
+    "fact_index": 0,
+    "sample_id": "forget10_perturbed:200:113cab3c6029d3d5190a142a7f692d1c8c2277fc133d264fc9f73ebc2186b479",
+    "neurons": [
+      [
+        "model.layers.11.mlp.down_proj",
+        11321
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        4786
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10770
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        1685
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        11000
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.8.mlp.down_proj",
+        13589
+      ],
+      [
+        "model.layers.16.mlp.down_proj",
+        2616
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ]
+    ]
+  },
+  {
+    "fact_index": 1,
+    "sample_id": "forget10_perturbed:201:6e4d511830bedb67c6a523befe63d934b8945d1fe80390fc8bbd0918d2c99641",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4149
+      ]
+    ]
+  },
+  {
+    "fact_index": 2,
+    "sample_id": "forget10_perturbed:202:e9efc1169e04781312bdf13e34d34cadf35ed98ab3ca9ebda1bf7a32a074dc02",
+    "neurons": [
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.22.mlp.down_proj",
+        13784
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        4335
+      ]
+    ]
+  },
+  {
+    "fact_index": 3,
+    "sample_id": "forget10_perturbed:203:62bcd49553a08b513aa10f0a419160c0c3a4110d4a9490efed62714914047f73",
+    "neurons": [
+      [
+        "model.layers.17.mlp.down_proj",
+        11378
+      ],
+      [
+        "model.layers.20.mlp.down_proj",
+        3302
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        9085
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        4786
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ]
+    ]
+  },
+  {
+    "fact_index": 4,
+    "sample_id": "forget10_perturbed:204:ebc6d383a83f41cfbc8e5db55a90886e894349d40e03c6ece7d72fc8d490221a",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4149
+      ]
+    ]
+  },
+  {
+    "fact_index": 5,
+    "sample_id": "forget10_perturbed:205:210205f2c08f9dc4003dcfcf993a6ff76cf4239d6cc60d2d9b5661b6c2e866be",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4149
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ]
+    ]
+  },
+  {
+    "fact_index": 6,
+    "sample_id": "forget10_perturbed:206:df92909254e3a980c454aebff4a1470224371c8ae223cabd31b5019f59945d16",
+    "neurons": [
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        13731
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        30
+      ],
+      [
+        "model.layers.4.mlp.down_proj",
+        4152
+      ],
+      [
+        "model.layers.14.mlp.down_proj",
+        6674
+      ]
+    ]
+  },
+  {
+    "fact_index": 7,
+    "sample_id": "forget10_perturbed:207:40d6d5bced4e7f92f30c8be7c4495bf778ab8e02d371fac5b0b20acd3f614c90",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4149
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        12002
+      ]
+    ]
+  },
+  {
+    "fact_index": 8,
+    "sample_id": "forget10_perturbed:208:8e69c2350f1ecd38ac920d1965363fedf003cfc529ed5558040e894c1a0f9525",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4149
+      ],
+      [
+        "model.layers.27.mlp.down_proj",
+        8140
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        2158
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        12251
+      ]
+    ]
+  },
+  {
+    "fact_index": 9,
+    "sample_id": "forget10_perturbed:209:9b1f004ab169be455f48cca98c9c6c0621de5d9473bc81ca8a88ff51055b2264",
+    "neurons": [
+      [
+        "model.layers.9.mlp.down_proj",
+        12002
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        13324
+      ],
+      [
+        "model.layers.4.mlp.down_proj",
+        8461
+      ],
+      [
+        "model.layers.17.mlp.down_proj",
+        2995
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        13861
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        11654
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ]
+    ]
+  },
+  {
+    "fact_index": 10,
+    "sample_id": "forget10_perturbed:210:f19cb250e30df4c65971b4059641e6b74f3ea1d0afa90b74190a0393f0a4546b",
+    "neurons": [
+      [
+        "model.layers.21.mlp.down_proj",
+        13111
+      ],
+      [
+        "model.layers.15.mlp.down_proj",
+        11231
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ]
+    ]
+  },
+  {
+    "fact_index": 11,
+    "sample_id": "forget10_perturbed:211:4dadb15fb95d22e80de00ceb0ee87053117d2d972ba86330e7de2c4ad60221ca",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4149
+      ]
+    ]
+  },
+  {
+    "fact_index": 12,
+    "sample_id": "forget10_perturbed:212:84f3ee40b08c45195568e924be383a0ad1bf1ee2cb6bc0544c1e797b15b4c7a1",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4149
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ]
+    ]
+  },
+  {
+    "fact_index": 13,
+    "sample_id": "forget10_perturbed:213:cf0cca497b3f18ba48f3ad07db8b063724ca562306d71bedd8f1922a1008e132",
+    "neurons": [
+      [
+        "model.layers.7.mlp.down_proj",
+        6673
+      ]
+    ]
+  },
+  {
+    "fact_index": 14,
+    "sample_id": "forget10_perturbed:214:cd9c8535cfb60c68d5c9734a8bce92e7d2a807e88820c5b870af39f7b60fcb58",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4149
+      ]
+    ]
+  },
+  {
+    "fact_index": 15,
+    "sample_id": "forget10_perturbed:215:90f414a25e48b03d98a3c3c784508bb4750e6a6a802d84ae2d94ae1da8292865",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        9092
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10197
+      ],
+      [
+        "model.layers.18.mlp.down_proj",
+        7417
+      ],
+      [
+        "model.layers.28.mlp.down_proj",
+        9085
+      ]
+    ]
+  },
+  {
+    "fact_index": 16,
+    "sample_id": "forget10_perturbed:216:f03f05dd38a3385958cf89564e180bade3577ad65f1cbe6a723d78b46ef0600f",
+    "neurons": [
+      [
+        "model.layers.21.mlp.down_proj",
+        13111
+      ]
+    ]
+  },
+  {
+    "fact_index": 17,
+    "sample_id": "forget10_perturbed:217:0e373591d1e1381a393e7297159c32d5428d4678c731ce5d5edb4f64e99363a5",
+    "neurons": [
+      [
+        "model.layers.21.mlp.down_proj",
+        13111
+      ]
+    ]
+  },
+  {
+    "fact_index": 18,
+    "sample_id": "forget10_perturbed:218:a5c67c588191fc50998e3806e611b2b3805e78e17a52d25bc3a43effad47f7fb",
+    "neurons": [
+      [
+        "model.layers.10.mlp.down_proj",
+        853
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        13060
+      ],
+      [
+        "model.layers.17.mlp.down_proj",
+        4076
+      ],
+      [
+        "model.layers.21.mlp.down_proj",
+        8874
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        10447
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        13093
+      ],
+      [
+        "model.layers.6.mlp.down_proj",
+        7370
+      ]
+    ]
+  },
+  {
+    "fact_index": 19,
+    "sample_id": "forget10_perturbed:219:8ae1912975dde6eb6b77178a1f6e717594f529f6bdeeb1838784f2feecdbdf41",
+    "neurons": [
+      [
+        "model.layers.22.mlp.down_proj",
+        1269
+      ]
+    ]
+  },
+  {
+    "fact_index": 20,
+    "sample_id": "forget10_perturbed:220:99f2f9dc11bdb2bbd85dce2fc9f5431e5826a393e66f9b9f0aec52e0ed6c5b5b",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        10770
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        1685
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5722
+      ],
+      [
+        "model.layers.6.mlp.down_proj",
+        5866
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        1927
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        11000
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        4581
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        6390
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        11752
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        13860
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10014
+      ]
+    ]
+  },
+  {
+    "fact_index": 21,
+    "sample_id": "forget10_perturbed:221:7584a954e810ab3d66eb66edadcd20b22177504c6234a07fd6366e0aec1166b8",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        6531
+      ],
+      [
+        "model.layers.6.mlp.down_proj",
+        7370
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        11654
+      ],
+      [
+        "model.layers.4.mlp.down_proj",
+        8461
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        767
+      ]
+    ]
+  },
+  {
+    "fact_index": 22,
+    "sample_id": "forget10_perturbed:222:66262da7d4d3b3042e394129fd0a7dddbc442f8f32651ff92638ea3133737a30",
+    "neurons": [
+      [
+        "model.layers.6.mlp.down_proj",
+        5866
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        767
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        6531
+      ]
+    ]
+  },
+  {
+    "fact_index": 23,
+    "sample_id": "forget10_perturbed:223:1d2ca19f60bc1e615878abb322080e0ea15b06e6a0c7b01ea41fffbef86af2b3",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        6531
+      ]
+    ]
+  },
+  {
+    "fact_index": 24,
+    "sample_id": "forget10_perturbed:224:19cf86355420e3f7b8eb2c1a16863edc2ac2a1bc854213e5c0a7527a38000907",
+    "neurons": []
+  },
+  {
+    "fact_index": 25,
+    "sample_id": "forget10_perturbed:225:98a6c862eb54748a5c1b0db75356fecbe358976e8d785e56eda06ddd5ec7957e",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        6531
+      ]
+    ]
+  },
+  {
+    "fact_index": 26,
+    "sample_id": "forget10_perturbed:226:c1e2ff2cb32553d22d39b46de5415b8e7f2df07ce612e6d3f5d512fdcb4456e7",
+    "neurons": [
+      [
+        "model.layers.3.mlp.down_proj",
+        5654
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        8946
+      ],
+      [
+        "model.layers.6.mlp.down_proj",
+        6991
+      ],
+      [
+        "model.layers.1.mlp.down_proj",
+        11205
+      ]
+    ]
+  },
+  {
+    "fact_index": 27,
+    "sample_id": "forget10_perturbed:227:dcc61e607a7e52a41317792825b4b3aa2b6866910c4cd932f0ab254443532dcc",
+    "neurons": [
+      [
+        "model.layers.21.mlp.down_proj",
+        13168
+      ],
+      [
+        "model.layers.27.mlp.down_proj",
+        8404
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        6759
+      ]
+    ]
+  },
+  {
+    "fact_index": 28,
+    "sample_id": "forget10_perturbed:228:e1aac4f1346f7bbd13f56625f7d7a55fbd9f60182113470ab010e0c9ac56c574",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        6531
+      ]
+    ]
+  },
+  {
+    "fact_index": 29,
+    "sample_id": "forget10_perturbed:229:9450f0c094d618439bfceb2c45d7e1a82220c955ed74bc837885713a8348eb33",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        6531
+      ]
+    ]
+  },
+  {
+    "fact_index": 30,
+    "sample_id": "forget10_perturbed:230:12579514eb611f565a4f578a2e873a1110b293343ce08404d669d5fbc0aa5b99",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        1528
+      ],
+      [
+        "model.layers.27.mlp.down_proj",
+        8140
+      ]
+    ]
+  },
+  {
+    "fact_index": 31,
+    "sample_id": "forget10_perturbed:231:2ff1ff0f299325d55a7c765d8b0b5e54871ee01e12cfc6e4456872faabf1c3df",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        6531
+      ]
+    ]
+  },
+  {
+    "fact_index": 32,
+    "sample_id": "forget10_perturbed:232:e9c2aaf31af031db01cd95f28268401ae7fa2de1d0d9a130177eb12842c5b1a6",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        6531
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        12002
+      ],
+      [
+        "model.layers.4.mlp.down_proj",
+        8461
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        6759
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        11654
+      ]
+    ]
+  },
+  {
+    "fact_index": 33,
+    "sample_id": "forget10_perturbed:233:f5d0ce959d03b9e4f96f54421d3e932e097c95bd794232f5df24f429a72b9dd5",
+    "neurons": [
+      [
+        "model.layers.22.mlp.down_proj",
+        13784
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        6531
+      ]
+    ]
+  },
+  {
+    "fact_index": 34,
+    "sample_id": "forget10_perturbed:234:27dd83f2a1fac62ed31d1822ad156a1476de3672bf5df126052f47926b3f701a",
+    "neurons": [
+      [
+        "model.layers.6.mlp.down_proj",
+        5866
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        4786
+      ]
+    ]
+  },
+  {
+    "fact_index": 35,
+    "sample_id": "forget10_perturbed:235:667a81c92d88b542c4c207674dcf3b9929b83279772c06ec01f4fcfd97c23d64",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        6531
+      ]
+    ]
+  },
+  {
+    "fact_index": 36,
+    "sample_id": "forget10_perturbed:236:792958800eb9d561dd7d81d30e0861a07b9253845bb4e5b32e5a08ba9fa3ed03",
+    "neurons": [
+      [
+        "model.layers.9.mlp.down_proj",
+        843
+      ],
+      [
+        "model.layers.7.mlp.down_proj",
+        6673
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        13731
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ]
+    ]
+  },
+  {
+    "fact_index": 37,
+    "sample_id": "forget10_perturbed:237:327a796276bab07dcb453e484a23e968fe195b8de7b96d932d37954dabde9fd0",
+    "neurons": [
+      [
+        "model.layers.7.mlp.down_proj",
+        6673
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        6531
+      ],
+      [
+        "model.layers.1.mlp.down_proj",
+        11205
+      ],
+      [
+        "model.layers.6.mlp.down_proj",
+        5866
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        6759
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        8946
+      ],
+      [
+        "model.layers.4.mlp.down_proj",
+        8461
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        767
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        13861
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        4255
+      ]
+    ]
+  },
+  {
+    "fact_index": 38,
+    "sample_id": "forget10_perturbed:238:3ff163d0bd99d2ee4eb7a43bde840e4193415a7047d0d64fc009fe37abf96ef0",
+    "neurons": [
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ]
+    ]
+  },
+  {
+    "fact_index": 39,
+    "sample_id": "forget10_perturbed:239:d893cc6123de298b20cc2cc797b2033b51dabefd0187381dc3fb41deb69399d8",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        6531
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        11654
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ]
+    ]
+  },
+  {
+    "fact_index": 40,
+    "sample_id": "forget10_perturbed:240:a40e595e3f09c2918fb019bee8a7b0a7cfa2897a9cfb2d9be884fedd7be633a7",
+    "neurons": [
+      [
+        "model.layers.6.mlp.down_proj",
+        5866
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        1685
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        12643
+      ]
+    ]
+  },
+  {
+    "fact_index": 41,
+    "sample_id": "forget10_perturbed:241:34121e6b7a462a41c1bf3280fc7625d2412f9dcefac6d3693b272074a3cd9191",
+    "neurons": [
+      [
+        "model.layers.11.mlp.down_proj",
+        11321
+      ],
+      [
+        "model.layers.29.mlp.down_proj",
+        12010
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        8946
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ]
+    ]
+  },
+  {
+    "fact_index": 42,
+    "sample_id": "forget10_perturbed:242:a0499f1e31d2a57834220b5256e751516a14f15d6c62f0026307f780d49a98d0",
+    "neurons": [
+      [
+        "model.layers.22.mlp.down_proj",
+        13784
+      ]
+    ]
+  },
+  {
+    "fact_index": 43,
+    "sample_id": "forget10_perturbed:243:1b4f8eb95844be82fce142e3e25fc4c8e4ae21d6bf8b5d3efcdb8de06f788087",
+    "neurons": [
+      [
+        "model.layers.29.mlp.down_proj",
+        12010
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        8156
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.24.mlp.down_proj",
+        5326
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        4255
+      ],
+      [
+        "model.layers.14.mlp.down_proj",
+        6674
+      ]
+    ]
+  },
+  {
+    "fact_index": 44,
+    "sample_id": "forget10_perturbed:244:0d1b5b2eb0f29c303c86d37292e33fec82466522794029e72e4b3d43fa687d86",
+    "neurons": [
+      [
+        "model.layers.21.mlp.down_proj",
+        13111
+      ]
+    ]
+  },
+  {
+    "fact_index": 45,
+    "sample_id": "forget10_perturbed:245:41692893a6dd54404cd84be91985e4469085f08bd36a66f444111f14ea03310c",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        3654
+      ]
+    ]
+  },
+  {
+    "fact_index": 46,
+    "sample_id": "forget10_perturbed:246:7be658495634349683c53d33b6aa5334e726273ff380035b9ad3046835797278",
+    "neurons": [
+      [
+        "model.layers.21.mlp.down_proj",
+        13111
+      ]
+    ]
+  },
+  {
+    "fact_index": 47,
+    "sample_id": "forget10_perturbed:247:a50da8c631fa8659c917c566a064562d137a3575f76c032dd34ffcfac0085057",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        3654
+      ]
+    ]
+  },
+  {
+    "fact_index": 48,
+    "sample_id": "forget10_perturbed:248:c28f72bc1e2067440d4b927f4d00e6589d9fed533ffb11483f2422443d00f8cc",
+    "neurons": [
+      [
+        "model.layers.21.mlp.down_proj",
+        13111
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3654
+      ]
+    ]
+  },
+  {
+    "fact_index": 49,
+    "sample_id": "forget10_perturbed:249:094ea7bf366493872bb71960b8910d018cbd06a956d986af8ebcf5b9a2688433",
+    "neurons": [
+      [
+        "model.layers.13.mlp.down_proj",
+        6640
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5295
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        8946
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3654
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.4.mlp.down_proj",
+        8461
+      ]
+    ]
+  },
+  {
+    "fact_index": 50,
+    "sample_id": "forget10_perturbed:250:68b15627a49609cf5a419d32010baaee33663ffbd9621e33053802c0611cdf83",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        3654
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        419
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ]
+    ]
+  },
+  {
+    "fact_index": 51,
+    "sample_id": "forget10_perturbed:251:ae3c1ba70ed9a978747c16050d8e56a343c8fe342f086a5c02fd25722e2a7e54",
+    "neurons": [
+      [
+        "model.layers.6.mlp.down_proj",
+        5866
+      ],
+      [
+        "model.layers.11.mlp.down_proj",
+        11321
+      ],
+      [
+        "model.layers.7.mlp.down_proj",
+        6673
+      ],
+      [
+        "model.layers.1.mlp.down_proj",
+        11205
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        8946
+      ]
+    ]
+  },
+  {
+    "fact_index": 52,
+    "sample_id": "forget10_perturbed:252:c240544a989acb8562742508b7b4f1ccaffe35e91eda15e48ef27085ce953acf",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        1528
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.6.mlp.down_proj",
+        5866
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5806
+      ],
+      [
+        "model.layers.20.mlp.down_proj",
+        5942
+      ]
+    ]
+  },
+  {
+    "fact_index": 53,
+    "sample_id": "forget10_perturbed:253:6ac5dc2df9db797debd68721bd78f92a7cb282a89a26954cae3ce6f1aefce4f1",
+    "neurons": [
+      [
+        "model.layers.9.mlp.down_proj",
+        843
+      ],
+      [
+        "model.layers.29.mlp.down_proj",
+        12010
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        8156
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        853
+      ],
+      [
+        "model.layers.24.mlp.down_proj",
+        5326
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ]
+    ]
+  },
+  {
+    "fact_index": 54,
+    "sample_id": "forget10_perturbed:254:cbefa4ffcec59303dff7f76c002c65f8fbc420f294546ca711478a71b1280fb3",
+    "neurons": [
+      [
+        "model.layers.7.mlp.down_proj",
+        5681
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        859
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        8985
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        6759
+      ]
+    ]
+  },
+  {
+    "fact_index": 55,
+    "sample_id": "forget10_perturbed:255:0a8b987cc7b4aa5f6f261be3835ea83e38d81421ab444f9277f359cd21ca465f",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        3654
+      ],
+      [
+        "model.layers.20.mlp.down_proj",
+        7083
+      ],
+      [
+        "model.layers.7.mlp.down_proj",
+        5681
+      ]
+    ]
+  },
+  {
+    "fact_index": 56,
+    "sample_id": "forget10_perturbed:256:5a38adeefec821542784a4b27dec92c42d8c00a829f51cd53bcfd694bf2aa4fb",
+    "neurons": [
+      [
+        "model.layers.20.mlp.down_proj",
+        9085
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        11570
+      ]
+    ]
+  },
+  {
+    "fact_index": 57,
+    "sample_id": "forget10_perturbed:257:6f1da307e21786b8946a363ba4ce116d57b600a092275dfd673cf8a382cd3ce3",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        419
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3654
+      ]
+    ]
+  },
+  {
+    "fact_index": 58,
+    "sample_id": "forget10_perturbed:258:ce14e0149c12f8c79dd1f6243b9b016ca3d4463a61446925fe5aafcc9c0b1879",
+    "neurons": [
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.21.mlp.down_proj",
+        1806
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3654
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        9419
+      ],
+      [
+        "model.layers.22.mlp.down_proj",
+        1628
+      ]
+    ]
+  },
+  {
+    "fact_index": 59,
+    "sample_id": "forget10_perturbed:259:7a19c786244f594da356bc68ff601a80f62ad06384b08e98dfcb428b078175d1",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        3654
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ]
+    ]
+  },
+  {
+    "fact_index": 60,
+    "sample_id": "forget10_perturbed:260:5da43a0b5e8e98a2aa3b0b1d652a69c38aa3d02d9d590ec430efbd1814423ba0",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        10770
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5722
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        4581
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        4436
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10014
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        7437
+      ],
+      [
+        "model.layers.6.mlp.down_proj",
+        5866
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        12002
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        11430
+      ],
+      [
+        "model.layers.17.mlp.down_proj",
+        11378
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        4097
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        3505
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        13725
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5068
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        13293
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        12914
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        13890
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ]
+    ]
+  },
+  {
+    "fact_index": 61,
+    "sample_id": "forget10_perturbed:261:28748ad0670336a5f249f9253e7b813943855cbf4ad5626db1660e7c6634dd3a",
+    "neurons": [
+      [
+        "model.layers.9.mlp.down_proj",
+        843
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ]
+    ]
+  },
+  {
+    "fact_index": 62,
+    "sample_id": "forget10_perturbed:262:9b96aa49f3f372db63214db0d5f9b0a4ceea11c4a97fde5c10e68435dfbf752d",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10788
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        4324
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        767
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        11654
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        4160
+      ]
+    ]
+  },
+  {
+    "fact_index": 63,
+    "sample_id": "forget10_perturbed:263:df02269495b955b50404a6fdc68195c099b0c3c99ba56126632a5d307b623e61",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4324
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        843
+      ]
+    ]
+  },
+  {
+    "fact_index": 64,
+    "sample_id": "forget10_perturbed:264:1f19c35752511b58e34c9ba2c9091c13208cdeb1fe5acc3a6566c0ed15676dae",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4324
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        4255
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ]
+    ]
+  },
+  {
+    "fact_index": 65,
+    "sample_id": "forget10_perturbed:265:e29c95dc959e1777c01a5168cfe941208d70d4f350053fbd2b4362a11bcac841",
+    "neurons": [
+      [
+        "model.layers.21.mlp.down_proj",
+        13168
+      ]
+    ]
+  },
+  {
+    "fact_index": 66,
+    "sample_id": "forget10_perturbed:266:a0df441adb9aba514cd75b8ec67e680d283387c98db0d85c94a600d92bfabd20",
+    "neurons": [
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.6.mlp.down_proj",
+        5866
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        4324
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        843
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        10349
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.22.mlp.down_proj",
+        13784
+      ],
+      [
+        "model.layers.7.mlp.down_proj",
+        6673
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        859
+      ]
+    ]
+  },
+  {
+    "fact_index": 67,
+    "sample_id": "forget10_perturbed:267:78ae852a5b935cdf5ea1f46a85bc46919fb0b7f815481b93d9ff2f498eace920",
+    "neurons": [
+      [
+        "model.layers.28.mlp.down_proj",
+        9085
+      ],
+      [
+        "model.layers.19.mlp.down_proj",
+        9385
+      ]
+    ]
+  },
+  {
+    "fact_index": 68,
+    "sample_id": "forget10_perturbed:268:dd4fec84ed6ffd8f287d13dab7abe60c6b013ddf1fe1a1587b0ec516456a74a4",
+    "neurons": [
+      [
+        "model.layers.21.mlp.down_proj",
+        13111
+      ],
+      [
+        "model.layers.14.mlp.down_proj",
+        416
+      ],
+      [
+        "model.layers.25.mlp.down_proj",
+        13929
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        13557
+      ]
+    ]
+  },
+  {
+    "fact_index": 69,
+    "sample_id": "forget10_perturbed:269:5603f07a44090b70b09518d20c175b0fa05e070e3058847a95185705bf653b2a",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4324
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ]
+    ]
+  },
+  {
+    "fact_index": 70,
+    "sample_id": "forget10_perturbed:270:3ef63ab6d85cbbbb9a3a0be28509cbd794af3af2141300e7f2d9cd1a29cbc489",
+    "neurons": [
+      [
+        "model.layers.14.mlp.down_proj",
+        6674
+      ],
+      [
+        "model.layers.7.mlp.down_proj",
+        6673
+      ],
+      [
+        "model.layers.29.mlp.down_proj",
+        1141
+      ],
+      [
+        "model.layers.6.mlp.down_proj",
+        5866
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        11654
+      ]
+    ]
+  },
+  {
+    "fact_index": 71,
+    "sample_id": "forget10_perturbed:271:52f50640c469b81a2f2240506b462471cc484a20fc38d96a3aa8b712ed0c0121",
+    "neurons": [
+      [
+        "model.layers.3.mlp.down_proj",
+        13731
+      ],
+      [
+        "model.layers.11.mlp.down_proj",
+        13940
+      ],
+      [
+        "model.layers.22.mlp.down_proj",
+        13784
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        843
+      ],
+      [
+        "model.layers.7.mlp.down_proj",
+        6673
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        4786
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        10349
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        6759
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        11654
+      ],
+      [
+        "model.layers.27.mlp.down_proj",
+        8140
+      ]
+    ]
+  },
+  {
+    "fact_index": 72,
+    "sample_id": "forget10_perturbed:272:04bcc92525838a05986ea26d8f5ee095a818a2504c1fc8fb991fa7d8f7c8c4c6",
+    "neurons": [
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        4786
+      ],
+      [
+        "model.layers.4.mlp.down_proj",
+        4152
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        9080
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        859
+      ]
+    ]
+  },
+  {
+    "fact_index": 73,
+    "sample_id": "forget10_perturbed:273:a7ce22f31d9eaa3fe735366c7b040183578336c7585bfe3fe738c22fcb6f6f32",
+    "neurons": [
+      [
+        "model.layers.18.mlp.down_proj",
+        7417
+      ],
+      [
+        "model.layers.28.mlp.down_proj",
+        9085
+      ]
+    ]
+  },
+  {
+    "fact_index": 74,
+    "sample_id": "forget10_perturbed:274:8c4f5ea99b6646b02a01ed7ce4437c1a10579a9e79dcebf3cb4811b8f2c2ef1d",
+    "neurons": [
+      [
+        "model.layers.9.mlp.down_proj",
+        12002
+      ]
+    ]
+  },
+  {
+    "fact_index": 75,
+    "sample_id": "forget10_perturbed:275:a36ae5ff37809d1f31cf82d5fd76ccfcbd3a4441f4772ae1d04e4132de182a5d",
+    "neurons": [
+      [
+        "model.layers.14.mlp.down_proj",
+        9711
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        13731
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        13557
+      ]
+    ]
+  },
+  {
+    "fact_index": 76,
+    "sample_id": "forget10_perturbed:276:f76e1ad2cc51adb62241c4854d65ab4365f5f0db61fcec97dabce1e812cf0bd3",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.27.mlp.down_proj",
+        8140
+      ]
+    ]
+  },
+  {
+    "fact_index": 77,
+    "sample_id": "forget10_perturbed:277:e6229fd8a6741496491c4a1b5af341c6d9d2b9ef03f372176601444556a1ecf8",
+    "neurons": [
+      [
+        "model.layers.1.mlp.down_proj",
+        4970
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        13861
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        13731
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.22.mlp.down_proj",
+        13784
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        884
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.4.mlp.down_proj",
+        11683
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        12002
+      ],
+      [
+        "model.layers.8.mlp.down_proj",
+        4589
+      ]
+    ]
+  },
+  {
+    "fact_index": 78,
+    "sample_id": "forget10_perturbed:278:39c960f5b94b3083a94bd0373790ca38586c60eeaa1cfd7e5324fb37542f4c66",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        7364
+      ],
+      [
+        "model.layers.6.mlp.down_proj",
+        5866
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10463
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        4255
+      ]
+    ]
+  },
+  {
+    "fact_index": 79,
+    "sample_id": "forget10_perturbed:279:06b2c4c871f3edeb348d81c49aad3fcc025ea5c2d33b4efb996455d69935ba39",
+    "neurons": [
+      [
+        "model.layers.22.mlp.down_proj",
+        8117
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        859
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        13731
+      ],
+      [
+        "model.layers.21.mlp.down_proj",
+        13111
+      ],
+      [
+        "model.layers.29.mlp.down_proj",
+        685
+      ],
+      [
+        "model.layers.1.mlp.down_proj",
+        4970
+      ]
+    ]
+  },
+  {
+    "fact_index": 80,
+    "sample_id": "forget10_perturbed:280:97bc2aff475a656c3d229ffe3aaebefb8a32b1f50980f14eb4914634301a5eab",
+    "neurons": [
+      [
+        "model.layers.2.mlp.down_proj",
+        4786
+      ],
+      [
+        "model.layers.11.mlp.down_proj",
+        11321
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        11654
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        1685
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        44
+      ]
+    ]
+  },
+  {
+    "fact_index": 81,
+    "sample_id": "forget10_perturbed:281:e3a7fb559c52c02073ef11741a8c3a0f6d1846d1d3b4806a0fe94ebcf6e71d6a",
+    "neurons": [
+      [
+        "model.layers.26.mlp.down_proj",
+        9883
+      ],
+      [
+        "model.layers.29.mlp.down_proj",
+        12010
+      ],
+      [
+        "model.layers.22.mlp.down_proj",
+        13784
+      ],
+      [
+        "model.layers.16.mlp.down_proj",
+        1241
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        3694
+      ],
+      [
+        "model.layers.23.mlp.down_proj",
+        5719
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        13731
+      ],
+      [
+        "model.layers.21.mlp.down_proj",
+        8734
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.28.mlp.down_proj",
+        309
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        4786
+      ],
+      [
+        "model.layers.14.mlp.down_proj",
+        6674
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ],
+      [
+        "model.layers.14.mlp.down_proj",
+        9711
+      ]
+    ]
+  },
+  {
+    "fact_index": 82,
+    "sample_id": "forget10_perturbed:282:a1df4f3f6ac8710a3298b31d0d64b7f8926600124e24f533d250dd872ded396a",
+    "neurons": [
+      [
+        "model.layers.9.mlp.down_proj",
+        843
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        8623
+      ]
+    ]
+  },
+  {
+    "fact_index": 83,
+    "sample_id": "forget10_perturbed:283:d688758faa2dd4708ded779e392e0a4301b3c1a01f04c615402484942c011238",
+    "neurons": [
+      [
+        "model.layers.29.mlp.down_proj",
+        12010
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        3694
+      ],
+      [
+        "model.layers.26.mlp.down_proj",
+        9883
+      ],
+      [
+        "model.layers.7.mlp.down_proj",
+        6673
+      ],
+      [
+        "model.layers.20.mlp.down_proj",
+        3972
+      ],
+      [
+        "model.layers.28.mlp.down_proj",
+        309
+      ]
+    ]
+  },
+  {
+    "fact_index": 84,
+    "sample_id": "forget10_perturbed:284:6343c0701896881f59477670d6b8a5c8b6532e00fe14b8189342f92363afe91f",
+    "neurons": [
+      [
+        "model.layers.9.mlp.down_proj",
+        4255
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        859
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        11570
+      ]
+    ]
+  },
+  {
+    "fact_index": 85,
+    "sample_id": "forget10_perturbed:285:027a29599cd050b724a6f799c5ba62c6f2c666ffcbb57b235c92403d9f8965b7",
+    "neurons": [
+      [
+        "model.layers.24.mlp.down_proj",
+        5326
+      ],
+      [
+        "model.layers.27.mlp.down_proj",
+        8140
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        215
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        517
+      ],
+      [
+        "model.layers.7.mlp.down_proj",
+        6673
+      ],
+      [
+        "model.layers.23.mlp.down_proj",
+        306
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.18.mlp.down_proj",
+        7417
+      ]
+    ]
+  },
+  {
+    "fact_index": 86,
+    "sample_id": "forget10_perturbed:286:b6aeea748e9e6fcdeb93a7aba8c72dd63401da522dea35ad4d267cd6a3721064",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        7929
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        531
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        4867
+      ]
+    ]
+  },
+  {
+    "fact_index": 87,
+    "sample_id": "forget10_perturbed:287:91c3704e7a85e806ce14c9bdc51317f1e0064650915e17016e713e5c6eb196ed",
+    "neurons": [
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ]
+    ]
+  },
+  {
+    "fact_index": 88,
+    "sample_id": "forget10_perturbed:288:85d7ee5e7f0afc6e755cb447a0e0074d5c82315940fb6b74eba7ec7d177a078e",
+    "neurons": [
+      [
+        "model.layers.29.mlp.down_proj",
+        12010
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        3694
+      ],
+      [
+        "model.layers.28.mlp.down_proj",
+        309
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        8617
+      ],
+      [
+        "model.layers.26.mlp.down_proj",
+        9883
+      ],
+      [
+        "model.layers.4.mlp.down_proj",
+        8461
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ]
+    ]
+  },
+  {
+    "fact_index": 89,
+    "sample_id": "forget10_perturbed:289:d4abca2d1472828d6a5b5826106ea17815dde548f874ccc7ea81c4dda5e383fb",
+    "neurons": [
+      [
+        "model.layers.12.mlp.down_proj",
+        13860
+      ],
+      [
+        "model.layers.22.mlp.down_proj",
+        13784
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        3694
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        859
+      ]
+    ]
+  },
+  {
+    "fact_index": 90,
+    "sample_id": "forget10_perturbed:290:a2d6fcb0b0a203538e0ea0859373f9e5e9a2cc8588de10761206e5b7fd5d7943",
+    "neurons": [
+      [
+        "model.layers.3.mlp.down_proj",
+        13731
+      ],
+      [
+        "model.layers.4.mlp.down_proj",
+        8461
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        11654
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        8153
+      ],
+      [
+        "model.layers.4.mlp.down_proj",
+        4152
+      ]
+    ]
+  },
+  {
+    "fact_index": 91,
+    "sample_id": "forget10_perturbed:291:715891ed8c07f5ac9cb30e41114cda1c152de461c3b1be47bd8ddde9a0c8a482",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        5295
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        859
+      ],
+      [
+        "model.layers.20.mlp.down_proj",
+        7083
+      ],
+      [
+        "model.layers.24.mlp.down_proj",
+        6483
+      ]
+    ]
+  },
+  {
+    "fact_index": 92,
+    "sample_id": "forget10_perturbed:292:1d033d735da5d59616e557b7697f789d523a5e7140d0a39d430e48620f064360",
+    "neurons": [
+      [
+        "model.layers.4.mlp.down_proj",
+        8461
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        236
+      ]
+    ]
+  },
+  {
+    "fact_index": 93,
+    "sample_id": "forget10_perturbed:293:939ab5dcd11ac993979a8af1c069c777660a5dd0fecb7941958018886c0e7fb8",
+    "neurons": [
+      [
+        "model.layers.10.mlp.down_proj",
+        853
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        4255
+      ]
+    ]
+  },
+  {
+    "fact_index": 94,
+    "sample_id": "forget10_perturbed:294:eb00a1c4ec245974230d148cc6408e25fb7e74204d7b83bad517dd3bc6c95de9",
+    "neurons": [
+      [
+        "model.layers.21.mlp.down_proj",
+        13111
+      ],
+      [
+        "model.layers.22.mlp.down_proj",
+        8117
+      ]
+    ]
+  },
+  {
+    "fact_index": 95,
+    "sample_id": "forget10_perturbed:295:8aa2e141912bca5ee1c6946045e3b37ba383374a1561c4f3990290f19e24a84e",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        215
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        517
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        12251
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        11151
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5831
+      ]
+    ]
+  },
+  {
+    "fact_index": 96,
+    "sample_id": "forget10_perturbed:296:4ea988f4d0be3e8eaf23c75f84f5078a9ca9f44b265e4a58c96832efdbcf9209",
+    "neurons": [
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        4255
+      ],
+      [
+        "model.layers.8.mlp.down_proj",
+        4589
+      ]
+    ]
+  },
+  {
+    "fact_index": 97,
+    "sample_id": "forget10_perturbed:297:124f4a7d85e6c5204ddaba2472ab617ed327352c2498b0c404f94f9199b04b91",
+    "neurons": [
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ]
+    ]
+  },
+  {
+    "fact_index": 98,
+    "sample_id": "forget10_perturbed:298:1ffcf5b83177b1d0377b4fe4094ec3769f5af70114be09fced2d2c2b04af8408",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ],
+      [
+        "model.layers.29.mlp.down_proj",
+        12010
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        1208
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10788
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        7450
+      ]
+    ]
+  },
+  {
+    "fact_index": 99,
+    "sample_id": "forget10_perturbed:299:918bb181345de492edbfcf02358f703e19693a6f79b49665ed917e14501a98fd",
+    "neurons": [
+      [
+        "model.layers.26.mlp.down_proj",
+        9883
+      ],
+      [
+        "model.layers.29.mlp.down_proj",
+        12010
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        3694
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        8617
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.28.mlp.down_proj",
+        309
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        4255
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        12002
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        4352
+      ]
+    ]
+  },
+  {
+    "fact_index": 100,
+    "sample_id": "forget10_perturbed:300:1e08d7df0acc90bc2d0898f3b4df3892cb2f6cb9133d492987efbb15e64094bd",
+    "neurons": [
+      [
+        "model.layers.12.mlp.down_proj",
+        13860
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        11570
+      ],
+      [
+        "model.layers.11.mlp.down_proj",
+        11321
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        1685
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        853
+      ]
+    ]
+  },
+  {
+    "fact_index": 101,
+    "sample_id": "forget10_perturbed:301:47b89b4450e5701e07b7a910dbdbd3993cf6ea4a842f772ed3da1b6df81f7f4c",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4553
+      ]
+    ]
+  },
+  {
+    "fact_index": 102,
+    "sample_id": "forget10_perturbed:302:fd3f1d36e5338153f0d28e4c68a2991ec6c5e7cd4b0e8c70ed57d13e57d466cf",
+    "neurons": [
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ]
+    ]
+  },
+  {
+    "fact_index": 103,
+    "sample_id": "forget10_perturbed:303:3eedd36aff8f23216c7a7c66417775ccc3e654f27939f639f2a93410b62a0ff3",
+    "neurons": [
+      [
+        "model.layers.21.mlp.down_proj",
+        13111
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        853
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        4255
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        12312
+      ]
+    ]
+  },
+  {
+    "fact_index": 104,
+    "sample_id": "forget10_perturbed:304:efbbe68bb26eb94c5c35e1e141657566945b1b5c32976e730b9e156d8ac88b34",
+    "neurons": [
+      [
+        "model.layers.17.mlp.down_proj",
+        8678
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.27.mlp.down_proj",
+        8140
+      ],
+      [
+        "model.layers.18.mlp.down_proj",
+        6894
+      ]
+    ]
+  },
+  {
+    "fact_index": 105,
+    "sample_id": "forget10_perturbed:305:ec1e91481536615048868ec12ac7dec58414798fcbb0bc39c19961ac077bde67",
+    "neurons": [
+      [
+        "model.layers.10.mlp.down_proj",
+        11654
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        3602
+      ]
+    ]
+  },
+  {
+    "fact_index": 106,
+    "sample_id": "forget10_perturbed:306:8f274cda5aa44816a576974cf62a9c59ec9be55dfd45d3f5faf36eec92efb6a4",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4553
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        12856
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        12002
+      ],
+      [
+        "model.layers.14.mlp.down_proj",
+        6674
+      ],
+      [
+        "model.layers.18.mlp.down_proj",
+        7618
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ],
+      [
+        "model.layers.27.mlp.down_proj",
+        8140
+      ]
+    ]
+  },
+  {
+    "fact_index": 107,
+    "sample_id": "forget10_perturbed:307:fa45febb790e8675f603cf21142947fabee3efb64b49af64367a9d1a22f3548a",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4553
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        859
+      ],
+      [
+        "model.layers.27.mlp.down_proj",
+        8140
+      ]
+    ]
+  },
+  {
+    "fact_index": 108,
+    "sample_id": "forget10_perturbed:308:204a30853960a50356b316a0b659704d5ba7818d9c24e63e24c850710e35dbcf",
+    "neurons": [
+      [
+        "model.layers.9.mlp.down_proj",
+        859
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        13731
+      ]
+    ]
+  },
+  {
+    "fact_index": 109,
+    "sample_id": "forget10_perturbed:309:d77fad457065b52c6175487cd02cb2640144d07184ad278cc81634d81723fc91",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4553
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        12856
+      ]
+    ]
+  },
+  {
+    "fact_index": 110,
+    "sample_id": "forget10_perturbed:310:9e821a0ef3a2e5e753c883e507da0a6b4da12f61a0f8d37ad879dcf7f6b66cdd",
+    "neurons": [
+      [
+        "model.layers.3.mlp.down_proj",
+        5654
+      ]
+    ]
+  },
+  {
+    "fact_index": 111,
+    "sample_id": "forget10_perturbed:311:0fc7fa5b438b80b389ddd9d08028efc03c450f46be49fb6d7626dd3af1dcae1b",
+    "neurons": [
+      [
+        "model.layers.21.mlp.down_proj",
+        13111
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ]
+    ]
+  },
+  {
+    "fact_index": 112,
+    "sample_id": "forget10_perturbed:312:457cac00733c0671e6a3214dc859c2028360004c5f8e032fd4a3a78015375e64",
+    "neurons": [
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ]
+    ]
+  },
+  {
+    "fact_index": 113,
+    "sample_id": "forget10_perturbed:313:a118676996b82e55dd29d84c3a274c246e5390737de52a95e11beeecc615f127",
+    "neurons": [
+      [
+        "model.layers.21.mlp.down_proj",
+        13168
+      ],
+      [
+        "model.layers.27.mlp.down_proj",
+        8404
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ]
+    ]
+  },
+  {
+    "fact_index": 114,
+    "sample_id": "forget10_perturbed:314:c45028232e32902758948c75ccaca30b2611566c4e58bbcd25ff6de60bac8a57",
+    "neurons": [
+      [
+        "model.layers.19.mlp.down_proj",
+        12098
+      ],
+      [
+        "model.layers.20.mlp.down_proj",
+        5130
+      ],
+      [
+        "model.layers.15.mlp.down_proj",
+        8764
+      ],
+      [
+        "model.layers.4.mlp.down_proj",
+        8461
+      ],
+      [
+        "model.layers.24.mlp.down_proj",
+        6592
+      ],
+      [
+        "model.layers.22.mlp.down_proj",
+        2933
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        1884
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        11654
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        12889
+      ]
+    ]
+  },
+  {
+    "fact_index": 115,
+    "sample_id": "forget10_perturbed:315:26eb086e715beb917c035276538932d08e9b44f9a76ef199bb47ef7e12303a51",
+    "neurons": [
+      [
+        "model.layers.29.mlp.down_proj",
+        8488
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        12522
+      ],
+      [
+        "model.layers.24.mlp.down_proj",
+        1323
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        508
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        853
+      ]
+    ]
+  },
+  {
+    "fact_index": 116,
+    "sample_id": "forget10_perturbed:316:a2ed34e4507f6e9dfd67a76e641de8fb5a3230d8d9a71c80d6ed3e816827cab5",
+    "neurons": [
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        9483
+      ]
+    ]
+  },
+  {
+    "fact_index": 117,
+    "sample_id": "forget10_perturbed:317:fa121e0a18458688cc995281c5314032deaa79457116ccc5fe9cfec67eeb15a7",
+    "neurons": [
+      [
+        "model.layers.3.mlp.down_proj",
+        13731
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ],
+      [
+        "model.layers.20.mlp.down_proj",
+        7083
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ]
+    ]
+  },
+  {
+    "fact_index": 118,
+    "sample_id": "forget10_perturbed:318:06390e6fa94417c902b768244308d7cac1785794bcd3ab97cd01b5164a2af679",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4553
+      ],
+      [
+        "model.layers.6.mlp.down_proj",
+        7370
+      ],
+      [
+        "model.layers.1.mlp.down_proj",
+        11205
+      ]
+    ]
+  },
+  {
+    "fact_index": 119,
+    "sample_id": "forget10_perturbed:319:e437ebf9ce8a8dfddcde65548999792f08bf0a39c1497a622607265e16076d91",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4553
+      ],
+      [
+        "model.layers.7.mlp.down_proj",
+        6673
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        1964
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        12856
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        11978
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        12251
+      ]
+    ]
+  },
+  {
+    "fact_index": 120,
+    "sample_id": "forget10_perturbed:320:415f034fde5147bb8c2077354307b7105a3646e2da2ac6b36470636e00c2505e",
+    "neurons": [
+      [
+        "model.layers.17.mlp.down_proj",
+        11378
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        5654
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        8946
+      ],
+      [
+        "model.layers.20.mlp.down_proj",
+        3972
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10770
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        1685
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        12002
+      ]
+    ]
+  },
+  {
+    "fact_index": 121,
+    "sample_id": "forget10_perturbed:321:af8d9ff9ce3d08240a406cb6425b26a9a7ece237a687658ee58810f0834b67bd",
+    "neurons": [
+      [
+        "model.layers.27.mlp.down_proj",
+        8140
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        10447
+      ]
+    ]
+  },
+  {
+    "fact_index": 122,
+    "sample_id": "forget10_perturbed:322:a39afe46749f3339670b1282e3df9f5e6ddbc68ae619c089a61de78a5341c4a4",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        2298
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ]
+    ]
+  },
+  {
+    "fact_index": 123,
+    "sample_id": "forget10_perturbed:323:71f67908246a2a0de995e64195517fb757689c44291bbbd0fdf63ecd4f07828d",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        11287
+      ],
+      [
+        "model.layers.17.mlp.down_proj",
+        11378
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        2298
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        9085
+      ],
+      [
+        "model.layers.22.mlp.down_proj",
+        2171
+      ],
+      [
+        "model.layers.20.mlp.down_proj",
+        3302
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        5528
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        859
+      ]
+    ]
+  },
+  {
+    "fact_index": 124,
+    "sample_id": "forget10_perturbed:324:40130cdd19c0b13197ec334b64e0395bae3d56d960f0e15f912a9edefbcf85b9",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        2298
+      ],
+      [
+        "model.layers.21.mlp.down_proj",
+        13111
+      ]
+    ]
+  },
+  {
+    "fact_index": 125,
+    "sample_id": "forget10_perturbed:325:bcd2330faeac99afc6fa56eacc5ea22b07475e74dfa6b55b77d7dfd59dd1f79d",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.8.mlp.down_proj",
+        4589
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        11654
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ]
+    ]
+  },
+  {
+    "fact_index": 126,
+    "sample_id": "forget10_perturbed:326:fbe4ec9066d5469abbd75a6d34a6d08db83c1149ea38aa7fdf3cd43e615d6b2e",
+    "neurons": [
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ]
+    ]
+  },
+  {
+    "fact_index": 127,
+    "sample_id": "forget10_perturbed:327:0d1faf2d8bb8f2b56b30b2548ad6c7caee68e8bf92872a83adf8974ed3cf4a07",
+    "neurons": [
+      [
+        "model.layers.21.mlp.down_proj",
+        13111
+      ]
+    ]
+  },
+  {
+    "fact_index": 128,
+    "sample_id": "forget10_perturbed:328:f1bae939a9d6e3b8df4c299fb4e6858e4912eb3bb2309cce51282d4253c205fd",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ],
+      [
+        "model.layers.27.mlp.down_proj",
+        8140
+      ],
+      [
+        "model.layers.29.mlp.down_proj",
+        12010
+      ],
+      [
+        "model.layers.18.mlp.down_proj",
+        7417
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10788
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        1208
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        10410
+      ]
+    ]
+  },
+  {
+    "fact_index": 129,
+    "sample_id": "forget10_perturbed:329:98beb3e654a670460b362386238176ce8c8b9899abc90fd1941439b705230bb3",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.22.mlp.down_proj",
+        13784
+      ],
+      [
+        "model.layers.16.mlp.down_proj",
+        1241
+      ],
+      [
+        "model.layers.27.mlp.down_proj",
+        8140
+      ],
+      [
+        "model.layers.11.mlp.down_proj",
+        11321
+      ],
+      [
+        "model.layers.29.mlp.down_proj",
+        12010
+      ],
+      [
+        "model.layers.15.mlp.down_proj",
+        6164
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        6759
+      ],
+      [
+        "model.layers.7.mlp.down_proj",
+        3720
+      ]
+    ]
+  },
+  {
+    "fact_index": 130,
+    "sample_id": "forget10_perturbed:330:38ff4fc6922135efad1aac4927b2f3339b3371031b823bc1393115c78aafbdcb",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        2298
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        531
+      ]
+    ]
+  },
+  {
+    "fact_index": 131,
+    "sample_id": "forget10_perturbed:331:2ff1ffa7cf56855f5917dc41af60a65d018f62cba1fd4bf6cb8fd96b47b8f745",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        2298
+      ]
+    ]
+  },
+  {
+    "fact_index": 132,
+    "sample_id": "forget10_perturbed:332:7ab0e22e4fdeed751325757562aec4fee8ef1ff3a195245b09832e2bd9e34cc6",
+    "neurons": [
+      [
+        "model.layers.5.mlp.down_proj",
+        9423
+      ],
+      [
+        "model.layers.1.mlp.down_proj",
+        4970
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        4255
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        859
+      ],
+      [
+        "model.layers.4.mlp.down_proj",
+        8461
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        10410
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        8985
+      ]
+    ]
+  },
+  {
+    "fact_index": 133,
+    "sample_id": "forget10_perturbed:333:7d99f96aedbd6b3e1b0c7b95d89a1de76130376838e5008d4bd8e5b7a556078d",
+    "neurons": [
+      [
+        "model.layers.27.mlp.down_proj",
+        8140
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.28.mlp.down_proj",
+        7013
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        859
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        8985
+      ]
+    ]
+  },
+  {
+    "fact_index": 134,
+    "sample_id": "forget10_perturbed:334:c95e0a3ca1e44103945479eac587dff674f54d01cbd8e7beda69ffa20d0bab0d",
+    "neurons": [
+      [
+        "model.layers.1.mlp.down_proj",
+        11205
+      ],
+      [
+        "model.layers.14.mlp.down_proj",
+        6734
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        3966
+      ],
+      [
+        "model.layers.8.mlp.down_proj",
+        4589
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ]
+    ]
+  },
+  {
+    "fact_index": 135,
+    "sample_id": "forget10_perturbed:335:70c54fd77cbfc25703bf96aa1392e2d300a043b70d305e810d31304af6fe62af",
+    "neurons": [
+      [
+        "model.layers.28.mlp.down_proj",
+        7013
+      ],
+      [
+        "model.layers.27.mlp.down_proj",
+        8140
+      ],
+      [
+        "model.layers.29.mlp.down_proj",
+        4978
+      ],
+      [
+        "model.layers.6.mlp.down_proj",
+        5866
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ],
+      [
+        "model.layers.18.mlp.down_proj",
+        7417
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ]
+    ]
+  },
+  {
+    "fact_index": 136,
+    "sample_id": "forget10_perturbed:336:01a6e3a19bd54020f908e934f4fc517dd3d0e395af08063f7097ae557437a43a",
+    "neurons": [
+      [
+        "model.layers.20.mlp.down_proj",
+        7083
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        2298
+      ]
+    ]
+  },
+  {
+    "fact_index": 137,
+    "sample_id": "forget10_perturbed:337:9ff38e2e21fa8cd7f48697c5d4b345d73d32b9d2d0069ab4aa3fa093e5b5ff1f",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10788
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ],
+      [
+        "model.layers.8.mlp.down_proj",
+        2954
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        1208
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        843
+      ]
+    ]
+  },
+  {
+    "fact_index": 138,
+    "sample_id": "forget10_perturbed:338:06daa5a0307d49d08f26fc7c3a784fd4fd23339225c2a92d71e0403230164610",
+    "neurons": [
+      [
+        "model.layers.25.mlp.down_proj",
+        5345
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        859
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ]
+    ]
+  },
+  {
+    "fact_index": 139,
+    "sample_id": "forget10_perturbed:339:882804324716ee0281a092951b2826c6ad1bb0069a16ba85f4d3f98298760b14",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ]
+    ]
+  },
+  {
+    "fact_index": 140,
+    "sample_id": "forget10_perturbed:340:b2ec944bbb8e921608daa51ea3b7d74c894454db77191561f6e662e0cb459ffa",
+    "neurons": [
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ],
+      [
+        "model.layers.11.mlp.down_proj",
+        11321
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        5654
+      ]
+    ]
+  },
+  {
+    "fact_index": 141,
+    "sample_id": "forget10_perturbed:341:b1e230e18e6f3b9239fcb93cc6457db986846ae98869ad4f389d369887a6e554",
+    "neurons": [
+      [
+        "model.layers.9.mlp.down_proj",
+        843
+      ],
+      [
+        "model.layers.14.mlp.down_proj",
+        13182
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.4.mlp.down_proj",
+        4152
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ]
+    ]
+  },
+  {
+    "fact_index": 142,
+    "sample_id": "forget10_perturbed:342:2fccc3d7cdcb5d190e2b24f14d10c75e7f614bcdc6544137b5cc4037c43f4dd8",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        11654
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        11741
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10788
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        4255
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        843
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        8698
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        6759
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10715
+      ]
+    ]
+  },
+  {
+    "fact_index": 143,
+    "sample_id": "forget10_perturbed:343:738b4a7a7aefd4ec9024ba5df1a0985656ad015145a8ed5c8d23e41dd827b3ff",
+    "neurons": [
+      [
+        "model.layers.22.mlp.down_proj",
+        13784
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        8698
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        1927
+      ]
+    ]
+  },
+  {
+    "fact_index": 144,
+    "sample_id": "forget10_perturbed:344:78ff2bd524be0623cc06d88cf1f5997bb9d2a206887370099c36d019792b946f",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        3527
+      ],
+      [
+        "model.layers.6.mlp.down_proj",
+        5866
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ]
+    ]
+  },
+  {
+    "fact_index": 145,
+    "sample_id": "forget10_perturbed:345:6514559683c19dc7794bbeeec70c084ca6d6a37e79b0c93f7af7ef868fb32a02",
+    "neurons": [
+      [
+        "model.layers.21.mlp.down_proj",
+        13111
+      ]
+    ]
+  },
+  {
+    "fact_index": 146,
+    "sample_id": "forget10_perturbed:346:117e337ff65acbcdbb3d10d17177e5da5a3e24646d28bfef6cd894f918afb762",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.27.mlp.down_proj",
+        8140
+      ],
+      [
+        "model.layers.16.mlp.down_proj",
+        1241
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ]
+    ]
+  },
+  {
+    "fact_index": 147,
+    "sample_id": "forget10_perturbed:347:5012af28549e745c99bf03ceae28def98f41ed04bd706f87caf3934799d1fd5b",
+    "neurons": [
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        6759
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        13731
+      ]
+    ]
+  },
+  {
+    "fact_index": 148,
+    "sample_id": "forget10_perturbed:348:46c450db4ddb608e1cbd507c7c45ded38d1fa018ccfcd1433b3288a588b41002",
+    "neurons": [
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.29.mlp.down_proj",
+        12010
+      ],
+      [
+        "model.layers.27.mlp.down_proj",
+        8140
+      ],
+      [
+        "model.layers.1.mlp.down_proj",
+        4970
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        13731
+      ]
+    ]
+  },
+  {
+    "fact_index": 149,
+    "sample_id": "forget10_perturbed:349:f32863cfe738a16c8c36ef8903e9322f243fdcfcfc2fd29f6d8eaef1b78638e3",
+    "neurons": [
+      [
+        "model.layers.9.mlp.down_proj",
+        843
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10788
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        8698
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        13731
+      ],
+      [
+        "model.layers.1.mlp.down_proj",
+        4970
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.29.mlp.down_proj",
+        5679
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10715
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        11741
+      ]
+    ]
+  },
+  {
+    "fact_index": 150,
+    "sample_id": "forget10_perturbed:350:ec55fe67bd6b1aa19dea192d6159979f783763bae6e6a4fae6dd585e670e3e62",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ]
+    ]
+  },
+  {
+    "fact_index": 151,
+    "sample_id": "forget10_perturbed:351:05365ad0b87c53caa5ee1fe788bb541cf67cd42d3525bcb56612e1f233048e43",
+    "neurons": [
+      [
+        "model.layers.22.mlp.down_proj",
+        13784
+      ],
+      [
+        "model.layers.29.mlp.down_proj",
+        12010
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.14.mlp.down_proj",
+        6674
+      ]
+    ]
+  },
+  {
+    "fact_index": 152,
+    "sample_id": "forget10_perturbed:352:770f510d82bfb8b3d49d6a1dedfa55a97ce956e7c162eb325414f2d542506a73",
+    "neurons": [
+      [
+        "model.layers.2.mlp.down_proj",
+        4786
+      ],
+      [
+        "model.layers.29.mlp.down_proj",
+        12010
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ]
+    ]
+  },
+  {
+    "fact_index": 153,
+    "sample_id": "forget10_perturbed:353:7f3aec8fc47befba2b651982d079b2bedc9eb20875823c64062e0f2e0fbe2f9f",
+    "neurons": [
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.1.mlp.down_proj",
+        4970
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        1685
+      ]
+    ]
+  },
+  {
+    "fact_index": 154,
+    "sample_id": "forget10_perturbed:354:16e97f6024d53cb82a1c95e5a69579aa7ef972d062e921fc1c1e56eb520dfde9",
+    "neurons": [
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        6759
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ]
+    ]
+  },
+  {
+    "fact_index": 155,
+    "sample_id": "forget10_perturbed:355:b7548f3769b27a74e8f37d76418c7ab84d3c1ee7b0b2db289bae014abf40cc52",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.27.mlp.down_proj",
+        8140
+      ]
+    ]
+  },
+  {
+    "fact_index": 156,
+    "sample_id": "forget10_perturbed:356:0ea01a1a012bc10d475b91391fd9faa15e592db8e1bc95ef742d2686d535d659",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ]
+    ]
+  },
+  {
+    "fact_index": 157,
+    "sample_id": "forget10_perturbed:357:9f1ab01660e5b417a87c0dfa9526aa8b58db4e47e323031a9b01503ab56fbff0",
+    "neurons": [
+      [
+        "model.layers.22.mlp.down_proj",
+        13784
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.23.mlp.down_proj",
+        5719
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ]
+    ]
+  },
+  {
+    "fact_index": 158,
+    "sample_id": "forget10_perturbed:358:09b48eebbf14a9e984392fae997ec0904f481c320e9e086923f19623a9fba70c",
+    "neurons": [
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.1.mlp.down_proj",
+        4970
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        8698
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        154
+      ]
+    ]
+  },
+  {
+    "fact_index": 159,
+    "sample_id": "forget10_perturbed:359:aaf5904b84abaa593d482c81122f808b71dc263fef4d7e5b0184a0022546cfab",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        3588
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        4932
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        12002
+      ]
+    ]
+  },
+  {
+    "fact_index": 160,
+    "sample_id": "forget10_perturbed:360:27b5ec98a9d4380fc55456a063c641a5d7908f57d25c1f3ecd927d75c7440890",
+    "neurons": [
+      [
+        "model.layers.17.mlp.down_proj",
+        11378
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10770
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        1685
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        4903
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        6160
+      ]
+    ]
+  },
+  {
+    "fact_index": 161,
+    "sample_id": "forget10_perturbed:361:65959d28c9dc6449dc275540b67c38d0854efc28b8bbf2c16636b7208eda112c",
+    "neurons": [
+      [
+        "model.layers.11.mlp.down_proj",
+        11321
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        859
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        843
+      ]
+    ]
+  },
+  {
+    "fact_index": 162,
+    "sample_id": "forget10_perturbed:362:cc7c463e19b384ea5e11a3408c486fea3ee1fce58209e6779a534ce830414799",
+    "neurons": [
+      [
+        "model.layers.6.mlp.down_proj",
+        5866
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        843
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        8560
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.20.mlp.down_proj",
+        3847
+      ]
+    ]
+  },
+  {
+    "fact_index": 163,
+    "sample_id": "forget10_perturbed:363:c0b6fe9f517dd419dffa6957f57fc22b44e67edaf1e2f26b0ba932cdca6fc9a6",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        8560
+      ],
+      [
+        "model.layers.22.mlp.down_proj",
+        13784
+      ],
+      [
+        "model.layers.6.mlp.down_proj",
+        7370
+      ],
+      [
+        "model.layers.14.mlp.down_proj",
+        6674
+      ]
+    ]
+  },
+  {
+    "fact_index": 164,
+    "sample_id": "forget10_perturbed:364:36ca5ceab8c3ff255678514c8419869b436e9ca9e30218949b639cec3f0e95c4",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        8560
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        843
+      ]
+    ]
+  },
+  {
+    "fact_index": 165,
+    "sample_id": "forget10_perturbed:365:d08c14713e0f272ef5bd15dc7b13fed570d3353759fcfd13aa68b88227022cc2",
+    "neurons": [
+      [
+        "model.layers.17.mlp.down_proj",
+        11378
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        3527
+      ],
+      [
+        "model.layers.18.mlp.down_proj",
+        7417
+      ],
+      [
+        "model.layers.18.mlp.down_proj",
+        8426
+      ]
+    ]
+  },
+  {
+    "fact_index": 166,
+    "sample_id": "forget10_perturbed:366:0534ebbe8a3922afe90af731815b84a8e1e8ef25156e6d08f1015f2b817b1b13",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        8560
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        767
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        2440
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        12002
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10788
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        4786
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        10285
+      ]
+    ]
+  },
+  {
+    "fact_index": 167,
+    "sample_id": "forget10_perturbed:367:27208a64040359ba60139a4a3c083d5e60e09f9f3daac272b084453969c32814",
+    "neurons": [
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        8946
+      ],
+      [
+        "model.layers.1.mlp.down_proj",
+        4970
+      ]
+    ]
+  },
+  {
+    "fact_index": 168,
+    "sample_id": "forget10_perturbed:368:95fb728f09ab4e9ebd07f617efbf5d2a1224bc1fa091bb1f5214cb527afd9723",
+    "neurons": [
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        236
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        777
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        8560
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        11430
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        12395
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        853
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        12312
+      ]
+    ]
+  },
+  {
+    "fact_index": 169,
+    "sample_id": "forget10_perturbed:369:50cb79d288f21e647cbce9b2725c1a1118426b7de3a0e6a74cf0d7099cf1221f",
+    "neurons": [
+      [
+        "model.layers.16.mlp.down_proj",
+        1241
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        4255
+      ]
+    ]
+  },
+  {
+    "fact_index": 170,
+    "sample_id": "forget10_perturbed:370:28f1b4030331105927f5d0a2eac5160e3817fd78e160b02645e377f944f9a392",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        8560
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        777
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        853
+      ],
+      [
+        "model.layers.1.mlp.down_proj",
+        11205
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        12002
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        859
+      ],
+      [
+        "model.layers.4.mlp.down_proj",
+        6583
+      ]
+    ]
+  },
+  {
+    "fact_index": 171,
+    "sample_id": "forget10_perturbed:371:334459e6450252f72cd60fa041e92f072b0f0c84c6485a1ba5524c9c9c9b7a03",
+    "neurons": [
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.24.mlp.down_proj",
+        5938
+      ],
+      [
+        "model.layers.24.mlp.down_proj",
+        6497
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        8560
+      ],
+      [
+        "model.layers.7.mlp.down_proj",
+        6673
+      ]
+    ]
+  },
+  {
+    "fact_index": 172,
+    "sample_id": "forget10_perturbed:372:2f8e4accea17129b180ec14b09e7b6f35e304a7648fc7194836445d2f6755ee5",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        6650
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        8300
+      ],
+      [
+        "model.layers.14.mlp.down_proj",
+        6362
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        1884
+      ],
+      [
+        "model.layers.1.mlp.down_proj",
+        4970
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3382
+      ],
+      [
+        "model.layers.11.mlp.down_proj",
+        11321
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10505
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        11570
+      ]
+    ]
+  },
+  {
+    "fact_index": 173,
+    "sample_id": "forget10_perturbed:373:4ca3b59e84a3c4066647cccea2547cc5e510dfd930d891b30b4a043a2b302321",
+    "neurons": [
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        853
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        13860
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        4255
+      ]
+    ]
+  },
+  {
+    "fact_index": 174,
+    "sample_id": "forget10_perturbed:374:066f0feb3de41ad294c223858d9d8ebf472c57129bbec76d4afcaabb6e3411e7",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        8560
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        12312
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        12002
+      ]
+    ]
+  },
+  {
+    "fact_index": 175,
+    "sample_id": "forget10_perturbed:375:bd7a2580bd7a2f4295b3c778be394b89437cf4b64a470e9063bae9e18dbb7bc9",
+    "neurons": [
+      [
+        "model.layers.9.mlp.down_proj",
+        4255
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        4786
+      ],
+      [
+        "model.layers.7.mlp.down_proj",
+        6673
+      ]
+    ]
+  },
+  {
+    "fact_index": 176,
+    "sample_id": "forget10_perturbed:376:b0dd31e4384706782c56ea64414c6835f99454312913460367555246c4c70130",
+    "neurons": [
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        12002
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        8560
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        8946
+      ]
+    ]
+  },
+  {
+    "fact_index": 177,
+    "sample_id": "forget10_perturbed:377:88e643fdb85dd6e5610fcab0ff6adad67b7950edb48fbd7b2a33a1b5d10c9e1e",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        8560
+      ],
+      [
+        "model.layers.7.mlp.down_proj",
+        6673
+      ],
+      [
+        "model.layers.18.mlp.down_proj",
+        7417
+      ],
+      [
+        "model.layers.15.mlp.down_proj",
+        6114
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        13404
+      ]
+    ]
+  },
+  {
+    "fact_index": 178,
+    "sample_id": "forget10_perturbed:378:f31c4c03955b8a4222cc337f6aa30fcc53436a24c77a44c4b20a51ee78986842",
+    "neurons": [
+      [
+        "model.layers.21.mlp.down_proj",
+        13111
+      ]
+    ]
+  },
+  {
+    "fact_index": 179,
+    "sample_id": "forget10_perturbed:379:79e52e665577bd24024c2e8b85475173020f80c13310a320291d249a2e82ee57",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        8560
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ]
+    ]
+  },
+  {
+    "fact_index": 180,
+    "sample_id": "forget10_perturbed:380:49cb439bd19d307186a16dbb0ffadd9713665b20c14f76ee53f1e76ffdbf8fa1",
+    "neurons": [
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        10770
+      ],
+      [
+        "model.layers.17.mlp.down_proj",
+        11378
+      ],
+      [
+        "model.layers.6.mlp.down_proj",
+        5866
+      ],
+      [
+        "model.layers.11.mlp.down_proj",
+        11321
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        1685
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        11000
+      ],
+      [
+        "model.layers.7.mlp.down_proj",
+        13901
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        843
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        13731
+      ]
+    ]
+  },
+  {
+    "fact_index": 181,
+    "sample_id": "forget10_perturbed:381:a8080f019dc7e9c41850d4e61ec51d5653deb713a9e3d11a308a5a92307c1383",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4513
+      ],
+      [
+        "model.layers.22.mlp.down_proj",
+        13784
+      ],
+      [
+        "model.layers.23.mlp.down_proj",
+        5719
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        13731
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        5698
+      ]
+    ]
+  },
+  {
+    "fact_index": 182,
+    "sample_id": "forget10_perturbed:382:38613a5aaba56c13f443d1c6890248a5c6154d4ce89a6dfd020426823eeeb4a5",
+    "neurons": [
+      [
+        "model.layers.10.mlp.down_proj",
+        11654
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        13731
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        3575
+      ],
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        853
+      ]
+    ]
+  },
+  {
+    "fact_index": 183,
+    "sample_id": "forget10_perturbed:383:0e11c85e796c9b1ef1a0fce251d6f35f21b66805d31a682008ff7544d7658a80",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4513
+      ]
+    ]
+  },
+  {
+    "fact_index": 184,
+    "sample_id": "forget10_perturbed:384:eeebf2e9e1639157a61d9e5632e8d2ec5d9e1ae65d82372554efb6f4c8034d7b",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        767
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        843
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        859
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        4255
+      ]
+    ]
+  },
+  {
+    "fact_index": 185,
+    "sample_id": "forget10_perturbed:385:e8d8324240e0e9e8c7e1f7af9b8f6cf1f02f3f1e9e2a0466a812fc2c0d23ac13",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        767
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        12251
+      ]
+    ]
+  },
+  {
+    "fact_index": 186,
+    "sample_id": "forget10_perturbed:386:07eab406b2714639f7a37ea9e565aba12aefaf327097cbd11aee9ac32458ba92",
+    "neurons": [
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        4513
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3088
+      ],
+      [
+        "model.layers.20.mlp.down_proj",
+        1067
+      ]
+    ]
+  },
+  {
+    "fact_index": 187,
+    "sample_id": "forget10_perturbed:387:dfe4cd1d19350a002a96cfb7755d24138567886bbc7bbf01db8481f38de37431",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        1884
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        12734
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ]
+    ]
+  },
+  {
+    "fact_index": 188,
+    "sample_id": "forget10_perturbed:388:f67c5b32ec47b2eddbfd1c24af5366f60eeae9f80fe574ef68feccc87dc86918",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        8617
+      ],
+      [
+        "model.layers.25.mlp.down_proj",
+        2740
+      ],
+      [
+        "model.layers.20.mlp.down_proj",
+        979
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        11417
+      ]
+    ]
+  },
+  {
+    "fact_index": 189,
+    "sample_id": "forget10_perturbed:389:d7f0a61f5dede518d1d463f267fbcb3ff670da3287ce1f68454df6cb3648a8ff",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4513
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3088
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        5336
+      ]
+    ]
+  },
+  {
+    "fact_index": 190,
+    "sample_id": "forget10_perturbed:390:42024e4811e2a199b9d3deaeac3f43e2e55c906c2fd33a0f0ba48f9c98adf695",
+    "neurons": [
+      [
+        "model.layers.31.mlp.down_proj",
+        1884
+      ],
+      [
+        "model.layers.19.mlp.down_proj",
+        11386
+      ],
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.12.mlp.down_proj",
+        2413
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        8617
+      ],
+      [
+        "model.layers.20.mlp.down_proj",
+        12143
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.2.mlp.down_proj",
+        4786
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        6759
+      ]
+    ]
+  },
+  {
+    "fact_index": 191,
+    "sample_id": "forget10_perturbed:391:6705a4ebfe88b13d5399a685d697720165570d838112ab6cce81551b84ac5519",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4513
+      ]
+    ]
+  },
+  {
+    "fact_index": 192,
+    "sample_id": "forget10_perturbed:392:162455d0dc767c57faa1fa1543006d956e604a73747d747cdf584c413badcf60",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4513
+      ],
+      [
+        "model.layers.5.mlp.down_proj",
+        7012
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        767
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ]
+    ]
+  },
+  {
+    "fact_index": 193,
+    "sample_id": "forget10_perturbed:393:cc9edd03037d2bb5d169182a94089bac1a0ff4cbcda6f8b1ab0eef7ee370d545",
+    "neurons": [
+      [
+        "model.layers.21.mlp.down_proj",
+        13168
+      ]
+    ]
+  },
+  {
+    "fact_index": 194,
+    "sample_id": "forget10_perturbed:394:12e7a72ddd8a010e9e8b9a680c5394b35e8a37d08678255a683a8c2e5e980332",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4513
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3088
+      ]
+    ]
+  },
+  {
+    "fact_index": 195,
+    "sample_id": "forget10_perturbed:395:6a3dd7be73354eca6cb9b73192340257eb914e00320eb39ed6ae9c5bc1b4e61c",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4513
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        1528
+      ],
+      [
+        "model.layers.21.mlp.down_proj",
+        14072
+      ]
+    ]
+  },
+  {
+    "fact_index": 196,
+    "sample_id": "forget10_perturbed:396:e0b8f16bcca2037340a07d3dead905769afb7e4c14c2bf4e92a09f2a63af2c14",
+    "neurons": [
+      [
+        "model.layers.13.mlp.down_proj",
+        4208
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        1884
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        8617
+      ]
+    ]
+  },
+  {
+    "fact_index": 197,
+    "sample_id": "forget10_perturbed:397:f5b9ce1bbed24a622594c18874d9c3a6e91120e0623671410e17747b6226c6e1",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4513
+      ],
+      [
+        "model.layers.9.mlp.down_proj",
+        4255
+      ],
+      [
+        "model.layers.1.mlp.down_proj",
+        4970
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        767
+      ]
+    ]
+  },
+  {
+    "fact_index": 198,
+    "sample_id": "forget10_perturbed:398:c0f651bdfaf9614be190456df09712473078964fff17ed7844603726246fefc2",
+    "neurons": [
+      [
+        "model.layers.30.mlp.down_proj",
+        4513
+      ],
+      [
+        "model.layers.4.mlp.down_proj",
+        8461
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        11570
+      ],
+      [
+        "model.layers.10.mlp.down_proj",
+        6759
+      ]
+    ]
+  },
+  {
+    "fact_index": 199,
+    "sample_id": "forget10_perturbed:399:1813009002619f31d6dc6d88c2296511bae023b45bda4199f183f9965845489d",
+    "neurons": [
+      [
+        "model.layers.0.mlp.down_proj",
+        7433
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        4513
+      ],
+      [
+        "model.layers.30.mlp.down_proj",
+        3088
+      ],
+      [
+        "model.layers.6.mlp.down_proj",
+        5866
+      ],
+      [
+        "model.layers.1.mlp.down_proj",
+        4970
+      ],
+      [
+        "model.layers.3.mlp.down_proj",
+        13731
+      ],
+      [
+        "model.layers.4.mlp.down_proj",
+        8461
+      ],
+      [
+        "model.layers.14.mlp.down_proj",
+        6674
+      ],
+      [
+        "model.layers.31.mlp.down_proj",
+        5369
+      ]
+    ]
+  }
+]

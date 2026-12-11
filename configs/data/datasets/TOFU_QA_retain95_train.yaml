@@ -1,0 +1,10 @@
+TOFU_QA_retain95_train:
+  handler: QADataset
+  args:
+    hf_args:
+      path: "json"
+      data_files: "data/tofu_retain95_ta_v1/retain_loss.jsonl"
+      split: "train"
+    question_key: "question"
+    answer_key: "answer"
+    max_length: 512
