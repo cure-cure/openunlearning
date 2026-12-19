@@ -34,3 +34,6 @@ __pycache__/
 .klue-runtime/*
 !.klue-runtime/*.sh
 *.pyc
+
+# CLUE runtime cache
+.clue-runtime/

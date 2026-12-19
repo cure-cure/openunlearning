@@ -1,0 +1,5 @@
+{
+  "repository": "https://github.com/Zodiark-ch/CLUE",
+  "commit": "96f78b9788801f643ce40c41e40cb33b7c856b89",
+  "snapshot": "src, configs, Edge-Pruning/src, LICENSE, README.md; unmodified upstream sources; full clone at outer vendor/CLUE"
+}
