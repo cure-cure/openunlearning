@@ -121,11 +121,14 @@ def node_slices(nodes, config):
 
 class SelectedParameters:
     """AdamW over selected slices only: no off-mask decay or momentum drift."""
-    def __init__(self, model, specs):
+    def __init__(self, model, specs, optimizer_device='cpu'):
+        if optimizer_device not in ('cpu', 'cuda'):
+            raise ValueError("optimizer_device must be 'cpu' or 'cuda'")
         for p in model.parameters():
             p.requires_grad_(False)
             p.grad = None
         self.entries = []
+        self.optimizer_device = torch.device(optimizer_device)
         params = dict(model.named_parameters())
         for name, spec in specs.items():
             if name not in params:
@@ -136,7 +139,7 @@ class SelectedParameters:
             index = torch.tensor(spec['indices'], dtype=torch.long, device=p.device)
             value = p.detach() if axis is None else p.detach().index_select(axis, index)
             # FP32 optimizer states avoid bf16 accumulation at small learning rates.
-            selected = torch.nn.Parameter(value.float().clone())
+            selected = torch.nn.Parameter(value.float().to(self.optimizer_device).clone())
             self.entries.append((p, selected, axis, index))
 
     def parameters(self):
@@ -148,16 +151,16 @@ class SelectedParameters:
             if p.grad is None:
                 raise RuntimeError('Selected parameter has no gradient')
             grad = p.grad if axis is None else p.grad.index_select(axis, index)
-            selected.grad = grad.float()
+            selected.grad = grad.float().to(selected.device)
             p.grad = None
 
     @torch.no_grad()
     def copy_back(self):
         for p, selected, axis, index in self.entries:
             if axis is None:
-                p.copy_(selected.to(p.dtype))
+                p.copy_(selected.to(device=p.device, dtype=p.dtype))
             else:
-                p.index_copy_(axis, index, selected.to(p.dtype))
+                p.index_copy_(axis, index, selected.to(device=p.device, dtype=p.dtype))
 
 
 def load_circuit_class():

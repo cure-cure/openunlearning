@@ -34,7 +34,8 @@ train_args=(--model "$model" --output-dir "$output" --localization-dir "$localiz
   --retain-weight "${RETAIN_W:-1.0}" --max-seq-length "${MAX_LENGTH:-384}"
   --full-eval-start-ua "${FULL_UA:-0.65}" --early-stop-ua "${STOP_UA:--1}"
   --eval-batch-size "${EVAL_BATCH:-4}" --phase-b "${PHASE_B:-seven}"
-  --first-stage-mask "${FIRST_STAGE_MASK:-upstream}")
+  --first-stage-mask "${FIRST_STAGE_MASK:-upstream}"
+  --optimizer-device "${OPTIMIZER_DEVICE:-cpu}")
 if [[ "$stage" == preflight ]]; then
   exec "$python_bin" -B scripts/localize_tofu_clue.py "${loc_args[@]}" --dry-run "$@"
 fi

@@ -33,6 +33,7 @@
 | LR | 1e-6 | 官方 stable GA 配置；先不照搬 KLUE 2e-5 |
 | EPOCHS | 6 | 官方 1 轮 GA + 5 轮 GA+FT |
 | ACCUM / microbatch | 8 / 1 fact | 官方 stable；七路顺序反传节省显存 |
+| optimizer state | CPU（默认） | 选中切片的 FP32 AdamW 参数/状态不占 GPU；可用 `OPTIMIZER_DEVICE=cuda` 改回 |
 | RETAIN_W | 1.0 | 官方 gamma |
 | weight decay / clip | 0.1 / 0.5 | 官方 stable |
 | MAX_LENGTH | 384 | 给 TOFU 七问法留空间；超长报错，不能悄悄丢失答案 |
@@ -87,6 +88,7 @@ tmux new -s clue-f05
 cd /data/unlearning/yichen/open-unlearning
 export GPU=0 TAG=clue_f05_b7_run1
 export LR=1e-6 EPOCHS=6 FULL_UA=0.65
+export OPTIMIZER_DEVICE=cpu
 bash scripts/launch_tofu_clue_v4.sh all
 ```
 

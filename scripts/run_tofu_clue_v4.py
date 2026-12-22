@@ -33,6 +33,8 @@ def parse_args():
     p.add_argument('--phase-b', choices=('seven', 'canonical'), default='seven')
     p.add_argument('--first-stage-mask', choices=('upstream', 'paper'), default='upstream',
                    help='upstream: false+conflict nodes; paper: false nodes only')
+    p.add_argument('--optimizer-device', choices=('cpu', 'cuda'), default='cpu',
+                   help='device for selected-slice FP32 AdamW parameters and states')
     p.add_argument('--dry-run', action='store_true')
     a = p.parse_args()
     if min(a.epochs, a.grad_accum, a.max_seq_length, a.eval_batch_size) <= 0:
@@ -127,7 +129,7 @@ def main():
                 'evaluation': 'UA every epoch; full v4 including MIA/PPL from first UA <= 0.65 (configurable), latched',
                 'checkpoint_policy': 'none', 'epoch0_evaluation': False,
                 'training': 'one GA epoch, then GA+FT; fact-token-mean seven-view forget loss; canonical retain',
-                'implementation_notes': 'explicit slice masks; normalized accumulation; fp32 AdamW; reset stage optimizer'}
+                'implementation_notes': 'explicit slice masks; normalized accumulation; fp32 AdamW; selected optimizer state on args.optimizer_device; reset stage optimizer'}
     if args.dry_run:
         print(json.dumps(manifest, ensure_ascii=False, indent=2))
         return
@@ -146,7 +148,7 @@ def main():
     for epoch in range(1, args.epochs + 1):
         if epoch in (1, 2):
             del optimizer, selected
-            selected = SelectedParameters(model, specs[epoch - 1])
+            selected = SelectedParameters(model, specs[epoch - 1], args.optimizer_device)
             optimizer = torch.optim.AdamW(selected.parameters(), lr=args.learning_rate, weight_decay=args.weight_decay)
         state = train_epoch(model, selected, optimizer, forget, retain, tokenizer, args, epoch, rng)
         optimizer.zero_grad(set_to_none=True)
