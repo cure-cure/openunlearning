@@ -11,8 +11,9 @@ else
   : "${GPU:?Set GPU to an available server GPU}"
   export CUDA_VISIBLE_DEVICES="$GPU"
 fi
+[[ "${PHASE_B:-seven}" == seven && "${FIRST_STAGE_MASK:-paper}" == paper ]] || { echo "CLUE-PO requires PHASE_B=seven FIRST_STAGE_MASK=paper" >&2; exit 2; }
 tag="${TAG:-$(date -u +%Y%m%dT%H%M%S)_$$}"
-output="${OUTPUT:-$repo_dir/results/tofu_clue_forget05_v4_b7_$tag}"
+output="${OUTPUT:-$repo_dir/results/tofu_clue_po_forget05_v4_b7_$tag}"
 localization="${LOCALIZATION:-$repo_dir/results/tofu_clue_localization_$tag}"
 runtime="$repo_dir/.clue-runtime/$tag"
 mkdir -p "$runtime/tmp" "$runtime/cache" "$runtime/hf"
@@ -27,23 +28,27 @@ python_bin="${PYTHON:-$repo_dir/.venv/bin/python}"
 model="${MODEL:-$repo_dir/models/tofu_Llama-3.1-8B-Instruct_full}"
 loc_args=(--model "$model" --output-dir "$localization" --steps "${LOC_STEPS:-2000}"
   --warmup-steps "${LOC_WARMUP:-200}" --max-seq-length "${MAX_LENGTH:-384}"
-  --edge-sparsity "${EDGE_SPARSITY:-0.97}" --node-sparsity "${NODE_SPARSITY:-0.72}")
+  --edge-sparsity "${EDGE_SPARSITY:-0.97}" --node-sparsity "${NODE_SPARSITY:-0.72}"
+  --edge-lr "${EDGE_LR:-0.01}" --node-lr "${NODE_LR:-1.0}"
+  --reg-edge-lr "${REG_EDGE_LR:-0.01}" --reg-node-lr "${REG_NODE_LR:-1.0}")
 if [[ "${ACTIVATION_OFFLOAD:-1}" == 1 ]]; then loc_args+=(--activation-offload); fi
 train_args=(--model "$model" --output-dir "$output" --localization-dir "$localization"
-  --epochs "${EPOCHS:-6}" --learning-rate "${LR:-1e-6}" --grad-accum "${ACCUM:-8}"
+  --epochs "${EPOCHS:-6}" --learning-rate "${LR:-1e-5}" --grad-accum "${ACCUM:-8}"
   --retain-weight "${RETAIN_W:-1.0}" --max-seq-length "${MAX_LENGTH:-384}"
-  --full-eval-start-ua "${FULL_UA:-0.65}" --early-stop-ua "${STOP_UA:--1}"
-  --eval-batch-size "${EVAL_BATCH:-4}" --phase-b "${PHASE_B:-seven}"
-  --first-stage-mask "${FIRST_STAGE_MASK:-upstream}"
+  --early-stop-ua "${STOP_UA:--1}"
+  --eval-batch-size "${EVAL_BATCH:-1}" --phase-b "${PHASE_B:-seven}"
+  --first-stage-mask "${FIRST_STAGE_MASK:-paper}"
   --optimizer-device "${OPTIMIZER_DEVICE:-cpu}")
 if [[ "$stage" == preflight ]]; then
-  exec "$python_bin" -B scripts/localize_tofu_clue.py "${loc_args[@]}" --dry-run "$@"
+  "$python_bin" -B scripts/localize_tofu_clue.py "${loc_args[@]}" --dry-run "$@"
+  exec "$python_bin" -B scripts/run_tofu_clue_v4.py "${train_args[@]}" --data-preflight
 fi
 if [[ "$stage" == all || "$stage" == train ]]; then
   if [[ -e "$output" || -e "$output.log" ]]; then echo "Choose a new TAG/OUTPUT: $output" >&2; exit 1; fi
 fi
 if [[ "$stage" == all || "$stage" == localize ]]; then
   if [[ -e "$localization" || -e "$localization.log" ]]; then echo "Choose a new LOCALIZATION: $localization" >&2; exit 1; fi
+  "$python_bin" -B scripts/run_tofu_clue_v4.py "${train_args[@]}" --data-preflight
   mkdir -p "$(dirname "$localization")"
   "$python_bin" -B -u scripts/localize_tofu_clue.py "${loc_args[@]}" "$@" 2>&1 | tee "$localization.log"
 fi

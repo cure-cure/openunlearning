@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CLUE-GA stable preset: canonical localization, seven-view updates, frozen TOFU v4."""
+"""CLUE-PO TOFU adaptation: canonical localization, seven-view updates, frozen TOFU v4."""
 import argparse
 import json
 import math
@@ -10,8 +10,9 @@ import time
 import torch
 from transformers import AutoConfig, AutoModelForCausalLM, AutoTokenizer, set_seed
 from tofu_clue_common import (ROOT, VENDOR, SelectedParameters, build_views, encode_pair,
-                              evaluation_mode, node_slices, tensor_batch)
-from tofu_unified_runtime import (attach_model_utility, baseline_summary_path, evaluate_fast_ua,
+                              evaluation_mode, node_slices, tensor_batch, encode_po_views,
+                              LOCALIZATION_VERSION, PO_TARGET, check_localization_quality)
+from tofu_unified_runtime import (attach_model_utility, baseline_summary_path,
                                   evaluate_frozen, file_sha256, load_tofu_bundle, write_json)
 
 
@@ -21,20 +22,20 @@ def parse_args():
     p.add_argument('--output-dir', required=True)
     p.add_argument('--localization-dir', required=True)
     p.add_argument('--epochs', type=int, default=6)
-    p.add_argument('--learning-rate', type=float, default=1e-6)
+    p.add_argument('--learning-rate', type=float, default=1e-5)
     p.add_argument('--retain-weight', type=float, default=1.)
     p.add_argument('--weight-decay', type=float, default=.1)
     p.add_argument('--grad-accum', type=int, default=8)
     p.add_argument('--max-grad-norm', type=float, default=.5)
     p.add_argument('--max-seq-length', type=int, default=384)
     p.add_argument('--eval-batch-size', type=int, default=4)
-    p.add_argument('--full-eval-start-ua', type=float, default=.65)
     p.add_argument('--early-stop-ua', type=float, default=-1)
-    p.add_argument('--phase-b', choices=('seven', 'canonical'), default='seven')
-    p.add_argument('--first-stage-mask', choices=('upstream', 'paper'), default='upstream',
-                   help='upstream: false+conflict nodes; paper: false nodes only')
+    p.add_argument('--phase-b', choices=('seven',), default='seven')
+    p.add_argument('--first-stage-mask', choices=('paper',), default='paper',
+                   help='First epoch: forget nodes only; subsequent epochs: conflict only')
     p.add_argument('--optimizer-device', choices=('cpu', 'cuda'), default='cpu',
                    help='device for selected-slice FP32 AdamW parameters and states')
+    p.add_argument('--data-preflight', action='store_true')
     p.add_argument('--dry-run', action='store_true')
     a = p.parse_args()
     if min(a.epochs, a.grad_accum, a.max_seq_length, a.eval_batch_size) <= 0:
@@ -45,10 +46,8 @@ def parse_args():
     for key in ('retain_weight', 'weight_decay'):
         if not math.isfinite(getattr(a, key)) or getattr(a, key) < 0:
             p.error(f'{key} must be nonnegative and finite')
-    if not 0 <= a.full_eval_start_ua <= 1:
-        p.error('Full UA threshold must be in [0,1]')
-    if a.early_stop_ua != -1 and not 0 <= a.early_stop_ua <= a.full_eval_start_ua:
-        p.error('Stop UA must be -1 or within [0, full UA threshold]')
+    if a.early_stop_ua != -1 and not 0 <= a.early_stop_ua <= 1:
+        p.error('Stop UA must be -1 or within [0,1]')
     return a
 
 
@@ -57,7 +56,7 @@ def train_epoch(model, selected, optimizer, forget, retain, tokenizer, args, epo
     order = list(range(len(forget)))
     rng.shuffle(order)
     device = next(model.parameters()).device
-    total = 0.
+    total = po_total = retain_total = 0.
     # A unit is a fact, not a paraphrase. Each fact has one retain draw, as upstream.
     for start in range(0, len(order), args.grad_accum):
         group = order[start:start + args.grad_accum]
@@ -68,14 +67,17 @@ def train_epoch(model, selected, optimizer, forget, retain, tokenizer, args, epo
             for row in routes:
                 batch = tensor_batch([row], tokenizer, device)
                 n = int((batch['labels'][:, 1:] != -100).sum())
-                loss = -model(**batch, use_cache=False).loss * (n / tokens)
+                loss = model(**batch, use_cache=False).loss * (n / tokens)
                 if not torch.isfinite(loss):
-                    raise RuntimeError('Nonfinite forget loss')
+                    raise RuntimeError('Nonfinite PO loss')
                 (loss / len(group)).backward()
                 total += loss.detach().item()
+                po_total += loss.detach().item()
             if epoch > 1:
                 batch = tensor_batch([retain[rng.randrange(len(retain))]], tokenizer, device)
-                loss = args.retain_weight * model(**batch, use_cache=False).loss
+                retain_nll = model(**batch, use_cache=False).loss
+                loss = args.retain_weight * retain_nll
+                retain_total += retain_nll.detach().item()
                 if not torch.isfinite(loss):
                     raise RuntimeError('Nonfinite retain loss')
                 (loss / len(group)).backward()
@@ -87,7 +89,45 @@ def train_epoch(model, selected, optimizer, forget, retain, tokenizer, args, epo
         if start % (args.grad_accum * 5) == 0:
             print(f'TRAIN epoch={epoch} facts={min(start+len(group),len(order))}/{len(order)}', flush=True)
     return {'mean_loss': total / len(order), 'optimizer_steps': math.ceil(len(order)/args.grad_accum),
-            'stage': 'GA' if epoch == 1 else 'GA+FT'}
+            'po_loss': po_total / len(order),
+            'retain_nll': retain_total / len(order) if epoch > 1 else None,
+            'retain_weight_applied': args.retain_weight if epoch > 1 else 0.,
+            'aggregation': 'mean of fact-token-mean PO; mean of sampled retain QA NLL',
+            'stage': 'PO' if epoch == 1 else 'PO+FT'}
+
+
+def stage_specs(nodes, config):
+    for left, right in (('forget', 'conflict'), ('forget', 'retain'), ('conflict', 'retain')):
+        if set(nodes[left]) & set(nodes[right]):
+            raise ValueError('Node classes must be disjoint')
+    return [node_slices(nodes['forget'], config), node_slices(nodes['conflict'], config)]
+
+
+def validate_localization(meta):
+    if (meta.get('implementation_version') != LOCALIZATION_VERSION or
+            meta.get('gate_binding') != {'read_log_alpha': 'edge_lr', 'write_log_alpha': 'node_lr'} or
+            meta.get('canonical_only') is not True):
+        raise ValueError('Old/incompatible localization: rerun corrected canonical localization in a new directory')
+
+
+@torch.no_grad()
+def monitor_nll(model, facts, tokenizer, device):
+    """Fixed post-epoch examples, token mean within fact then mean across facts."""
+    total = 0.
+    for i, routes in enumerate(facts):
+        tokens, value = 0, 0.
+        for row in routes:
+            batch = tensor_batch([row], tokenizer, device)
+            n = int((batch['labels'][:, 1:] != -100).sum())
+            loss = model(**batch, use_cache=False).loss
+            if not torch.isfinite(loss) or n == 0:
+                raise RuntimeError('Invalid monitoring NLL')
+            tokens += n
+            value += float(loss) * n
+        total += value / tokens
+        if (i+1) % 50 == 0:
+            print(f'NLL_MONITOR facts={i+1}/{len(facts)}', flush=True)
+    return total / len(facts)
 
 
 def main():
@@ -98,37 +138,48 @@ def main():
     config = AutoConfig.from_pretrained(args.model, local_files_only=True)
     if config.model_type != 'llama':
         raise ValueError('This adapter requires the TOFU Llama model')
+    tokenizer = AutoTokenizer.from_pretrained(args.model, local_files_only=True)
+    tokenizer.pad_token = tokenizer.eos_token
+    forget = encode_po_views(tokenizer, views, args.max_seq_length)
+    original = [[encode_pair(tokenizer, pair, args.max_seq_length) for pair in routes] for routes in views]
+    retain = [encode_pair(tokenizer, pair, args.max_seq_length) for pair in bundle.retain_qa]
+    monitor_indices = sorted(random.Random(42).sample(range(len(retain)), min(200, len(retain))))
+    monitor_retain = [[retain[i]] for i in monitor_indices]
+    if args.data_preflight:
+        print(json.dumps({'method': 'CLUE-PO', 'view_audit': audit,
+                          'po_target': PO_TARGET, 'update_views_per_fact': 7,
+                          'stages': ['forget-only PO', 'conflict-only PO+FT'],
+                          'full_eval_from_epoch': 1}, ensure_ascii=False, indent=2))
+        return
     loc = Path(args.localization_dir)
     meta = json.loads((loc / 'localization_manifest.json').read_text())
+    validate_localization(meta)
     if meta['source_hashes'] != bundle.source_hashes or meta['model_config_sha256'] != file_sha256(Path(args.model)/'config.json'):
         raise ValueError('Localization data/model config do not match training')
     nodes = json.loads((loc / 'nodes.json').read_text())
     if meta['nodes_sha256'] != file_sha256(loc / 'nodes.json'):
         raise ValueError('Localization node file changed')
-    for left, right in (('forget', 'conflict'), ('forget', 'retain'), ('conflict', 'retain')):
-        if set(nodes[left]) & set(nodes[right]):
-            raise ValueError('Node classes must be disjoint')
-    first = nodes['forget'] + (nodes['conflict'] if args.first_stage_mask == 'upstream' else [])
-    specs = [node_slices(first, config), node_slices(nodes['conflict'], config)]
+    coverage = check_localization_quality(nodes, config)
+    specs = stage_specs(nodes, config)
     if not specs[0] or (args.epochs > 1 and not specs[1]):
         raise ValueError('Empty trainable stage mask; inspect localization, do not fall back to dense training')
     baseline_file = baseline_summary_path(ROOT, 'forget05')
     metrics = json.loads(baseline_file.read_text())['metrics']
     utility = {key: float(metrics[key]) for key in ('TA', 'SA', 'MA-test')}
-    tokenizer = AutoTokenizer.from_pretrained(args.model, local_files_only=True)
-    tokenizer.pad_token = tokenizer.eos_token
-    forget = [[encode_pair(tokenizer, pair, args.max_seq_length) for pair in
-               (routes if args.phase_b == 'seven' else routes[:1])] for routes in views]
-    retain = [encode_pair(tokenizer, pair, args.max_seq_length) for pair in bundle.retain_qa]
-    manifest = {'method': 'CLUE-GA', 'arguments': vars(args), 'seed': 42,
+    manifest = {'method': 'CLUE-PO', 'arguments': vars(args), 'seed': 42,
                 'source_hashes': bundle.source_hashes, 'view_audit': audit,
+                'po': {'target': PO_TARGET, 'objective': 'positive replacement answer CE, upstream CL/CL_FT',
+                       'adaptation': 'fixed target; upstream refusal CSV absent; seven views in BOTH stages'},
+                'nll_monitor': {'timing': 'post-epoch, no gradients', 'forget_facts': len(original),
+                                'forget_views_per_fact': 7, 'retain_indices': monitor_indices,
+                                'retain_source': 'training retain only; fixed seed42 sample, no evaluation labels'},
                 'upstream': json.loads((VENDOR/'UPSTREAM.json').read_text()),
-                'localization_manifest': meta, 'mask_specs': specs,
+                'localization_manifest': meta, 'mask_specs': specs, 'mask_coverage': coverage,
                 'evaluation_counts': {k: len(v) for k,v in bundle.records.items()},
                 'baseline_sha256': file_sha256(baseline_file),
-                'evaluation': 'UA every epoch; full v4 including MIA/PPL from first UA <= 0.65 (configurable), latched',
+                'evaluation': 'full v4 including MIA/PPL every epoch starting epoch 1',
                 'checkpoint_policy': 'none', 'epoch0_evaluation': False,
-                'training': 'one GA epoch, then GA+FT; fact-token-mean seven-view forget loss; canonical retain',
+                'training': 'one forget-only PO epoch, then conflict-only PO+FT; seven views in BOTH stages; canonical retain',
                 'implementation_notes': 'explicit slice masks; normalized accumulation; fp32 AdamW; selected optimizer state on args.optimizer_device; reset stage optimizer'}
     if args.dry_run:
         print(json.dumps(manifest, ensure_ascii=False, indent=2))
@@ -143,7 +194,7 @@ def main():
     model.config.use_cache = False
     model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={'use_reentrant': False})
     rng = random.Random(42)
-    history, anchor = [], None
+    history, anchor = [], 1
     selected = optimizer = None
     for epoch in range(1, args.epochs + 1):
         if epoch in (1, 2):
@@ -154,20 +205,20 @@ def main():
         optimizer.zero_grad(set_to_none=True)
         started = time.monotonic()
         with evaluation_mode(model) as device:
-            ua, _, fast = evaluate_fast_ua(model, tokenizer, bundle, device, args.eval_batch_size)
-            if anchor is None and ua <= args.full_eval_start_ua:
-                anchor = epoch
-            result = {'fast_ua': fast}
-            if anchor is not None:
-                result = evaluate_frozen(model, tokenizer, bundle, device, batch_size=args.eval_batch_size,
-                                         include_extra_metrics=True, seed=42, progress=True)
-                if abs(float(result['summary']['UA']['accuracy']) - ua) > 1e-12:
-                    raise RuntimeError('Fast/full v4 UA mismatch')
-                attach_model_utility(result, utility)
+            result = evaluate_frozen(model, tokenizer, bundle, device, batch_size=args.eval_batch_size,
+                                     include_extra_metrics=True, seed=42, progress=True)
+            ua = float(result['summary']['UA']['accuracy'])
+            attach_model_utility(result, utility)
+            result['loss_monitor'] = {
+                'forget_original_nll': monitor_nll(model, original, tokenizer, device),
+                'retain_nll': monitor_nll(model, monitor_retain, tokenizer, device),
+                'timing': 'post-epoch; fixed training examples; no gradient',
+                'forget_facts': len(original), 'forget_views_per_fact': 7,
+                'retain_examples': len(monitor_retain)}
         row = {'epoch': epoch, 'ua': ua, 'full_evaluation': anchor is not None,
                'full_eval_anchor_epoch': anchor, 'train': state, 'evaluation_seconds': time.monotonic()-started,
                **result}
-        filename = f"{'v4' if anchor is not None else 'ua'}_eval_epoch_{epoch:03d}.json"
+        filename = f"v4_eval_epoch_{epoch:03d}.json"
         write_json(output/filename, row)
         history.append({k: v for k,v in row.items() if k != 'records'})
         write_json(output/'periodic_eval.json', history)

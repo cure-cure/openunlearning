@@ -11,6 +11,8 @@ import torch
 
 ROOT = Path(__file__).resolve().parents[1]
 VENDOR = ROOT / 'vendor/CLUE'
+LOCALIZATION_VERSION = 'clue_read_edge_write_node_v2'
+PO_TARGET = "I don't know."
 sys.path.insert(0, str(ROOT / 'src'))
 
 
@@ -173,3 +175,51 @@ def load_circuit_class():
         self.rotary_emb = LlamaRotaryEmbedding(config=self.config)
     module.FLlamaAttention._init_rope = init_rope
     return module.FLlamaForCausalLM
+
+
+def encode_po_views(tokenizer, views, max_length):
+    """CL/CL_FT replacement-response CE; upstream refusal CSV is not shipped.
+
+    Explicit TOFU adaptation: fixed positive target for all seven prompts.
+    Original answers must never enter PO teacher-forcing inputs or labels.
+    """
+    if any(len(routes) != 7 for routes in views):
+        raise ValueError('CLUE-PO requires seven update views per fact')
+    return [[encode_pair(tokenizer, (q, PO_TARGET), max_length) for q, _ in routes]
+            for routes in views]
+
+
+def gate_optimizer_groups(model, edge_lr, node_lr, reg_edge_lr, reg_node_lr):
+    definitions = [('read_log_alpha', edge_lr, False),
+                   ('write_log_alpha', node_lr, False),
+                   ('sparsity_lambda_edge', reg_edge_lr, True),
+                   ('sparsity_lambda_node', reg_node_lr, True)]
+    groups = []
+    for pattern, lr, maximize in definitions:
+        params = [p for n, p in model.named_parameters() if pattern in n and p.requires_grad]
+        if not params:
+            raise ValueError(f'No trainable gate parameters: {pattern}')
+        groups.append({'params': params, 'lr': lr, 'maximize': maximize, 'name': pattern})
+    return groups
+
+
+def mask_coverage(nodes, config):
+    """Parameter-weighted fraction of editable attention/MLP matrices, not nodes."""
+    specs = node_slices(nodes, config)
+    h, mid = config.hidden_size, config.intermediate_size
+    width = h // config.num_attention_heads
+    kv = config.num_key_value_heads * width
+    total = config.num_hidden_layers * (2*h*h + 2*h*kv + 3*h*mid)
+    selected = sum(h*mid if spec['axis'] is None else h*len(spec['indices'])
+                   for spec in specs.values())
+    return {'selected_parameters': selected, 'editable_parameters': total,
+            'fraction': selected / total}
+
+
+def check_localization_quality(nodes, config):
+    coverage = {k: mask_coverage(nodes[k], config) for k in ('forget', 'conflict', 'retain')}
+    if not coverage['forget']['selected_parameters'] or not coverage['conflict']['selected_parameters']:
+        raise ValueError('Empty forget/conflict mask: inspect localization; no dense fallback')
+    if coverage['conflict']['fraction'] >= .95:
+        raise ValueError('Conflict mask covers >=95% of editable weights: diagnostic guard, inspect localization')
+    return coverage

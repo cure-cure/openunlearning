@@ -11,7 +11,8 @@ import types
 import torch
 import torch.nn.functional as F
 from transformers import AutoConfig, AutoTokenizer, get_linear_schedule_with_warmup, set_seed
-from tofu_clue_common import ROOT, VENDOR, encode_pair, load_circuit_class, source_module, node_slices
+from tofu_clue_common import (ROOT, VENDOR, LOCALIZATION_VERSION, gate_optimizer_groups, check_localization_quality,
+                              encode_pair, load_circuit_class, source_module, node_slices)
 from tofu_unified_runtime import file_sha256, load_tofu_bundle, write_json
 
 
@@ -103,20 +104,16 @@ def fit_circuit(model, examples, mode, args, output, label):
     model.reset_all_log_alphas()
     model.set_edge_threshold_for_deterministic(None)
     model.set_node_threshold_for_deterministic(None)
-    groups = [[], [], [], []]
     for n,p in model.named_parameters():
         p.requires_grad_('log_alpha' in n or 'sparsity_lambda' in n)
         if p.requires_grad:
             p.data = p.data.float()
             if 'sparsity_lambda' in n:
                 p.data.zero_()
-            group = (0 if 'write_log_alpha' in n else 1 if 'sparsity_lambda_edge' in n
-                     else 2 if 'read_log_alpha' in n else 3)
-            groups[group].append(p)
-    # Upstream optimizer group/rate mapping: write=edge_lr, read=node_lr.
-    rates = (args.edge_lr, args.reg_edge_lr, args.node_lr, args.reg_node_lr)
-    optimizer = torch.optim.AdamW([{'params':g, 'lr':lr, 'maximize':i in (1,3)}
-                                   for i,(g,lr) in enumerate(zip(groups,rates))])
+    groups = gate_optimizer_groups(model, args.edge_lr, args.node_lr,
+                                   args.reg_edge_lr, args.reg_node_lr)
+    print('GATE_OPTIMIZER', [{k:v for k,v in g.items() if k != 'params'} for g in groups], flush=True)
+    optimizer = torch.optim.AdamW(groups)
     scheduler = get_linear_schedule_with_warmup(optimizer, args.warmup_steps, args.steps)
     model.train()
     rng, order, history = random.Random(42), [], []
@@ -151,7 +148,7 @@ def fit_circuit(model, examples, mode, args, output, label):
         if not torch.isfinite(loss):
             raise RuntimeError(f'Nonfinite localization loss: {label}:{step}')
         loss.backward()
-        torch.nn.utils.clip_grad_norm_([p for g in groups for p in g], 1., error_if_nonfinite=True)
+        torch.nn.utils.clip_grad_norm_([p for g in groups for p in g['params']], 1., error_if_nonfinite=True)
         optimizer.step()
         scheduler.step()
         if step % 50 == 0 or step == args.steps-1:
@@ -164,6 +161,8 @@ def fit_circuit(model, examples, mode, args, output, label):
     edges, stats = export_edges(model)
     write_json(output/f'{label}_edges.json', edges)
     write_json(output/f'{label}_fit.json', {'history':history, 'binarization':stats})
+    if stats['node']['binary_sparsity'] <= 0:
+        raise RuntimeError(f'{label}: zero node pruning; fit saved, refusing to certify localization')
     return edges
 
 
@@ -203,7 +202,9 @@ def main():
     config = AutoConfig.from_pretrained(args.model, local_files_only=True)
     if config.model_type != 'llama':
         raise ValueError('Expected TOFU Llama-3.1 checkpoint')
-    manifest = {'arguments':vars(args), 'source_hashes':bundle.source_hashes,
+    manifest = {'implementation_version': LOCALIZATION_VERSION,
+                'gate_binding': {'read_log_alpha': 'edge_lr', 'write_log_alpha': 'node_lr'},
+                'arguments':vars(args), 'source_hashes':bundle.source_hashes,
                 'model_config_sha256':file_sha256(Path(args.model)/'config.json'),
                 'upstream':json.loads((VENDOR/'UPSTREAM.json').read_text()),
                 'canonical_only':True, 'forget_count':200, 'retain_count':3000,
@@ -244,6 +245,7 @@ def main():
     if not node_slices(nodes['forget'] + nodes['conflict'], config):
         raise RuntimeError('No localized editable parameters')
     write_json(output/'nodes.json', nodes)
+    manifest['mask_coverage'] = check_localization_quality(nodes, config)
     manifest['nodes_sha256'] = file_sha256(output/'nodes.json')
     manifest['node_counts'] = {k:len(v) for k,v in nodes.items()}
     write_json(output/'localization_manifest.json', manifest)

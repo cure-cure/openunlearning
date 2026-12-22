@@ -3,13 +3,17 @@ import copy
 from pathlib import Path
 import sys
 import tempfile
+import random
+from types import SimpleNamespace
 import unittest
 
 import torch
 from transformers import LlamaConfig, LlamaForCausalLM
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'scripts'))
-from tofu_clue_common import SelectedParameters, node_slices, load_circuit_class
+from tofu_clue_common import (SelectedParameters, node_slices, load_circuit_class,
+    gate_optimizer_groups, encode_po_views, PO_TARGET, check_localization_quality)
+from run_tofu_clue_v4 import train_epoch, stage_specs, validate_localization, monitor_nll
 from localize_tofu_clue import full_graph, logical_edges, solve_nodes
 from tofu_unified_runtime import write_json
 
@@ -79,6 +83,77 @@ class ClueTests(unittest.TestCase):
         self.assertEqual(masks['model.layers.0.self_attn.k_proj.weight']['indices'], [4,5,6,7])
         with self.assertRaises(ValueError):
             node_slices(['a0.h2.k'], tiny_config())
+
+    def test_gate_binding_matches_actual_gate_semantics(self):
+        circuit = load_circuit_class()(tiny_config(), with_embedding_nodes=True)
+        groups = gate_optimizer_groups(circuit, .01, 1., .02, 2.)
+        mapping = {id(p): (g['lr'], g['maximize']) for g in groups for p in g['params']}
+        for name, p in circuit.named_parameters():
+            if 'read_log_alpha' in name:
+                self.assertEqual(mapping[id(p)], (.01, False))
+            if 'write_log_alpha' in name:
+                self.assertEqual(mapping[id(p)], (1., False))
+            if 'sparsity_lambda_edge' in name:
+                self.assertEqual(mapping[id(p)], (.02, True))
+            if 'sparsity_lambda_node' in name:
+                self.assertEqual(mapping[id(p)], (2., True))
+
+    def test_po_encodes_all_seven_prompts_without_original_answer(self):
+        class Tokenizer:
+            eos_token_id = 2
+            def apply_chat_template(self, messages, **kwargs):
+                return messages[0]['content'] + ':'
+            def __call__(self, text, **kwargs):
+                return {'input_ids': [ord(c)+3 for c in text]}
+        tokenizer = Tokenizer()
+        views = [[(f'question {i}', 'SECRET ORIGINAL') for i in range(7)]]
+        rows = encode_po_views(tokenizer, views, 384)[0]
+        self.assertEqual(len({tuple(r['input_ids']) for r in rows}), 7)
+        expected = tokenizer(PO_TARGET)['input_ids'] + [2]
+        for row in rows:
+            self.assertEqual([x for x in row['labels'] if x != -100], expected)
+            self.assertEqual(row['input_ids'][row['answer_start']:], expected)
+        with self.assertRaises(ValueError):
+            encode_po_views(tokenizer, [views[0][:1]], 384)
+
+    def test_po_gradient_seven_view_normalization_and_stage_losses(self):
+        class Toy(torch.nn.Module):
+            def __init__(self):
+                super().__init__()
+                self.w = torch.nn.Parameter(torch.tensor(0.))
+                self.calls = 0
+            def forward(self, **batch):
+                self.calls += 1
+                target = batch['labels'][0, -1].float()
+                return SimpleNamespace(loss=(self.w-target).square())
+        row = {'input_ids': [0,1], 'labels': [-100,1]}
+        retain = {'input_ids': [0,2], 'labels': [-100,2]}
+        args = SimpleNamespace(grad_accum=8, retain_weight=.5, max_grad_norm=100.)
+        for epoch, expected_w, expected_loss in [(1, .2, 1.), (2, .4, 3.)]:
+            model = Toy()
+            selected = SelectedParameters(model, {'w': {'axis': None, 'indices': []}})
+            optimizer = torch.optim.SGD(selected.parameters(), lr=.1)
+            state = train_epoch(model, selected, optimizer, [[row]*7], [retain],
+                                SimpleNamespace(pad_token_id=0), args, epoch, random.Random(42))
+            self.assertAlmostEqual(float(model.w), expected_w, places=6)
+            self.assertAlmostEqual(state['mean_loss'], expected_loss, places=6)
+            self.assertAlmostEqual(state['po_loss'], 1., places=6)
+            self.assertEqual(model.calls, 7 if epoch == 1 else 8)
+            self.assertEqual(state['retain_nll'], None if epoch == 1 else 4.)
+            before = model.w.detach().clone()
+            value = monitor_nll(model, [[retain]], SimpleNamespace(pad_token_id=0), 'cpu')
+            self.assertAlmostEqual(value, (expected_w-2)**2, places=5)
+            torch.testing.assert_close(model.w, before)
+            self.assertIsNone(model.w.grad)
+
+    def test_paper_masks_and_old_localization_rejection(self):
+        nodes = {'forget': ['a0.h1.q'], 'conflict': ['m1'], 'retain': ['a1.h0.k']}
+        specs = stage_specs(nodes, tiny_config())
+        self.assertEqual(set(specs[0]), {'model.layers.0.self_attn.q_proj.weight'})
+        self.assertTrue(all('layers.1.mlp' in n for n in specs[1]))
+        check_localization_quality(nodes, tiny_config())
+        with self.assertRaises(ValueError):
+            validate_localization({'canonical_only': True})
 
     def test_upstream_logical_and_conflict_integration(self):
         a = [('embeds','m0'), ('m0','resid_post')]
